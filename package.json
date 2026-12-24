@@ -1,0 +1,12 @@
+{
+  "name": "gurps-notebooklm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/copy-pdfjs.js"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}

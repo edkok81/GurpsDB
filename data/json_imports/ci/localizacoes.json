@@ -1,0 +1,4070 @@
+{
+  "vantagem-acceleration-tolerance": [
+    42.4,
+    255.8,
+    181.8,
+    269.8
+  ],
+  "vantagem-administrative-rank": [
+    46.3,
+    346.8,
+    174.3,
+    360.8
+  ],
+  "vantagem-alcohol-tolerance": [
+    42.4,
+    448.8,
+    152.6,
+    462.8
+  ],
+  "vantagem-ally-unwilling": [
+    319.2,
+    157.6,
+    418.7,
+    171.6
+  ],
+  "vantagem-ally-group": [
+    319.2,
+    390.6,
+    388.4,
+    404.6
+  ],
+  "vantagem-ally-group-unwilling": [
+    25.0,
+    460.9,
+    168.6,
+    474.9
+  ],
+  "vantagem-alternate-identity": [
+    25.0,
+    562.9,
+    133.6,
+    576.9
+  ],
+  "vantagem-autotrance": [
+    301.8,
+    655.1,
+    369.7,
+    669.1
+  ],
+  "vantagem-bardic-immunity": [
+    42.4,
+    124.1,
+    147.1,
+    138.1
+  ],
+  "vantagem-beast-kin": [
+    42.4,
+    479.1,
+    102.3,
+    493.1
+  ],
+  "vantagem-breath-holding": [
+    319.2,
+    36.9,
+    415.1,
+    50.9
+  ],
+  "vantagem-chronolocation": [
+    319.2,
+    116.9,
+    415.9,
+    130.9
+  ],
+  "vantagem-claim-to-hospitality": [
+    319.2,
+    394.9,
+    446.2,
+    408.9
+  ],
+  "vantagem-clerical-investment": [
+    25.0,
+    36.9,
+    144.2,
+    50.9
+  ],
+  "vantagem-collected": [
+    25.0,
+    339.9,
+    82.5,
+    353.9
+  ],
+  "vantagem-composed": [
+    25.0,
+    408.9,
+    89.6,
+    422.9
+  ],
+  "vantagem-contacts": [
+    25.0,
+    488.9,
+    79.4,
+    502.9
+  ],
+  "vantagem-cool": [
+    319.2,
+    237.9,
+    348.8,
+    251.9
+  ],
+  "vantagem-courtesy-rank": [
+    319.2,
+    284.9,
+    410.7,
+    298.9
+  ],
+  "vantagem-cultural-adaptability": [
+    319.2,
+    375.9,
+    453.2,
+    389.9
+  ],
+  "vantagem-daredevil": [
+    319.2,
+    532.9,
+    379.1,
+    546.9
+  ],
+  "vantagem-deep-sleeper": [
+    319.2,
+    678.9,
+    397.8,
+    692.9
+  ],
+  "vantagem-diplomatic-immunity": [
+    25.0,
+    179.1,
+    158.8,
+    193.1
+  ],
+  "vantagem-disease-resistant": [
+    25.0,
+    413.1,
+    132.3,
+    427.1
+  ],
+  "vantagem-enhanced-block": [
+    25.0,
+    493.1,
+    124.0,
+    507.1
+  ],
+  "vantagem-enhanced-dodge": [
+    25.0,
+    606.1,
+    129.5,
+    620.1
+  ],
+  "vantagem-enhanced-parry": [
+    301.8,
+    80.1,
+    400.6,
+    94.1
+  ],
+  "vantagem-enhanced-strength": [
+    301.8,
+    214.1,
+    417.9,
+    228.1
+  ],
+  "vantagem-extra-fatigue": [
+    301.8,
+    272.1,
+    386.3,
+    286.1
+  ],
+  "vantagem-extra-hit-points": [
+    301.8,
+    396.1,
+    402.7,
+    410.1
+  ],
+  "vantagem-extra-stun": [
+    301.8,
+    564.1,
+    368.4,
+    578.1
+  ],
+  "vantagem-fashion-sense": [
+    301.8,
+    633.1,
+    388.2,
+    647.1
+  ],
+  "vantagem-favor": [
+    42.4,
+    36.9,
+    78.2,
+    50.9
+  ],
+  "vantagem-fearlessness": [
+    42.4,
+    270.9,
+    116.3,
+    284.9
+  ],
+  "vantagem-fit": [
+    42.4,
+    427.9,
+    59.8,
+    441.9
+  ],
+  "vantagem-gadgeteer": [
+    42.4,
+    507.9,
+    105.1,
+    521.9
+  ],
+  "vantagem-g-experience": [
+    42.4,
+    631.9,
+    126.4,
+    645.9
+  ],
+  "vantagem-hard-to-kill": [
+    319.2,
+    399.1,
+    393.3,
+    413.1
+  ],
+  "vantagem-heir": [
+    319.2,
+    611.1,
+    346.4,
+    625.1
+  ],
+  "vantagem-high-technology": [
+    25.0,
+    36.9,
+    129.0,
+    50.9
+  ],
+  "vantagem-increased-speed": [
+    301.8,
+    36.9,
+    399.5,
+    50.9
+  ],
+  "vantagem-higher-purpose": [
+    25.0,
+    182.9,
+    119.6,
+    196.9
+  ],
+  "vantagem-immunity-to-timesickness": [
+    25.0,
+    394.9,
+    185.5,
+    408.9
+  ],
+  "vantagem-imperturbable": [
+    25.0,
+    595.9,
+    112.6,
+    609.9
+  ],
+  "vantagem-improved-g-tolerance": [
+    25.0,
+    664.9,
+    163.4,
+    678.9
+  ],
+  "vantagem-interface-jack": [
+    301.8,
+    149.9,
+    385.8,
+    163.9
+  ],
+  "vantagem-intuitive-mathematician": [
+    301.8,
+    471.9,
+    451.9,
+    485.9
+  ],
+  "vantagem-iron-hand": [
+    301.8,
+    617.9,
+    366.4,
+    631.9
+  ],
+  "vantagem-legal-immunity": [
+    42.4,
+    201.1,
+    140.7,
+    215.1
+  ],
+  "vantagem-less-sleep": [
+    42.4,
+    512.1,
+    104.1,
+    526.1
+  ],
+  "vantagem-light-hangover": [
+    42.4,
+    614.1,
+    138.8,
+    628.1
+  ],
+  "vantagem-manual-dexterity": [
+    42.4,
+    683.1,
+    152.3,
+    697.1
+  ],
+  "vantagem-mechanical-telepathy": [
+    319.2,
+    36.9,
+    454.0,
+    50.9
+  ],
+  "vantagem-multimillionaire": [
+    319.2,
+    347.9,
+    421.6,
+    361.9
+  ],
+  "vantagem-neural-cyberdeck-interface": [
+    319.2,
+    471.9,
+    487.9,
+    485.9
+  ],
+  "vantagem-no-hangover": [
+    25.0,
+    614.2,
+    107.2,
+    628.2
+  ],
+  "vantagem-panimmunity": [
+    25.0,
+    672.2,
+    109.0,
+    686.2
+  ],
+  "vantagem-patron-secret": [
+    301.8,
+    124.1,
+    392.8,
+    138.1
+  ],
+  "vantagem-patron-unwilling": [
+    301.8,
+    622.1,
+    417.7,
+    636.1
+  ],
+  "vantagem-pious": [
+    42.4,
+    36.9,
+    76.1,
+    50.9
+  ],
+  "vantagem-plant-empathy": [
+    42.4,
+    232.9,
+    134.7,
+    246.9
+  ],
+  "vantagem-rank": [
+    42.4,
+    334.9,
+    75.1,
+    348.9
+  ],
+  "vantagem-rapier-wit": [
+    42.4,
+    546.9,
+    109.8,
+    560.9
+  ],
+  "vantagem-religious-rank": [
+    319.2,
+    91.1,
+    412.5,
+    105.1
+  ],
+  "vantagem-resistant-to-poison": [
+    319.2,
+    127.1,
+    436.4,
+    141.1
+  ],
+  "vantagem-ridiculous-luck": [
+    319.2,
+    185.1,
+    419.5,
+    199.1
+  ],
+  "vantagem-sanctity": [
+    319.2,
+    243.1,
+    369.5,
+    257.1
+  ],
+  "vantagem-security-clearance": [
+    319.2,
+    468.1,
+    434.6,
+    482.1
+  ],
+  "vantagem-semi-literacy": [
+    319.2,
+    592.1,
+    404.8,
+    606.1
+  ],
+  "vantagem-sensie-talent": [
+    25.0,
+    36.9,
+    105.6,
+    50.9
+  ],
+  "vantagem-style-familiarity": [
+    301.8,
+    36.9,
+    405.3,
+    50.9
+  ],
+  "vantagem-sensitive": [
+    25.0,
+    149.9,
+    78.9,
+    163.9
+  ],
+  "vantagem-serendipity": [
+    25.0,
+    196.9,
+    95.0,
+    210.9
+  ],
+  "vantagem-sharpshooter": [
+    25.0,
+    441.9,
+    105.7,
+    455.9
+  ],
+  "vantagem-single-minded": [
+    25.0,
+    675.9,
+    115.5,
+    689.9
+  ],
+  "vantagem-temperature-tolerance": [
+    301.8,
+    303.9,
+    442.3,
+    317.9
+  ],
+  "vantagem-tenure": [
+    42.4,
+    36.9,
+    84.4,
+    50.9
+  ],
+  "vantagem-3d-spatial-sense": [
+    42.4,
+    94.9,
+    145.9,
+    108.9
+  ],
+  "vantagem-trained-by-a-master": [
+    42.4,
+    196.9,
+    170.2,
+    210.9
+  ],
+  "vantagem-tree-kin": [
+    42.4,
+    617.9,
+    95.8,
+    631.9
+  ],
+  "vantagem-unfazeable": [
+    319.2,
+    201.1,
+    387.9,
+    215.1
+  ],
+  "vantagem-versatile": [
+    319.2,
+    501.1,
+    371.8,
+    515.1
+  ],
+  "vantagem-very-fit": [
+    319.2,
+    570.1,
+    367.9,
+    584.1
+  ],
+  "vantagem-very-rapid-healing": [
+    319.2,
+    650.1,
+    440.3,
+    664.1
+  ],
+  "vantagem-weapon-master": [
+    25.0,
+    36.9,
+    121.5,
+    50.9
+  ],
+  "vantagem-zeroed": [
+    301.8,
+    91.1,
+    344.8,
+    105.1
+  ],
+  "vantagem-animal-form": [
+    42.4,
+    168.4,
+    124.6,
+    182.4
+  ],
+  "vantagem-awareness": [
+    319.2,
+    490.9,
+    383.5,
+    504.9
+  ],
+  "vantagem-being-of-pure-thought": [
+    25.0,
+    36.9,
+    163.5,
+    50.9
+  ],
+  "vantagem-blessed": [
+    25.0,
+    402.9,
+    69.3,
+    416.9
+  ],
+  "vantagem-channeling": [
+    301.8,
+    212.2,
+    373.4,
+    226.2
+  ],
+  "vantagem-clerical-magic": [
+    42.4,
+    36.9,
+    133.1,
+    50.9
+  ],
+  "vantagem-destiny": [
+    319.2,
+    193.9,
+    366.1,
+    207.9
+  ],
+  "vantagem-divination-talent": [
+    25.0,
+    487.2,
+    134.7,
+    501.2
+  ],
+  "vantagem-divine-favor": [
+    25.0,
+    589.2,
+    105.6,
+    603.2
+  ],
+  "vantagem-extra-life": [
+    301.8,
+    80.1,
+    364.3,
+    94.1
+  ],
+  "vantagem-faerie-empathy": [
+    301.8,
+    182.1,
+    399.5,
+    196.1
+  ],
+  "vantagem-faith-healing": [
+    301.8,
+    424.1,
+    386.8,
+    438.1
+  ],
+  "vantagem-familiar": [
+    42.4,
+    36.9,
+    95.8,
+    50.9
+  ],
+  "vantagem-fugue": [
+    25.0,
+    116.9,
+    62.6,
+    130.9
+  ],
+  "vantagem-harmony-with-the-tao": [
+    25.0,
+    383.9,
+    165.0,
+    397.9
+  ],
+  "vantagem-illuminated": [
+    25.0,
+    540.9,
+    96.8,
+    554.9
+  ],
+  "vantagem-immortality": [
+    301.8,
+    322.1,
+    375.7,
+    336.1
+  ],
+  "vantagem-inherent-magic-knacks": [
+    301.8,
+    358.1,
+    452.9,
+    372.1
+  ],
+  "vantagem-insubstantiality": [
+    301.8,
+    713.1,
+    398.8,
+    727.1
+  ],
+  "vantagem-karmic-ties": [
+    42.4,
+    36.9,
+    116.0,
+    50.9
+  ],
+  "vantagem-magery-limited": [
+    319.2,
+    36.9,
+    421.1,
+    50.9
+  ],
+  "vantagem-lunar-influence": [
+    42.4,
+    237.9,
+    140.6,
+    251.9
+  ],
+  "vantagem-mana-damper": [
+    301.8,
+    36.9,
+    391.5,
+    50.9
+  ],
+  "vantagem-mana-enhancer": [
+    301.8,
+    292.9,
+    400.3,
+    306.9
+  ],
+  "vantagem-medium": [
+    42.4,
+    254.5,
+    94.0,
+    268.5
+  ],
+  "vantagem-mindlink": [
+    42.4,
+    400.5,
+    100.2,
+    414.5
+  ],
+  "vantagem-natural-spellcasting": [
+    319.2,
+    36.9,
+    444.4,
+    50.9
+  ],
+  "vantagem-non-reciprocal-damage": [
+    319.2,
+    655.9,
+    470.6,
+    669.9
+  ],
+  "vantagem-oracle": [
+    25.0,
+    102.1,
+    66.5,
+    116.1
+  ],
+  "vantagem-power-investiture": [
+    301.8,
+    36.9,
+    409.1,
+    50.9
+  ],
+  "vantagem-psionic-resistance": [
+    301.8,
+    380.9,
+    413.8,
+    394.9
+  ],
+  "vantagem-racial-memory": [
+    301.8,
+    559.9,
+    396.4,
+    573.9
+  ],
+  "vantagem-reawakened": [
+    42.4,
+    91.1,
+    120.2,
+    105.1
+  ],
+  "vantagem-reciprocal-rest": [
+    42.4,
+    204.1,
+    137.3,
+    218.1
+  ],
+  "vantagem-retrogression": [
+    42.4,
+    394.1,
+    125.4,
+    408.1
+  ],
+  "vantagem-second-sight": [
+    42.4,
+    617.1,
+    121.2,
+    631.1
+  ],
+  "vantagem-shapeshifter-were": [
+    319.2,
+    36.9,
+    453.3,
+    50.9
+  ],
+  "vantagem-snatcher": [
+    42.4,
+    36.9,
+    95.8,
+    50.9
+  ],
+  "vantagem-special-rapport": [
+    25.0,
+    36.9,
+    123.0,
+    50.9
+  ],
+  "vantagem-spirit-empathy": [
+    25.0,
+    226.9,
+    118.9,
+    240.9
+  ],
+  "vantagem-super-luck": [
+    25.0,
+    306.9,
+    94.5,
+    320.9
+  ],
+  "vantagem-temporal-inertia": [
+    25.0,
+    419.9,
+    128.4,
+    433.9
+  ],
+  "vantagem-time-jumper": [
+    25.0,
+    620.9,
+    105.4,
+    634.9
+  ],
+  "vantagem-true-faith": [
+    42.4,
+    479.2,
+    107.0,
+    493.2
+  ],
+  "vantagem-visualization": [
+    319.2,
+    91.2,
+    400.9,
+    105.2
+  ],
+  "vantagem-world-jumper": [
+    25.0,
+    36.9,
+    112.4,
+    50.9
+  ],
+  "vantagem-world-sight": [
+    301.8,
+    610.7,
+    375.3,
+    624.7
+  ],
+  "vantagem-wyrd": [
+    301.8,
+    693.2,
+    335.5,
+    707.2
+  ],
+  "vantagem-absorption": [
+    42.4,
+    258.1,
+    110.6,
+    272.1
+  ],
+  "vantagem-altered-time-rate": [
+    319.5,
+    359.4,
+    430.7,
+    373.4
+  ],
+  "vantagem-amphibious": [
+    360.9,
+    582.4,
+    435.3,
+    596.4
+  ],
+  "vantagem-armor": [
+    360.9,
+    706.4,
+    400.5,
+    720.4
+  ],
+  "vantagem-bioelectric-shock": [
+    25.0,
+    36.9,
+    129.7,
+    50.9
+  ],
+  "vantagem-bite": [
+    25.0,
+    105.9,
+    49.1,
+    119.9
+  ],
+  "vantagem-body-of-air": [
+    25.0,
+    284.9,
+    96.1,
+    298.9
+  ],
+  "vantagem-body-of-earth": [
+    25.0,
+    617.9,
+    111.1,
+    631.9
+  ],
+  "vantagem-body-of-fire": [
+    301.8,
+    212.2,
+    377.8,
+    226.2
+  ],
+  "vantagem-body-of-ice": [
+    301.8,
+    435.2,
+    370.8,
+    449.2
+  ],
+  "vantagem-body-of-metal": [
+    301.8,
+    559.2,
+    389.2,
+    573.2
+  ],
+  "vantagem-body-of-stone": [
+    42.4,
+    36.9,
+    128.0,
+    50.9
+  ],
+  "vantagem-body-of-water": [
+    42.4,
+    204.9,
+    130.9,
+    218.9
+  ],
+  "vantagem-bouncing": [
+    42.4,
+    460.9,
+    100.5,
+    474.9
+  ],
+  "vantagem-brachiator": [
+    319.2,
+    69.2,
+    384.5,
+    83.2
+  ],
+  "vantagem-broadcast": [
+    319.2,
+    160.2,
+    380.4,
+    174.2
+  ],
+  "vantagem-cast-iron-stomach": [
+    319.2,
+    262.2,
+    433.8,
+    276.2
+  ],
+  "vantagem-catfall": [
+    319.2,
+    364.2,
+    362.2,
+    378.2
+  ],
+  "vantagem-chameleon": [
+    319.2,
+    422.2,
+    388.7,
+    436.2
+  ],
+  "vantagem-claws": [
+    319.2,
+    579.2,
+    357.6,
+    593.2
+  ],
+  "vantagem-clinging": [
+    319.2,
+    615.2,
+    372.6,
+    629.2
+  ],
+  "vantagem-constriction-attack": [
+    25.0,
+    358.1,
+    145.8,
+    372.1
+  ],
+  "vantagem-costume": [
+    25.0,
+    493.1,
+    78.9,
+    507.1
+  ],
+  "vantagem-damage-resistance": [
+    25.0,
+    606.1,
+    143.5,
+    620.1
+  ],
+  "vantagem-dark-vision": [
+    301.8,
+    423.7,
+    376.0,
+    437.7
+  ],
+  "vantagem-decreased-life-support": [
+    301.8,
+    503.7,
+    444.7,
+    517.7
+  ],
+  "vantagem-discriminatory-smell": [
+    301.8,
+    564.7,
+    432.7,
+    578.7
+  ],
+  "vantagem-discriminatory-taste": [
+    42.4,
+    91.1,
+    171.8,
+    105.1
+  ],
+  "vantagem-doesn-t-breathe": [
+    42.4,
+    229.1,
+    139.1,
+    243.1
+  ],
+  "vantagem-doesn-t-eat-or-drink": [
+    42.4,
+    345.1,
+    170.7,
+    359.1
+  ],
+  "vantagem-doesn-t-sleep": [
+    42.4,
+    428.1,
+    124.3,
+    442.1
+  ],
+  "vantagem-dominance": [
+    42.4,
+    478.1,
+    112.9,
+    492.1
+  ],
+  "vantagem-drug-factory": [
+    319.2,
+    36.9,
+    401.4,
+    50.9
+  ],
+  "vantagem-duplication": [
+    319.2,
+    160.9,
+    392.8,
+    174.9
+  ],
+  "vantagem-early-maturation": [
+    319.2,
+    449.9,
+    427.6,
+    463.9
+  ],
+  "vantagem-elastic-skin": [
+    319.2,
+    661.9,
+    392.1,
+    675.9
+  ],
+  "vantagem-enhanced-move": [
+    25.0,
+    36.9,
+    123.8,
+    50.9
+  ],
+  "vantagem-enhanced-time-sense": [
+    25.0,
+    306.9,
+    158.3,
+    320.9
+  ],
+  "vantagem-extended-lifespan": [
+    301.8,
+    201.1,
+    416.6,
+    215.1
+  ],
+  "vantagem-extra-arms": [
+    301.8,
+    314.1,
+    372.3,
+    328.1
+  ],
+  "vantagem-extra-encumbrance": [
+    42.4,
+    453.5,
+    165.0,
+    467.5
+  ],
+  "vantagem-extra-flexibility": [
+    42.4,
+    613.5,
+    144.3,
+    627.5
+  ],
+  "vantagem-extra-legs": [
+    319.2,
+    36.9,
+    385.1,
+    50.9
+  ],
+  "vantagem-faz-sense": [
+    319.2,
+    317.9,
+    378.8,
+    331.9
+  ],
+  "vantagem-field-sense": [
+    319.2,
+    672.9,
+    387.6,
+    686.9
+  ],
+  "vantagem-filter-lungs": [
+    25.0,
+    36.9,
+    99.4,
+    50.9
+  ],
+  "vantagem-full-coordination": [
+    301.8,
+    36.9,
+    413.5,
+    50.9
+  ],
+  "vantagem-flexibility": [
+    25.0,
+    105.9,
+    88.5,
+    119.9
+  ],
+  "vantagem-flight": [
+    25.0,
+    207.9,
+    61.3,
+    221.9
+  ],
+  "vantagem-fur": [
+    301.8,
+    292.9,
+    323.6,
+    306.9
+  ],
+  "vantagem-gills": [
+    301.8,
+    471.9,
+    331.4,
+    485.9
+  ],
+  "vantagem-growth": [
+    301.8,
+    562.9,
+    349.5,
+    576.9
+  ],
+  "vantagem-healing": [
+    42.4,
+    410.1,
+    90.9,
+    424.1
+  ],
+  "vantagem-hermaphromorph": [
+    319.2,
+    36.9,
+    429.9,
+    50.9
+  ],
+  "vantagem-heroic-st": [
+    319.2,
+    116.9,
+    380.9,
+    130.9
+  ],
+  "vantagem-hide-or-scales": [
+    319.2,
+    185.9,
+    406.8,
+    199.9
+  ],
+  "vantagem-horns": [
+    319.2,
+    342.9,
+    360.7,
+    356.9
+  ],
+  "vantagem-hyperactive": [
+    319.2,
+    378.9,
+    393.1,
+    392.9
+  ],
+  "vantagem-hyperflight": [
+    319.2,
+    436.9,
+    389.7,
+    450.9
+  ],
+  "vantagem-hyper-reflexes": [
+    25.0,
+    146.1,
+    117.8,
+    160.1
+  ],
+  "vantagem-hyper-strength": [
+    25.0,
+    358.1,
+    118.9,
+    372.1
+  ],
+  "vantagem-ice-skates": [
+    25.0,
+    427.1,
+    85.1,
+    441.1
+  ],
+  "vantagem-immunity-to-poison": [
+    25.0,
+    587.1,
+    146.9,
+    601.1
+  ],
+  "vantagem-independently-focusable-eyes": [
+    25.0,
+    656.1,
+    209.6,
+    670.1
+  ],
+  "vantagem-increased-density": [
+    301.8,
+    36.9,
+    410.7,
+    50.9
+  ],
+  "vantagem-infravision": [
+    301.8,
+    207.9,
+    369.2,
+    221.9
+  ],
+  "vantagem-injury-tolerance": [
+    301.8,
+    419.9,
+    402.9,
+    433.9
+  ],
+  "vantagem-invisibility": [
+    319.2,
+    36.9,
+    386.1,
+    50.9
+  ],
+  "vantagem-invisibility-to-machines": [
+    319.2,
+    369.9,
+    464.9,
+    383.9
+  ],
+  "vantagem-invulnerability": [
+    319.2,
+    537.9,
+    411.2,
+    551.9
+  ],
+  "vantagem-lycanthropic-dominance": [
+    25.0,
+    36.9,
+    180.6,
+    50.9
+  ],
+  "vantagem-magnetic-sense": [
+    25.0,
+    97.9,
+    119.6,
+    111.9
+  ],
+  "vantagem-matter-surfing": [
+    25.0,
+    254.9,
+    115.7,
+    268.9
+  ],
+  "vantagem-metabolism-control": [
+    25.0,
+    554.9,
+    149.2,
+    568.9
+  ],
+  "vantagem-microscopic-vision": [
+    301.8,
+    89.1,
+    419.0,
+    103.1
+  ],
+  "vantagem-mimicry": [
+    301.8,
+    200.1,
+    354.4,
+    214.1
+  ],
+  "vantagem-mindshare": [
+    301.8,
+    301.1,
+    367.9,
+    315.1
+  ],
+  "vantagem-modified-arm-dx": [
+    319.2,
+    80.1,
+    430.4,
+    94.1
+  ],
+  "vantagem-modified-arm-st": [
+    319.2,
+    215.1,
+    427.1,
+    229.1
+  ],
+  "vantagem-morph": [
+    319.2,
+    394.1,
+    360.9,
+    408.1
+  ],
+  "vantagem-move-through-ice": [
+    25.0,
+    36.9,
+    137.0,
+    50.9
+  ],
+  "vantagem-multiple-forms": [
+    25.0,
+    171.9,
+    119.9,
+    185.9
+  ],
+  "vantagem-nictating-membrane": [
+    301.8,
+    263.2,
+    429.6,
+    277.2
+  ],
+  "vantagem-oxygen-storage": [
+    301.8,
+    361.2,
+    399.8,
+    375.2
+  ],
+  "vantagem-parabolic-hearing": [
+    301.8,
+    437.2,
+    414.3,
+    451.2
+  ],
+  "vantagem-passive-defense": [
+    42.4,
+    36.9,
+    138.3,
+    50.9
+  ],
+  "vantagem-penetrating-call": [
+    42.4,
+    182.9,
+    143.0,
+    196.9
+  ],
+  "vantagem-penetrating-vision": [
+    42.4,
+    361.9,
+    155.7,
+    375.9
+  ],
+  "vantagem-perfect-balance": [
+    42.4,
+    573.9,
+    136.5,
+    587.9
+  ],
+  "vantagem-pheromone-control": [
+    42.4,
+    686.9,
+    162.7,
+    700.9
+  ],
+  "vantagem-polarized-eyes": [
+    319.2,
+    190.1,
+    409.2,
+    204.1
+  ],
+  "vantagem-pressure-support": [
+    319.2,
+    270.1,
+    422.4,
+    284.1
+  ],
+  "vantagem-radar-sense": [
+    319.2,
+    449.1,
+    394.6,
+    463.1
+  ],
+  "vantagem-radio-hearing": [
+    25.0,
+    36.9,
+    115.7,
+    50.9
+  ],
+  "vantagem-regnancy": [
+    301.8,
+    36.9,
+    361.7,
+    50.9
+  ],
+  "vantagem-radio-speech": [
+    25.0,
+    105.9,
+    107.7,
+    119.9
+  ],
+  "vantagem-recovery": [
+    25.0,
+    232.9,
+    80.5,
+    246.9
+  ],
+  "vantagem-reduced-sleep": [
+    25.0,
+    304.9,
+    113.1,
+    318.9
+  ],
+  "vantagem-reflection": [
+    25.0,
+    431.9,
+    86.7,
+    445.9
+  ],
+  "vantagem-regeneration": [
+    25.0,
+    580.9,
+    105.9,
+    594.9
+  ],
+  "vantagem-regrowth": [
+    301.8,
+    94.9,
+    360.9,
+    108.9
+  ],
+  "vantagem-resurrection": [
+    301.8,
+    416.9,
+    379.0,
+    430.9
+  ],
+  "vantagem-sanitized-metabolism": [
+    42.4,
+    234.2,
+    176.2,
+    248.2
+  ],
+  "vantagem-secret-communication": [
+    42.4,
+    325.2,
+    182.6,
+    339.2
+  ],
+  "vantagem-see-invisible": [
+    42.4,
+    526.2,
+    118.6,
+    540.2
+  ],
+  "vantagem-sense-of-perception": [
+    42.4,
+    573.2,
+    160.5,
+    587.2
+  ],
+  "vantagem-sensitive-touch": [
+    42.4,
+    664.2,
+    137.8,
+    678.2
+  ],
+  "vantagem-shadow-form": [
+    319.2,
+    36.9,
+    405.3,
+    50.9
+  ],
+  "vantagem-shrinking": [
+    319.2,
+    336.9,
+    379.4,
+    350.9
+  ],
+  "vantagem-silence": [
+    25.0,
+    223.2,
+    67.8,
+    237.2
+  ],
+  "vantagem-sonar-vision": [
+    25.0,
+    292.2,
+    103.8,
+    306.2
+  ],
+  "vantagem-speak-underwater": [
+    25.0,
+    493.2,
+    138.0,
+    507.2
+  ],
+  "vantagem-speak-with-animals": [
+    25.0,
+    584.2,
+    147.9,
+    598.2
+  ],
+  "vantagem-speak-with-fish": [
+    301.8,
+    91.2,
+    399.8,
+    105.2
+  ],
+  "vantagem-speak-with-plants": [
+    301.8,
+    160.2,
+    412.0,
+    174.2
+  ],
+  "vantagem-spear": [
+    301.8,
+    273.2,
+    336.3,
+    287.2
+  ],
+  "vantagem-spectrum-vision": [
+    301.8,
+    309.2,
+    402.2,
+    323.2
+  ],
+  "vantagem-spines": [
+    301.8,
+    411.2,
+    341.2,
+    425.2
+  ],
+  "vantagem-stretching": [
+    301.8,
+    447.2,
+    363.8,
+    461.2
+  ],
+  "vantagem-strikers": [
+    301.8,
+    618.2,
+    348.5,
+    632.2
+  ],
+  "vantagem-subsonic-hearing": [
+    319.2,
+    69.2,
+    427.8,
+    83.2
+  ],
+  "vantagem-subsonic-speech": [
+    319.2,
+    160.2,
+    419.8,
+    174.2
+  ],
+  "vantagem-super-climbing": [
+    319.2,
+    625.2,
+    415.9,
+    639.2
+  ],
+  "vantagem-super-flight": [
+    319.2,
+    683.2,
+    394.4,
+    697.2
+  ],
+  "vantagem-super-jump": [
+    25.0,
+    36.9,
+    96.3,
+    50.9
+  ],
+  "vantagem-super-running": [
+    25.0,
+    215.9,
+    117.1,
+    229.9
+  ],
+  "vantagem-super-swimming": [
+    25.0,
+    350.9,
+    129.5,
+    364.9
+  ],
+  "vantagem-teeth": [
+    25.0,
+    411.9,
+    57.9,
+    425.9
+  ],
+  "vantagem-telescopic-vision": [
+    25.0,
+    447.9,
+    130.0,
+    461.9
+  ],
+  "vantagem-360-degree-vision": [
+    25.0,
+    527.9,
+    138.3,
+    541.9
+  ],
+  "vantagem-transference": [
+    301.8,
+    80.1,
+    379.6,
+    94.1
+  ],
+  "vantagem-transformation": [
+    301.8,
+    446.1,
+    398.0,
+    460.1
+  ],
+  "vantagem-tunnel": [
+    42.4,
+    91.1,
+    84.9,
+    105.1
+  ],
+  "vantagem-ultrahearing": [
+    42.4,
+    240.1,
+    120.7,
+    254.1
+  ],
+  "vantagem-ultrasonic-speech": [
+    42.4,
+    331.1,
+    151.5,
+    345.1
+  ],
+  "vantagem-unaging": [
+    42.4,
+    444.1,
+    94.5,
+    458.1
+  ],
+  "vantagem-undying": [
+    319.2,
+    36.9,
+    372.1,
+    50.9
+  ],
+  "vantagem-universal-digestion": [
+    319.2,
+    534.9,
+    440.0,
+    548.9
+  ],
+  "vantagem-vacuum-adaptation": [
+    319.2,
+    647.9,
+    442.8,
+    661.9
+  ],
+  "vantagem-vacuum-support": [
+    25.0,
+    124.1,
+    127.7,
+    138.1
+  ],
+  "vantagem-vampiric-dominance": [
+    25.0,
+    237.1,
+    155.4,
+    251.1
+  ],
+  "vantagem-vampiric-immortality": [
+    25.0,
+    287.1,
+    158.8,
+    301.1
+  ],
+  "vantagem-vampiric-invulnerability": [
+    301.8,
+    36.9,
+    457.6,
+    50.9
+  ],
+  "vantagem-venom": [
+    42.4,
+    80.2,
+    84.4,
+    94.2
+  ],
+  "vantagem-walk-on-air": [
+    319.2,
+    227.2,
+    394.2,
+    241.2
+  ],
+  "vantagem-walk-on-liquid": [
+    319.2,
+    355.2,
+    416.3,
+    369.2
+  ],
+  "vantagem-webbing": [
+    319.2,
+    450.2,
+    373.5,
+    464.2
+  ],
+  "desvantagem-disowned": [
+    42.4,
+    278.7,
+    103.8,
+    292.7
+  ],
+  "desvantagem-duty-involuntary": [
+    319.2,
+    158.4,
+    435.9,
+    172.4
+  ],
+  "desvantagem-enemy-unknown": [
+    319.2,
+    351.4,
+    434.8,
+    365.4
+  ],
+  "desvantagem-evil-twin": [
+    319.2,
+    519.4,
+    378.8,
+    533.4
+  ],
+  "desvantagem-excommunicated": [
+    25.0,
+    366.1,
+    132.0,
+    380.1
+  ],
+  "desvantagem-extremely-hazardous-duty": [
+    25.0,
+    622.1,
+    193.0,
+    636.1
+  ],
+  "desvantagem-ignorance": [
+    301.8,
+    36.9,
+    362.7,
+    50.9
+  ],
+  "desvantagem-mistaken-identity": [
+    301.8,
+    163.9,
+    410.9,
+    177.9
+  ],
+  "desvantagem-secret": [
+    301.8,
+    309.9,
+    338.1,
+    323.9
+  ],
+  "desvantagem-secret-identity": [
+    42.4,
+    278.1,
+    130.8,
+    292.1
+  ],
+  "desvantagem-uneducated": [
+    319.2,
+    234.1,
+    392.3,
+    248.1
+  ],
+  "desvantagem-acceleration-weakness": [
+    42.4,
+    601.5,
+    181.9,
+    615.5
+  ],
+  "desvantagem-alcohol-related-quirks": [
+    42.4,
+    670.5,
+    187.6,
+    684.5
+  ],
+  "desvantagem-appearance-horrific": [
+    301.8,
+    36.9,
+    431.2,
+    50.9
+  ],
+  "desvantagem-appearance-monstrous": [
+    301.8,
+    171.9,
+    447.2,
+    185.9
+  ],
+  "desvantagem-bad-back": [
+    301.8,
+    240.9,
+    360.1,
+    254.9
+  ],
+  "desvantagem-bad-smell": [
+    301.8,
+    573.9,
+    363.8,
+    587.9
+  ],
+  "desvantagem-bowlegged": [
+    301.8,
+    686.9,
+    367.6,
+    700.9
+  ],
+  "desvantagem-cyber-rejection": [
+    42.4,
+    204.9,
+    141.2,
+    218.9
+  ],
+  "desvantagem-delicate-metabolism": [
+    42.4,
+    339.9,
+    169.1,
+    353.9
+  ],
+  "desvantagem-dependency": [
+    42.4,
+    540.9,
+    117.3,
+    554.9
+  ],
+  "desvantagem-disembodied-brain": [
+    319.2,
+    212.2,
+    437.9,
+    226.2
+  ],
+  "desvantagem-disturbing-voice": [
+    319.2,
+    247.2,
+    422.1,
+    261.2
+  ],
+  "desvantagem-extra-sleep": [
+    319.2,
+    381.2,
+    389.5,
+    395.2
+  ],
+  "desvantagem-free-sick": [
+    319.2,
+    504.2,
+    374.9,
+    518.2
+  ],
+  "desvantagem-g-intolerance": [
+    319.2,
+    584.2,
+    404.7,
+    598.2
+  ],
+  "desvantagem-hunchback": [
+    319.2,
+    664.2,
+    389.5,
+    678.2
+  ],
+  "desvantagem-increased-life-support": [
+    25.0,
+    168.1,
+    163.7,
+    182.1
+  ],
+  "desvantagem-insomniac": [
+    25.0,
+    237.1,
+    88.8,
+    251.1
+  ],
+  "desvantagem-killjoy": [
+    25.0,
+    405.1,
+    66.2,
+    419.1
+  ],
+  "desvantagem-klutz": [
+    25.0,
+    441.1,
+    57.9,
+    455.1
+  ],
+  "desvantagem-light-sleeper": [
+    25.0,
+    642.1,
+    105.1,
+    656.1
+  ],
+  "desvantagem-migraine": [
+    301.8,
+    102.1,
+    358.1,
+    116.1
+  ],
+  "desvantagem-missing-digit": [
+    301.8,
+    413.1,
+    385.0,
+    427.1
+  ],
+  "desvantagem-motion-sickness": [
+    301.8,
+    471.1,
+    401.9,
+    485.1
+  ],
+  "desvantagem-night-blindness": [
+    301.8,
+    595.1,
+    399.0,
+    609.1
+  ],
+  "desvantagem-no-depth-perception": [
+    301.8,
+    675.1,
+    430.0,
+    689.1
+  ],
+  "desvantagem-no-physical-body": [
+    42.4,
+    36.9,
+    151.3,
+    50.9
+  ],
+  "desvantagem-prefrontal-lobotomy": [
+    319.2,
+    36.9,
+    447.8,
+    50.9
+  ],
+  "desvantagem-quadriplegic": [
+    319.2,
+    72.9,
+    400.3,
+    86.9
+  ],
+  "desvantagem-reduced-hit-points": [
+    319.2,
+    251.9,
+    437.9,
+    265.9
+  ],
+  "desvantagem-scalped": [
+    25.0,
+    36.9,
+    72.4,
+    50.9
+  ],
+  "desvantagem-sleepwalker": [
+    25.0,
+    116.9,
+    98.6,
+    130.9
+  ],
+  "desvantagem-slow-healing": [
+    25.0,
+    317.9,
+    107.4,
+    331.9
+  ],
+  "desvantagem-social-disease": [
+    25.0,
+    364.9,
+    112.4,
+    378.9
+  ],
+  "desvantagem-space-sickness": [
+    25.0,
+    477.9,
+    115.0,
+    491.9
+  ],
+  "desvantagem-sterile": [
+    25.0,
+    612.9,
+    63.6,
+    626.9
+  ],
+  "desvantagem-susceptibility-to-poison": [
+    25.0,
+    659.9,
+    169.2,
+    673.9
+  ],
+  "desvantagem-terminally-ill": [
+    301.8,
+    226.1,
+    385.8,
+    240.1
+  ],
+  "desvantagem-timesickness": [
+    301.8,
+    507.1,
+    381.6,
+    521.1
+  ],
+  "desvantagem-tourette-s-syndrome": [
+    42.4,
+    548.1,
+    167.1,
+    562.1
+  ],
+  "desvantagem-unfit": [
+    319.2,
+    190.1,
+    351.1,
+    204.1
+  ],
+  "desvantagem-unnatural-feature": [
+    319.2,
+    380.1,
+    433.0,
+    394.1
+  ],
+  "desvantagem-very-unfit": [
+    319.2,
+    482.1,
+    382.5,
+    496.1
+  ],
+  "desvantagem-weak-immune-system": [
+    319.2,
+    584.1,
+    454.6,
+    598.1
+  ],
+  "desvantagem-amnesia": [
+    25.0,
+    145.1,
+    77.9,
+    159.1
+  ],
+  "desvantagem-attentive": [
+    25.0,
+    562.1,
+    80.5,
+    576.1
+  ],
+  "desvantagem-broad-minded": [
+    25.0,
+    616.1,
+    115.5,
+    630.1
+  ],
+  "desvantagem-callous": [
+    25.0,
+    685.1,
+    72.2,
+    699.1
+  ],
+  "desvantagem-cannot-harm-innocents": [
+    301.8,
+    72.9,
+    450.6,
+    86.9
+  ],
+  "desvantagem-cannot-learn": [
+    301.8,
+    207.9,
+    387.9,
+    221.9
+  ],
+  "desvantagem-careful": [
+    301.8,
+    309.9,
+    348.2,
+    323.9
+  ],
+  "desvantagem-charitable": [
+    301.8,
+    345.9,
+    367.7,
+    359.9
+  ],
+  "desvantagem-chauvinistic": [
+    42.4,
+    36.9,
+    120.7,
+    50.9
+  ],
+  "desvantagem-chronic-depression": [
+    42.4,
+    83.9,
+    163.5,
+    97.9
+  ],
+  "desvantagem-chummy": [
+    42.4,
+    507.9,
+    99.2,
+    521.9
+  ],
+  "desvantagem-clueless": [
+    42.4,
+    587.9,
+    92.4,
+    601.9
+  ],
+  "desvantagem-compulsive-carousing": [
+    319.2,
+    146.1,
+    459.5,
+    160.1
+  ],
+  "desvantagem-compulsive-gambling": [
+    25.0,
+    36.9,
+    163.4,
+    50.9
+  ],
+  "desvantagem-compulsive-generosity": [
+    25.0,
+    622.9,
+    168.1,
+    636.9
+  ],
+  "desvantagem-compulsive-vowing": [
+    301.8,
+    471.1,
+    424.7,
+    485.1
+  ],
+  "desvantagem-confused": [
+    301.8,
+    540.1,
+    360.1,
+    554.1
+  ],
+  "desvantagem-congenial": [
+    42.4,
+    36.9,
+    105.7,
+    50.9
+  ],
+  "desvantagem-curious": [
+    42.4,
+    72.9,
+    91.7,
+    86.9
+  ],
+  "desvantagem-disciplines-of-faith": [
+    42.4,
+    306.9,
+    162.5,
+    320.9
+  ],
+  "desvantagem-distractible": [
+    319.2,
+    386.2,
+    391.0,
+    400.2
+  ],
+  "desvantagem-dreamer": [
+    319.2,
+    436.2,
+    372.6,
+    450.2
+  ],
+  "desvantagem-dull": [
+    319.2,
+    497.2,
+    346.4,
+    511.2
+  ],
+  "desvantagem-easy-to-read": [
+    319.2,
+    547.2,
+    399.8,
+    561.2
+  ],
+  "desvantagem-edgy": [
+    25.0,
+    36.9,
+    56.4,
+    50.9
+  ],
+  "desvantagem-gregarious": [
+    301.8,
+    36.9,
+    370.2,
+    50.9
+  ],
+  "desvantagem-extravagance": [
+    25.0,
+    105.9,
+    109.0,
+    119.9
+  ],
+  "desvantagem-guilt-complex": [
+    301.8,
+    105.9,
+    393.8,
+    119.9
+  ],
+  "desvantagem-extreme-fanaticism": [
+    25.0,
+    207.9,
+    148.1,
+    221.9
+  ],
+  "desvantagem-flashbacks": [
+    25.0,
+    309.9,
+    92.7,
+    323.9
+  ],
+  "desvantagem-glory-hound": [
+    25.0,
+    587.9,
+    107.4,
+    601.9
+  ],
+  "desvantagem-hidebound": [
+    42.4,
+    36.9,
+    111.6,
+    50.9
+  ],
+  "desvantagem-humble": [
+    42.4,
+    81.9,
+    91.4,
+    95.9
+  ],
+  "desvantagem-imaginative": [
+    42.4,
+    126.9,
+    115.8,
+    140.9
+  ],
+  "desvantagem-incompetence": [
+    42.4,
+    171.9,
+    126.1,
+    185.9
+  ],
+  "desvantagem-incurious": [
+    42.4,
+    348.9,
+    100.5,
+    362.9
+  ],
+  "desvantagem-indecisive": [
+    42.4,
+    404.9,
+    103.3,
+    418.9
+  ],
+  "desvantagem-innumerate": [
+    42.4,
+    550.9,
+    113.2,
+    564.9
+  ],
+  "desvantagem-intolerance-religious": [
+    42.4,
+    663.9,
+    181.3,
+    677.9
+  ],
+  "desvantagem-loner": [
+    319.2,
+    255.1,
+    355.2,
+    269.1
+  ],
+  "desvantagem-lover-s-distraction": [
+    319.2,
+    305.1,
+    435.6,
+    319.1
+  ],
+  "desvantagem-low-empathy": [
+    319.2,
+    553.1,
+    406.1,
+    567.1
+  ],
+  "desvantagem-low-self-image": [
+    25.0,
+    217.8,
+    121.2,
+    231.8
+  ],
+  "desvantagem-lunacy": [
+    25.0,
+    374.8,
+    70.9,
+    388.8
+  ],
+  "desvantagem-manic-depressive": [
+    25.0,
+    487.8,
+    134.6,
+    501.8
+  ],
+  "desvantagem-nightmares": [
+    301.8,
+    36.9,
+    372.8,
+    50.9
+  ],
+  "desvantagem-no-sense-of-humor": [
+    301.8,
+    336.9,
+    421.3,
+    350.9
+  ],
+  "desvantagem-non-iconographic": [
+    301.8,
+    405.9,
+    413.8,
+    419.9
+  ],
+  "desvantagem-nosy": [
+    301.8,
+    573.9,
+    332.9,
+    587.9
+  ],
+  "desvantagem-obdurate": [
+    301.8,
+    620.9,
+    361.4,
+    634.9
+  ],
+  "desvantagem-oblivious": [
+    301.8,
+    678.9,
+    362.5,
+    692.9
+  ],
+  "desvantagem-obsession": [
+    42.4,
+    36.9,
+    104.6,
+    50.9
+  ],
+  "desvantagem-on-the-edge": [
+    42.4,
+    380.9,
+    119.1,
+    394.9
+  ],
+  "desvantagem-parthenomania": [
+    42.4,
+    548.9,
+    137.0,
+    562.9
+  ],
+  "desvantagem-phobias": [
+    42.4,
+    694.9,
+    91.2,
+    708.9
+  ],
+  "desvantagem-post-combat-shakes": [
+    319.2,
+    377.2,
+    445.7,
+    391.2
+  ],
+  "desvantagem-proud": [
+    319.2,
+    603.2,
+    356.5,
+    617.2
+  ],
+  "desvantagem-reclusive": [
+    319.2,
+    650.2,
+    376.5,
+    664.2
+  ],
+  "desvantagem-responsive": [
+    319.2,
+    697.2,
+    386.9,
+    711.2
+  ],
+  "desvantagem-self-centered": [
+    25.0,
+    36.9,
+    107.9,
+    50.9
+  ],
+  "desvantagem-selfish": [
+    25.0,
+    105.9,
+    65.2,
+    119.9
+  ],
+  "desvantagem-selfless": [
+    25.0,
+    185.9,
+    68.8,
+    199.9
+  ],
+  "desvantagem-semi-literacy": [
+    25.0,
+    232.9,
+    110.6,
+    246.9
+  ],
+  "desvantagem-short-attention-span": [
+    25.0,
+    301.9,
+    154.4,
+    315.9
+  ],
+  "desvantagem-slave-mentality": [
+    25.0,
+    414.9,
+    121.4,
+    428.9
+  ],
+  "desvantagem-solipsist": [
+    25.0,
+    582.9,
+    76.4,
+    596.9
+  ],
+  "desvantagem-staid": [
+    25.0,
+    640.9,
+    57.2,
+    654.9
+  ],
+  "desvantagem-trademark": [
+    25.0,
+    687.9,
+    92.7,
+    701.9
+  ],
+  "desvantagem-trickster": [
+    301.8,
+    344.1,
+    355.5,
+    358.1
+  ],
+  "desvantagem-uncongenial": [
+    301.8,
+    523.1,
+    379.0,
+    537.1
+  ],
+  "desvantagem-undiscriminating": [
+    301.8,
+    559.1,
+    409.6,
+    573.1
+  ],
+  "desvantagem-voices": [
+    301.8,
+    639.1,
+    340.2,
+    653.1
+  ],
+  "desvantagem-vr-addiction": [
+    42.4,
+    278.2,
+    126.4,
+    292.2
+  ],
+  "desvantagem-workaholic": [
+    319.2,
+    69.1,
+    390.3,
+    83.1
+  ],
+  "desvantagem-xenophilia": [
+    319.2,
+    259.1,
+    386.4,
+    273.1
+  ],
+  "desvantagem-allergic-susceptibility": [
+    25.0,
+    357.1,
+    159.0,
+    371.1
+  ],
+  "desvantagem-astral-entity": [
+    25.0,
+    569.1,
+    103.8,
+    583.1
+  ],
+  "desvantagem-bloodthirst": [
+    301.8,
+    115.1,
+    370.2,
+    129.1
+  ],
+  "desvantagem-cursed": [
+    301.8,
+    239.1,
+    345.4,
+    253.1
+  ],
+  "desvantagem-cursed-divine-curse": [
+    301.8,
+    341.1,
+    438.9,
+    355.1
+  ],
+  "desvantagem-destiny": [
+    42.4,
+    36.9,
+    89.3,
+    50.9
+  ],
+  "desvantagem-the-draining": [
+    42.4,
+    94.9,
+    125.4,
+    108.9
+  ],
+  "desvantagem-dread": [
+    42.4,
+    207.9,
+    80.5,
+    221.9
+  ],
+  "desvantagem-frightens-animals": [
+    319.2,
+    146.1,
+    431.2,
+    160.1
+  ],
+  "desvantagem-infectious-attack": [
+    319.2,
+    325.1,
+    423.4,
+    339.1
+  ],
+  "desvantagem-jinxed": [
+    25.0,
+    36.9,
+    64.4,
+    50.9
+  ],
+  "desvantagem-karmic-ties": [
+    25.0,
+    259.9,
+    98.6,
+    273.9
+  ],
+  "desvantagem-lifebane": [
+    25.0,
+    306.9,
+    78.7,
+    320.9
+  ],
+  "desvantagem-magic-susceptibility": [
+    25.0,
+    595.9,
+    150.2,
+    609.9
+  ],
+  "desvantagem-mundane-background": [
+    301.8,
+    124.1,
+    438.9,
+    138.1
+  ],
+  "desvantagem-murder-addiction": [
+    301.8,
+    589.1,
+    412.7,
+    603.1
+  ],
+  "desvantagem-no-body-heat": [
+    42.4,
+    168.1,
+    129.8,
+    182.1
+  ],
+  "desvantagem-unique": [
+    319.2,
+    168.1,
+    363.8,
+    182.1
+  ],
+  "desvantagem-supersensitive": [
+    42.4,
+    292.1,
+    129.3,
+    306.1
+  ],
+  "desvantagem-telepathic-addiction": [
+    42.4,
+    592.1,
+    170.2,
+    606.1
+  ],
+  "desvantagem-unliving": [
+    25.0,
+    36.9,
+    78.1,
+    50.9
+  ],
+  "desvantagem-untrained-shape-changing": [
+    25.0,
+    171.9,
+    193.5,
+    185.9
+  ],
+  "desvantagem-weirdness-magnet": [
+    25.0,
+    251.9,
+    137.6,
+    265.9
+  ],
+  "desvantagem-wyrd": [
+    25.0,
+    441.9,
+    58.7,
+    455.9
+  ],
+  "desvantagem-yin-yang-imbalance": [
+    25.0,
+    477.9,
+    149.2,
+    491.9
+  ],
+  "desvantagem-accelerated-aging": [
+    42.4,
+    147.6,
+    152.8,
+    161.6
+  ],
+  "desvantagem-altered-time-rate": [
+    42.4,
+    194.6,
+    153.6,
+    208.6
+  ],
+  "desvantagem-anaerobic": [
+    42.4,
+    263.6,
+    105.1,
+    277.6
+  ],
+  "desvantagem-aquatic": [
+    42.4,
+    332.6,
+    90.6,
+    346.6
+  ],
+  "desvantagem-bad-poor-grip": [
+    42.4,
+    445.6,
+    133.2,
+    459.6
+  ],
+  "desvantagem-bestial": [
+    42.4,
+    558.6,
+    83.6,
+    572.6
+  ],
+  "desvantagem-body-of-air": [
+    319.2,
+    235.6,
+    390.3,
+    249.6
+  ],
+  "desvantagem-body-of-water": [
+    319.2,
+    282.6,
+    407.7,
+    296.6
+  ],
+  "desvantagem-cannot-climb": [
+    319.2,
+    329.6,
+    407.6,
+    343.6
+  ],
+  "desvantagem-cannot-swim": [
+    319.2,
+    420.6,
+    403.7,
+    434.6
+  ],
+  "desvantagem-centauroid": [
+    319.2,
+    522.6,
+    389.4,
+    536.6
+  ],
+  "desvantagem-cold-blooded": [
+    319.2,
+    613.6,
+    404.7,
+    627.6
+  ],
+  "desvantagem-dying-race": [
+    25.0,
+    135.1,
+    96.0,
+    149.1
+  ],
+  "desvantagem-fragile": [
+    25.0,
+    303.1,
+    68.0,
+    317.1
+  ],
+  "desvantagem-hive-mentality": [
+    25.0,
+    372.1,
+    117.8,
+    386.1
+  ],
+  "desvantagem-horizontal": [
+    301.8,
+    36.9,
+    368.7,
+    50.9
+  ],
+  "desvantagem-inconvenient-size": [
+    301.8,
+    149.9,
+    409.6,
+    163.9
+  ],
+  "desvantagem-invertebrate": [
+    301.8,
+    562.9,
+    375.9,
+    576.9
+  ],
+  "desvantagem-involuntary-dampen": [
+    301.8,
+    675.9,
+    434.3,
+    689.9
+  ],
+  "desvantagem-no-fine-manipulators": [
+    42.4,
+    36.9,
+    179.3,
+    50.9
+  ],
+  "desvantagem-no-manipulators": [
+    42.4,
+    138.9,
+    148.4,
+    152.9
+  ],
+  "desvantagem-no-natural-healing": [
+    42.4,
+    185.9,
+    165.3,
+    199.9
+  ],
+  "desvantagem-no-reflection": [
+    42.4,
+    221.9,
+    126.4,
+    235.9
+  ],
+  "desvantagem-no-shadow": [
+    42.4,
+    367.9,
+    114.0,
+    381.9
+  ],
+  "desvantagem-nocturnal": [
+    42.4,
+    480.9,
+    104.9,
+    494.9
+  ],
+  "desvantagem-one-fine-manipulator": [
+    42.4,
+    593.9,
+    181.6,
+    607.9
+  ],
+  "desvantagem-pallor": [
+    42.4,
+    662.9,
+    79.5,
+    676.9
+  ],
+  "desvantagem-parasite": [
+    319.2,
+    80.1,
+    368.7,
+    94.1
+  ],
+  "desvantagem-planetbound": [
+    319.2,
+    183.1,
+    397.5,
+    197.1
+  ],
+  "desvantagem-presentient": [
+    319.2,
+    542.1,
+    386.8,
+    556.1
+  ],
+  "desvantagem-reduced-move": [
+    319.2,
+    623.1,
+    409.4,
+    637.1
+  ],
+  "desvantagem-reprogrammable-duty": [
+    25.0,
+    36.9,
+    165.3,
+    50.9
+  ],
+  "desvantagem-self-destruct": [
+    25.0,
+    237.9,
+    104.3,
+    251.9
+  ],
+  "desvantagem-semi-upright": [
+    25.0,
+    306.9,
+    107.2,
+    320.9
+  ],
+  "desvantagem-sessile": [
+    25.0,
+    408.9,
+    64.4,
+    422.9
+  ],
+  "desvantagem-shadow-form": [
+    25.0,
+    499.9,
+    111.1,
+    513.9
+  ],
+  "desvantagem-short-arms": [
+    25.0,
+    546.9,
+    94.0,
+    560.9
+  ],
+  "desvantagem-short-lifespan": [
+    25.0,
+    626.9,
+    114.7,
+    640.9
+  ],
+  "desvantagem-shrinking": [
+    301.9,
+    184.9,
+    362.1,
+    198.9
+  ],
+  "desvantagem-sleepy": [
+    301.9,
+    231.9,
+    345.0,
+    245.9
+  ],
+  "desvantagem-slow-eater": [
+    301.9,
+    421.9,
+    368.8,
+    435.9
+  ],
+  "desvantagem-slow-metabolism": [
+    301.9,
+    614.9,
+    408.5,
+    628.9
+  ],
+  "pericia-bulldancing": [
+    25.0,
+    189.0,
+    78.5,
+    200.0
+  ],
+  "pericia-bullfighting": [
+    25.0,
+    267.0,
+    82.9,
+    278.0
+  ],
+  "pericia-equestrian-acrobatics": [
+    25.0,
+    356.0,
+    130.3,
+    367.0
+  ],
+  "pericia-riding-being-ridden": [
+    301.8,
+    220.5,
+    406.9,
+    231.5
+  ],
+  "pericia-snake-charming": [
+    301.8,
+    343.5,
+    377.4,
+    354.5
+  ],
+  "pericia-appreciate-beauty": [
+    42.4,
+    72.4,
+    130.4,
+    83.4
+  ],
+  "pericia-choreography": [
+    42.4,
+    307.4,
+    106.7,
+    318.4
+  ],
+  "pericia-conducting": [
+    42.4,
+    421.4,
+    95.5,
+    432.4
+  ],
+  "pericia-cyberaxe": [
+    42.4,
+    524.4,
+    85.9,
+    535.4
+  ],
+  "pericia-directing": [
+    42.4,
+    592.4,
+    88.8,
+    603.4
+  ],
+  "pericia-featherworking": [
+    42.4,
+    660.4,
+    115.9,
+    671.4
+  ],
+  "pericia-fight-choreography": [
+    319.2,
+    72.4,
+    413.7,
+    83.4
+  ],
+  "pericia-fire-eating": [
+    319.2,
+    140.4,
+    372.9,
+    151.4
+  ],
+  "pericia-flower-arranging": [
+    319.2,
+    215.4,
+    402.9,
+    226.4
+  ],
+  "pericia-gardening": [
+    319.2,
+    279.4,
+    367.4,
+    290.4
+  ],
+  "pericia-illumination": [
+    319.2,
+    332.4,
+    378.5,
+    343.4
+  ],
+  "pericia-illusion-art": [
+    319.2,
+    409.4,
+    378.6,
+    420.4
+  ],
+  "pericia-juggling": [
+    319.2,
+    455.4,
+    358.2,
+    466.4
+  ],
+  "pericia-lucid-dreaming": [
+    319.2,
+    500.4,
+    394.4,
+    511.4
+  ],
+  "pericia-make-up-tl": [
+    319.2,
+    533.4,
+    375.3,
+    544.4
+  ],
+  "pericia-musical-composition": [
+    319.2,
+    656.4,
+    421.3,
+    667.4
+  ],
+  "pericia-neurophon": [
+    25.0,
+    145.9,
+    74.0,
+    156.9
+  ],
+  "pericia-origami": [
+    25.0,
+    411.9,
+    62.5,
+    422.9
+  ],
+  "pericia-picture-writing": [
+    301.8,
+    36.9,
+    378.7,
+    47.9
+  ],
+  "pericia-punning": [
+    301.8,
+    126.9,
+    338.9,
+    137.9
+  ],
+  "pericia-scene-design": [
+    301.8,
+    271.9,
+    363.6,
+    282.9
+  ],
+  "pericia-sensie-interface-tl": [
+    301.8,
+    350.9,
+    397.7,
+    361.9
+  ],
+  "pericia-stage-combat": [
+    301.8,
+    440.9,
+    363.8,
+    451.9
+  ],
+  "pericia-symbol-drawing": [
+    301.8,
+    542.9,
+    379.4,
+    553.9
+  ],
+  "pericia-video-production-tl": [
+    301.8,
+    588.9,
+    401.4,
+    599.9
+  ],
+  "pericia-weaving": [
+    301.8,
+    711.9,
+    339.6,
+    722.9
+  ],
+  "pericia-body-sense": [
+    42.4,
+    74.0,
+    93.7,
+    85.0
+  ],
+  "pericia-darts": [
+    42.4,
+    320.0,
+    67.1,
+    331.0
+  ],
+  "pericia-flight": [
+    42.4,
+    412.0,
+    71.4,
+    423.0
+  ],
+  "pericia-hiking": [
+    319.2,
+    296.0,
+    349.4,
+    307.0
+  ],
+  "pericia-inertialess-agility": [
+    319.2,
+    330.0,
+    408.2,
+    341.0
+  ],
+  "pericia-lifting": [
+    25.0,
+    36.9,
+    59.1,
+    47.9
+  ],
+  "pericia-low-g-flight-tl": [
+    25.0,
+    114.9,
+    102.7,
+    125.9
+  ],
+  "pericia-riding-flying-person": [
+    25.0,
+    182.9,
+    133.0,
+    193.9
+  ],
+  "pericia-skating": [
+    301.8,
+    36.9,
+    337.1,
+    47.9
+  ],
+  "pericia-tournament-law": [
+    301.8,
+    216.9,
+    379.3,
+    227.9
+  ],
+  "pericia-blowpipe-fukiya": [
+    25.0,
+    295.3,
+    110.9,
+    306.3
+  ],
+  "pericia-body-language": [
+    25.0,
+    351.3,
+    96.6,
+    362.3
+  ],
+  "pericia-boxing": [
+    25.0,
+    661.3,
+    55.4,
+    672.3
+  ],
+  "pericia-cloak": [
+    301.8,
+    515.7,
+    327.1,
+    526.7
+  ],
+  "pericia-fanning": [
+    319.2,
+    346.4,
+    355.0,
+    357.4
+  ],
+  "pericia-fast-draw-knife-from-teeth": [
+    319.2,
+    590.4,
+    451.0,
+    601.4
+  ],
+  "pericia-fencing": [
+    319.2,
+    669.4,
+    354.3,
+    680.4
+  ],
+  "pericia-fire-siphon": [
+    25.0,
+    36.9,
+    79.7,
+    47.9
+  ],
+  "pericia-force-whip-tl": [
+    25.0,
+    169.9,
+    92.5,
+    180.9
+  ],
+  "pericia-garrote": [
+    25.0,
+    237.9,
+    60.0,
+    248.9
+  ],
+  "pericia-harpoon": [
+    25.0,
+    502.9,
+    62.3,
+    513.9
+  ],
+  "pericia-jitte-sai": [
+    25.0,
+    592.9,
+    67.0,
+    603.9
+  ],
+  "pericia-katana": [
+    301.8,
+    135.4,
+    332.4,
+    146.4
+  ],
+  "pericia-kusari-weighted-chain": [
+    301.8,
+    269.4,
+    419.5,
+    280.4
+  ],
+  "pericia-main-gauche": [
+    301.8,
+    623.4,
+    360.3,
+    634.4
+  ],
+  "pericia-monowire-whip": [
+    42.4,
+    344.4,
+    113.5,
+    355.4
+  ],
+  "pericia-parry-missile-weapons": [
+    42.4,
+    521.4,
+    150.1,
+    532.4
+  ],
+  "pericia-sensitivity": [
+    42.4,
+    632.4,
+    96.8,
+    643.4
+  ],
+  "pericia-short-staff": [
+    319.2,
+    146.4,
+    372.6,
+    157.4
+  ],
+  "pericia-shuriken": [
+    319.2,
+    236.4,
+    360.0,
+    247.4
+  ],
+  "pericia-slipping-the-hammer": [
+    319.2,
+    293.4,
+    417.1,
+    304.4
+  ],
+  "pericia-spell-throwing": [
+    319.2,
+    438.4,
+    389.8,
+    449.4
+  ],
+  "pericia-style-analysis": [
+    319.2,
+    554.4,
+    389.5,
+    565.4
+  ],
+  "pericia-sumo-wrestling": [
+    25.0,
+    212.5,
+    96.6,
+    223.5
+  ],
+  "pericia-throwing-rock-dropping": [
+    301.8,
+    36.9,
+    428.8,
+    47.9
+  ],
+  "pericia-throwing-stick": [
+    301.8,
+    126.9,
+    372.5,
+    137.9
+  ],
+  "pericia-tonfa": [
+    301.8,
+    215.9,
+    327.4,
+    226.9
+  ],
+  "pericia-wrestling": [
+    301.8,
+    294.9,
+    346.3,
+    305.9
+  ],
+  "pericia-beverage-making": [
+    25.0,
+    523.7,
+    105.6,
+    534.7
+  ],
+  "pericia-cooperage": [
+    25.0,
+    579.7,
+    73.1,
+    590.7
+  ],
+  "pericia-distilling": [
+    25.0,
+    701.7,
+    73.8,
+    712.7
+  ],
+  "pericia-dyeing": [
+    301.8,
+    466.7,
+    333.4,
+    477.7
+  ],
+  "pericia-fireworks-tl": [
+    301.8,
+    533.7,
+    366.2,
+    544.7
+  ],
+  "pericia-glassblowing": [
+    301.8,
+    590.7,
+    363.9,
+    601.7
+  ],
+  "pericia-masonry": [
+    301.8,
+    646.7,
+    338.3,
+    657.7
+  ],
+  "pericia-needlecraft": [
+    42.4,
+    36.9,
+    96.4,
+    47.9
+  ],
+  "pericia-netmaking": [
+    42.4,
+    114.9,
+    89.4,
+    125.9
+  ],
+  "pericia-shipbuilding-tl-starship": [
+    42.4,
+    181.9,
+    173.6,
+    192.9
+  ],
+  "pericia-stone-knapping": [
+    42.4,
+    282.9,
+    116.2,
+    293.9
+  ],
+  "pericia-tanning": [
+    319.2,
+    36.9,
+    354.9,
+    47.9
+  ],
+  "pericia-tattooing": [
+    319.2,
+    147.9,
+    365.4,
+    158.9
+  ],
+  "pericia-augury": [
+    42.4,
+    510.4,
+    74.5,
+    521.4
+  ],
+  "pericia-autohypnosis": [
+    42.4,
+    589.4,
+    106.6,
+    600.4
+  ],
+  "pericia-blind-fighting": [
+    25.0,
+    36.9,
+    96.3,
+    47.9
+  ],
+  "pericia-blinding-touch": [
+    25.0,
+    389.9,
+    98.1,
+    400.9
+  ],
+  "pericia-body-control": [
+    25.0,
+    535.9,
+    88.3,
+    546.9
+  ],
+  "pericia-breaking-blow": [
+    301.8,
+    36.9,
+    371.3,
+    47.9
+  ],
+  "pericia-change-control": [
+    301.8,
+    357.9,
+    377.2,
+    368.9
+  ],
+  "pericia-chi-treatment": [
+    301.8,
+    502.9,
+    370.9,
+    513.9
+  ],
+  "pericia-dislocating": [
+    301.8,
+    624.9,
+    356.6,
+    635.9
+  ],
+  "pericia-dreaming": [
+    42.4,
+    124.4,
+    85.7,
+    135.4
+  ],
+  "pericia-drunken-fighting": [
+    42.4,
+    246.4,
+    125.1,
+    257.4
+  ],
+  "pericia-fire-walking": [
+    25.0,
+    446.5,
+    87.0,
+    457.5
+  ],
+  "pericia-flying-fists": [
+    25.0,
+    546.5,
+    84.7,
+    557.5
+  ],
+  "pericia-flying-leap": [
+    301.8,
+    91.4,
+    359.5,
+    102.4
+  ],
+  "pericia-hand-of-death": [
+    301.8,
+    271.4,
+    371.0,
+    282.4
+  ],
+  "pericia-hypnotic-hands": [
+    42.4,
+    36.9,
+    118.9,
+    47.9
+  ],
+  "pericia-immovable-stance": [
+    42.4,
+    291.9,
+    126.2,
+    302.9
+  ],
+  "pericia-invisibility-art": [
+    42.4,
+    424.9,
+    119.8,
+    435.9
+  ],
+  "pericia-kiai": [
+    319.2,
+    267.4,
+    339.1,
+    278.4
+  ],
+  "pericia-light-walk": [
+    25.0,
+    36.9,
+    78.2,
+    47.9
+  ],
+  "pericia-meditation": [
+    25.0,
+    392.9,
+    77.4,
+    403.9
+  ],
+  "pericia-mental-strength": [
+    301.8,
+    114.9,
+    380.1,
+    125.9
+  ],
+  "pericia-mountain-heart": [
+    301.8,
+    249.9,
+    376.9,
+    260.9
+  ],
+  "pericia-muscle-reading": [
+    42.4,
+    36.9,
+    116.7,
+    47.9
+  ],
+  "pericia-nei-tan": [
+    319.2,
+    36.9,
+    356.1,
+    47.9
+  ],
+  "pericia-power-blow": [
+    319.2,
+    169.9,
+    373.9,
+    180.9
+  ],
+  "pericia-precognitive-parry": [
+    319.2,
+    428.9,
+    410.6,
+    439.9
+  ],
+  "pericia-pressure-points": [
+    25.0,
+    36.9,
+    100.8,
+    47.9
+  ],
+  "pericia-pressure-secrets": [
+    25.0,
+    535.9,
+    104.4,
+    546.9
+  ],
+  "pericia-push": [
+    301.8,
+    91.4,
+    322.3,
+    102.4
+  ],
+  "pericia-ritual-magic": [
+    301.8,
+    258.4,
+    364.3,
+    269.4
+  ],
+  "pericia-shapeshifting": [
+    301.8,
+    435.4,
+    368.7,
+    446.4
+  ],
+  "pericia-sonar-imaging": [
+    42.4,
+    36.9,
+    110.7,
+    47.9
+  ],
+  "pericia-throwing-art": [
+    42.4,
+    159.9,
+    104.7,
+    170.9
+  ],
+  "pericia-yin-yang-healing": [
+    42.4,
+    316.9,
+    126.9,
+    327.9
+  ],
+  "pericia-zen-archery": [
+    319.2,
+    36.9,
+    376.9,
+    47.9
+  ],
+  "pericia-chess": [
+    42.4,
+    485.0,
+    68.5,
+    496.0
+  ],
+  "pericia-games": [
+    301.8,
+    36.9,
+    329.4,
+    47.9
+  ],
+  "pericia-kite-flying": [
+    301.8,
+    290.9,
+    355.0,
+    301.9
+  ],
+  "pericia-area-knowledge-cyberspace": [
+    301.8,
+    447.6,
+    444.0,
+    458.6
+  ],
+  "pericia-area-knowledge-galaxy": [
+    301.8,
+    515.6,
+    425.3,
+    526.6
+  ],
+  "pericia-bardic-lore": [
+    301.8,
+    627.6,
+    359.1,
+    638.6
+  ],
+  "pericia-hidden-lore": [
+    42.4,
+    36.9,
+    100.4,
+    47.9
+  ],
+  "pericia-performance-ritual": [
+    42.4,
+    544.9,
+    135.5,
+    555.9
+  ],
+  "pericia-rituals-and-ceremonies": [
+    42.4,
+    656.9,
+    157.8,
+    667.9
+  ],
+  "pericia-sacrifice": [
+    319.2,
+    80.9,
+    364.2,
+    91.9
+  ],
+  "pericia-skaldic-lore": [
+    319.2,
+    190.9,
+    381.1,
+    201.9
+  ],
+  "pericia-tea-ceremony": [
+    319.2,
+    521.9,
+    385.2,
+    532.9
+  ],
+  "pericia-alchemy-tl": [
+    25.0,
+    71.2,
+    79.4,
+    82.2
+  ],
+  "pericia-magic-breath": [
+    301.8,
+    624.2,
+    364.0,
+    635.2
+  ],
+  "pericia-magic-jet": [
+    301.8,
+    702.2,
+    347.1,
+    713.2
+  ],
+  "pericia-occultism-demonology": [
+    42.4,
+    157.1,
+    154.6,
+    168.1
+  ],
+  "pericia-rune-lore": [
+    42.4,
+    282.1,
+    90.4,
+    293.1
+  ],
+  "pericia-thaumatology": [
+    319.2,
+    410.1,
+    384.6,
+    421.1
+  ],
+  "pericia-weird-magic": [
+    319.2,
+    645.1,
+    378.0,
+    656.1
+  ],
+  "pericia-pharmacy-tl": [
+    301.8,
+    383.4,
+    363.4,
+    394.4
+  ],
+  "pericia-cryptanalysis-tl": [
+    25.0,
+    705.5,
+    109.5,
+    716.5
+  ],
+  "pericia-cryptography-tl": [
+    301.8,
+    557.9,
+    384.0,
+    568.9
+  ],
+  "pericia-cryptology-tl": [
+    301.8,
+    589.9,
+    371.9,
+    600.9
+  ],
+  "pericia-explosive-ordnance-disposal-tl": [
+    301.8,
+    622.9,
+    461.3,
+    633.9
+  ],
+  "pericia-forward-observer-tl": [
+    42.4,
+    311.4,
+    144.1,
+    322.4
+  ],
+  "pericia-intelligence-analysis-tl": [
+    42.4,
+    544.4,
+    162.7,
+    555.4
+  ],
+  "pericia-no-landing-extraction": [
+    42.4,
+    590.4,
+    153.0,
+    601.4
+  ],
+  "pericia-savoir-faire-military": [
+    319.2,
+    196.9,
+    432.1,
+    207.9
+  ],
+  "pericia-sigint-collection-jamming-tl": [
+    319.2,
+    246.9,
+    472.4,
+    257.9
+  ],
+  "pericia-tactics-naval": [
+    319.2,
+    549.9,
+    395.0,
+    560.9
+  ],
+  "pericia-traffic-analysis-tl": [
+    319.2,
+    689.9,
+    415.7,
+    700.9
+  ],
+  "pericia-animal-guise": [
+    25.0,
+    71.4,
+    88.4,
+    82.4
+  ],
+  "pericia-bow-and-palette": [
+    25.0,
+    317.4,
+    100.5,
+    328.4
+  ],
+  "pericia-cartography-tl": [
+    25.0,
+    542.4,
+    100.0,
+    553.4
+  ],
+  "pericia-flint-sparking": [
+    25.0,
+    592.4,
+    95.0,
+    603.4
+  ],
+  "pericia-hard-hat-diving-tl": [
+    301.8,
+    71.4,
+    398.4,
+    82.4
+  ],
+  "pericia-mimicry": [
+    301.8,
+    381.4,
+    338.5,
+    392.4
+  ],
+  "pericia-open-dress-diving-tl": [
+    301.8,
+    657.4,
+    408.5,
+    668.4
+  ],
+  "pericia-orienteering-tl": [
+    42.4,
+    113.4,
+    120.1,
+    124.4
+  ],
+  "pericia-surveying-tl": [
+    319.2,
+    70.9,
+    382.3,
+    81.9
+  ],
+  "pericia-survival-urban": [
+    319.2,
+    104.9,
+    400.5,
+    115.9
+  ],
+  "pericia-abacus": [
+    42.4,
+    309.7,
+    74.1,
+    320.7
+  ],
+  "pericia-aviation-tl": [
+    42.4,
+    409.7,
+    99.7,
+    420.7
+  ],
+  "pericia-bartender": [
+    42.4,
+    476.7,
+    87.2,
+    487.7
+  ],
+  "pericia-courtesan": [
+    42.4,
+    631.7,
+    89.5,
+    642.7
+  ],
+  "pericia-cyberdeck-operation-tl": [
+    319.2,
+    309.7,
+    437.2,
+    320.7
+  ],
+  "pericia-exorcism": [
+    319.2,
+    460.7,
+    362.3,
+    471.7
+  ],
+  "pericia-fortune-telling": [
+    25.0,
+    278.4,
+    100.2,
+    289.4
+  ],
+  "pericia-musical-notation": [
+    25.0,
+    577.4,
+    108.4,
+    588.4
+  ],
+  "pericia-panhandling": [
+    25.0,
+    644.4,
+    83.7,
+    655.4
+  ],
+  "pericia-sailor-tl": [
+    301.8,
+    168.4,
+    347.9,
+    179.4
+  ],
+  "pericia-temporal-operation-tl": [
+    301.8,
+    246.4,
+    414.2,
+    257.4
+  ],
+  "pericia-typing": [
+    301.8,
+    557.4,
+    331.9,
+    568.4
+  ],
+  "pericia-mind-block": [
+    42.4,
+    150.6,
+    95.4,
+    161.6
+  ],
+  "pericia-paraphysics-tl": [
+    319.2,
+    257.1,
+    392.8,
+    268.1
+  ],
+  "pericia-psionics-tl": [
+    319.2,
+    315.1,
+    376.1,
+    326.1
+  ],
+  "pericia-artificial-intelligence-tl": [
+    42.4,
+    462.5,
+    168.0,
+    473.5
+  ],
+  "pericia-computer-hacking-tl": [
+    319.2,
+    438.0,
+    423.4,
+    449.0
+  ],
+  "pericia-conspiracy-theory": [
+    319.2,
+    673.0,
+    409.2,
+    684.0
+  ],
+  "pericia-cyphering": [
+    301.8,
+    500.4,
+    349.5,
+    511.4
+  ],
+  "pericia-herbalist": [
+    301.8,
+    655.4,
+    348.0,
+    666.4
+  ],
+  "pericia-herbary": [
+    301.8,
+    689.4,
+    338.7,
+    700.4
+  ],
+  "pericia-history-esoteric": [
+    42.4,
+    36.9,
+    127.0,
+    47.9
+  ],
+  "pericia-hydrology-tl": [
+    42.4,
+    121.9,
+    106.9,
+    132.9
+  ],
+  "pericia-hyperspace-physics-tl": [
+    42.4,
+    254.9,
+    152.8,
+    265.9
+  ],
+  "pericia-occultism-vampire": [
+    42.4,
+    493.9,
+    136.3,
+    504.9
+  ],
+  "pericia-oral-literature": [
+    42.4,
+    601.9,
+    118.7,
+    612.9
+  ],
+  "pericia-paleontology": [
+    42.4,
+    653.9,
+    105.3,
+    664.9
+  ],
+  "pericia-philosophy": [
+    319.2,
+    238.5,
+    372.1,
+    249.5
+  ],
+  "pericia-photonics-tl": [
+    319.2,
+    499.0,
+    383.1,
+    510.0
+  ],
+  "pericia-planetology-tl": [
+    319.2,
+    607.5,
+    392.0,
+    618.5
+  ],
+  "pericia-probability-physics-tl": [
+    25.0,
+    124.4,
+    137.0,
+    135.4
+  ],
+  "pericia-science": [
+    25.0,
+    316.4,
+    65.6,
+    327.4
+  ],
+  "pericia-speed-reading": [
+    301.8,
+    113.4,
+    370.5,
+    124.4
+  ],
+  "pericia-temporal-electronics-tl": [
+    301.8,
+    382.4,
+    422.0,
+    393.4
+  ],
+  "pericia-temporal-physics-tl": [
+    301.8,
+    517.4,
+    402.0,
+    528.4
+  ],
+  "pericia-thanatology": [
+    301.8,
+    675.4,
+    361.2,
+    686.4
+  ],
+  "pericia-weird-science": [
+    42.4,
+    180.4,
+    109.6,
+    191.4
+  ],
+  "pericia-xenobiology-tl": [
+    319.2,
+    36.9,
+    393.6,
+    47.9
+  ],
+  "pericia-xenology-tl": [
+    319.2,
+    180.9,
+    379.2,
+    191.9
+  ],
+  "pericia-erotic-art": [
+    42.4,
+    549.8,
+    91.3,
+    560.8
+  ],
+  "pericia-intimidation": [
+    42.4,
+    650.8,
+    103.6,
+    661.8
+  ]
+}

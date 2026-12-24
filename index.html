@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GURPS App - Assistant & Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header glass-panel">
+    <div class="logo">
+      <h2>GURPS DB</h2>
+      <span class="logo-badge">3E</span>
+    </div>
+    <nav class="tab-navigation" aria-label="Abas principais">
+      <button class="tab-btn active" type="button" data-tab="busca">Busca &amp; Catálogo</button>
+      <button class="tab-btn" type="button" data-tab="calculadora">Calculadora &amp; Ficha</button>
+      <button class="tab-btn" type="button" data-tab="fontes">Fontes &amp; Livros</button>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <section id="tab-busca" class="tab-content active">
+      <div class="glass-panel">
+        <div class="search-bar-wrapper">
+          <input type="text" id="input-busca" placeholder="Pesquise por nome, descrição ou use tags ex: tipo:pericia attr:IQ...">
+          <button id="btn-popup-menu" class="btn-gold" type="button">Catálogo A-Z</button>
+        </div>
+
+        <div class="tags-quick-filter">
+          <span style="font-size: 0.85rem; color: var(--text-muted);">Filtros rápidos:</span>
+          <button class="tag-btn" type="button" data-tag="tipo:pericia">Pericia</button>
+          <button class="tag-btn" type="button" data-tag="tipo:vantagem">Vantagem</button>
+          <button class="tag-btn" type="button" data-tag="tipo:desvantagem">Desvantagem</button>
+          <button class="tag-btn" type="button" data-tag="attr:IQ">ST</button>
+          <button class="tag-btn" type="button" data-tag="attr:DX">DX</button>
+          <button class="tag-btn" type="button" data-tag="attr:DX">IQ</button>
+          <button class="tag-btn" type="button" data-tag="attr:DX">HT</button>
+        </div>
+      </div>
+
+      <div id="resultados-busca" class="results-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="tab-calculadora" class="tab-content">
+      <div class="calc-grid">
+        <aside class="sticky-sidebar glass-panel">
+          <h3>Atributos Básicos</h3>
+          <div class="attr-inputs">
+            <div class="attr-field">
+              <label for="attr-st">ST (Força)</label>
+              <div class="number-control">
+                <button class="number-stepper" type="button" data-step="-1" aria-label="Diminuir ST">−</button>
+                <input type="number" id="attr-st" value="10" min="1">
+                <button class="number-stepper" type="button" data-step="1" aria-label="Aumentar ST">+</button>
+              </div>
+            </div>
+            <div class="attr-field">
+              <label for="attr-dx">DX (Destreza)</label>
+              <div class="number-control">
+                <button class="number-stepper" type="button" data-step="-1" aria-label="Diminuir DX">−</button>
+                <input type="number" id="attr-dx" value="10" min="1">
+                <button class="number-stepper" type="button" data-step="1" aria-label="Aumentar DX">+</button>
+              </div>
+            </div>
+            <div class="attr-field">
+              <label for="attr-iq">IQ (Inteligência)</label>
+              <div class="number-control">
+                <button class="number-stepper" type="button" data-step="-1" aria-label="Diminuir IQ">−</button>
+                <input type="number" id="attr-iq" value="10" min="1">
+                <button class="number-stepper" type="button" data-step="1" aria-label="Aumentar IQ">+</button>
+              </div>
+            </div>
+            <div class="attr-field">
+              <label for="attr-ht">HT (Vitalidade)</label>
+              <div class="number-control">
+                <button class="number-stepper" type="button" data-step="-1" aria-label="Diminuir HT">−</button>
+                <input type="number" id="attr-ht" value="10" min="1">
+                <button class="number-stepper" type="button" data-step="1" aria-label="Aumentar HT">+</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="calc-rule-note">Memória Eidética é aplicada ao NH de perícias mentais elegíveis; o custo real investido não muda.</p>
+
+          <div class="glow-panel glass-panel">
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Total de Pontos (PP):</span>
+            <div class="total-points-display" id="total-pp-display">0 PP</div>
+          </div>
+        </aside>
+
+        <div class="glass-panel">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <h3>Lista de Perícias &amp; Traços Escolhidos</h3>
+          </div>
+          <div class="calc-item-picker">
+            <label for="calc-item-search">Buscar item no MB ou Compêndio I</label>
+            <input id="calc-item-search" type="search" autocomplete="off" placeholder="Digite ao menos 2 caracteres">
+            <div class="calc-item-picker-controls">
+              <select id="calc-item-results" aria-label="Resultados da busca" disabled>
+                <option value="">Digite para buscar no catálogo</option>
+              </select>
+              <button id="btn-add-calc-item" class="btn-gold" type="button" disabled>+ Adicionar</button>
+            </div>
+            <p id="calc-item-status" class="calc-item-status" aria-live="polite"></p>
+          </div>
+          <p class="calc-prereq-note">Pré-requisitos: os vínculos ainda não estão estruturados no catálogo. As perícias adicionadas serão marcadas para conferência no livro; isso não bloqueia a ficha.</p>
+
+          <div class="calc-table-scroll">
+            <table class="table-calc">
+              <thead>
+                <tr>
+                  <th>Nome</th>
+                  <th>Tipo / Dificuldade</th>
+                  <th>Pontos investidos</th>
+                  <th>Pontos efetivos</th>
+                  <th>NH Final</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="tabela-ficha-corpo"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-fontes" class="tab-content">
+      <div class="glass-panel">
+        <h3>Acervo de Livros Carregados</h3>
+        <p style="color: var(--text-muted); margin-top: 0.5rem; line-height: 1.6;">
+          Os catálogos de itens estão disponíveis no aplicativo. Para abrir a página de um item no leitor, selecione o PDF correspondente neste navegador:
+        </p>
+        <ul style="margin-top: 1rem; margin-left: 1.5rem; color: var(--text-main); line-height: 1.8;">
+          <li>
+            <strong>MB:</strong> Módulo Básico (Com Apêndice)
+            <label class="book-file-picker" for="pdf-mb">Selecionar PDF do MB
+              <input id="pdf-mb" type="file" accept="application/pdf,.pdf" data-book="MB">
+            </label>
+            <span class="book-file-status" id="status-pdf-mb" role="status">PDF não carregado</span>
+          </li>
+          <li>
+            <strong>CI:</strong> Compêndio I
+            <label class="book-file-picker" for="pdf-ci">Selecionar PDF do CI
+              <input id="pdf-ci" type="file" accept="application/pdf,.pdf" data-book="CI">
+            </label>
+            <span class="book-file-status" id="status-pdf-ci" role="status">PDF não carregado</span>
+          </li>
+          <li>
+            <strong>CII:</strong> Compêndio II
+            <label class="book-file-picker" for="pdf-cii">Selecionar PDF do CII
+              <input id="pdf-cii" type="file" accept="application/pdf,.pdf" data-book="CII">
+            </label>
+            <span class="book-file-status" id="status-pdf-cii" role="status">PDF não carregado</span>
+          </li>
+          <li><strong>PI:</strong> Prontuário de Informações</li>
+        </ul>
+        <p class="book-storage-note">Os PDFs ficam armazenados somente neste navegador. Cada jogador seleciona a própria cópia uma vez por navegador; ela permanece disponível enquanto os dados locais não forem apagados.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal-popup-az" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Índice alfabético">
+    <div class="glass-panel-modal">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+        <h3 style="color: var(--accent-violet);">Navegar por Índice A-Z</h3>
+        <button id="btn-close-modal" type="button" style="background: none; border: none; color: var(--text-main); font-size: 1.2rem; cursor: pointer;">&#10005;</button>
+      </div>
+      <div class="alphabet-grid" id="alphabet-grid"></div>
+    </div>
+  </div>
+
+  <script src="js/busca.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/fontes.js"></script>
+  <script type="module" src="js/calculadora.js"></script>
+</body>
+</html>

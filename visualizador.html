@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leitor de livro - GURPS DB</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/visualizador.css">
+</head>
+<body class="pdf-viewer-page">
+  <header class="pdf-viewer-toolbar">
+    <a class="viewer-back" href="index.html">Voltar ao catálogo</a>
+    <div class="viewer-document-info">
+      <strong id="viewer-item-title">Carregando item...</strong>
+      <span id="viewer-reference"></span>
+    </div>
+    <div class="viewer-controls" aria-label="Controles do PDF">
+      <button id="page-previous" type="button" aria-label="Página anterior">−</button>
+      <span id="page-indicator">-- / --</span>
+      <button id="page-next" type="button" aria-label="Próxima página">+</button>
+      <button id="zoom-out" type="button" aria-label="Diminuir zoom">A−</button>
+      <span id="zoom-indicator">100%</span>
+      <button id="zoom-in" type="button" aria-label="Aumentar zoom">A+</button>
+    </div>
+  </header>
+  <main id="pdf-stage" class="pdf-stage">
+    <p id="viewer-status" class="viewer-status" role="status">Abrindo livro...</p>
+    <div id="pdf-page-wrap" class="pdf-page-wrap" hidden>
+      <canvas id="pdf-canvas" aria-label="Página do livro"></canvas>
+      <div id="pdf-location-highlight" aria-hidden="true" hidden></div>
+    </div>
+  </main>
+  <script type="module" src="js/visualizador.js"></script>
+</body>
+</html>

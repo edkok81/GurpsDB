@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opções de Identidade Visual - GURPS App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #17151f;
+      --muted: #777283;
+      --paper: #f6f4fa;
+      --line: rgba(36, 31, 48, 0.10);
+      --violet: #7c6fe0;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Manrope", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(124, 111, 224, 0.13), transparent 24rem),
+        radial-gradient(circle at 88% 90%, rgba(244, 177, 163, 0.16), transparent 26rem),
+        var(--paper);
+    }
+
+    .page { max-width: 1480px; margin: 0 auto; padding: 48px 32px 64px; }
+    .intro { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 28px; }
+    .intro h1 { margin: 6px 0 8px; font-family: "Outfit", sans-serif; font-size: clamp(32px, 4vw, 52px); line-height: 1; letter-spacing: -0.04em; }
+    .intro p { max-width: 680px; margin: 0; color: var(--muted); line-height: 1.7; }
+    .eyebrow { color: var(--violet); font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
+
+    .concept-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .concept {
+      position: relative;
+      min-height: 760px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: #fff;
+      box-shadow: 0 18px 50px rgba(43, 35, 67, 0.08);
+      transition: transform 220ms ease, box-shadow 220ms ease;
+    }
+    .concept:hover { transform: translateY(-5px); box-shadow: 0 24px 60px rgba(43, 35, 67, 0.14); }
+    .concept-head { display: flex; justify-content: space-between; align-items: center; padding: 18px 20px 12px; }
+    .concept-name { font-family: "Outfit", sans-serif; font-size: 20px; font-weight: 700; }
+    .choice-btn {
+      border: 1px solid currentColor;
+      border-radius: 999px;
+      background: transparent;
+      color: inherit;
+      padding: 8px 12px;
+      font: 700 12px "Manrope", sans-serif;
+      cursor: pointer;
+    }
+    .concept.selected {
+      outline: 3px solid var(--violet);
+      outline-offset: 5px;
+      box-shadow: 0 24px 70px rgba(84, 70, 150, 0.20);
+    }
+    .concept.selected .choice-btn { background: var(--violet); color: #fff; border-color: var(--violet); }
+
+    .preview { height: 470px; margin: 0 12px 12px; overflow: hidden; border-radius: 20px; }
+    .appbar { height: 58px; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; }
+    .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; }
+    .brand-mark { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 9px; font-size: 12px; }
+    .nav { display: flex; gap: 5px; }
+    .nav span { border-radius: 8px; padding: 7px 9px; font-size: 10px; }
+    .search { display: flex; align-items: center; gap: 8px; height: 48px; margin: 12px 14px 10px; padding: 0 12px; border-radius: 14px; }
+    .search-line { flex: 1; height: 7px; border-radius: 999px; opacity: 0.55; }
+    .search-button { width: 70px; height: 27px; border-radius: 9px; }
+    .filters { display: flex; gap: 6px; margin: 0 14px 12px; }
+    .chip { height: 22px; border-radius: 999px; padding: 5px 8px; font-size: 9px; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; padding: 0 14px; }
+    .item-card { min-height: 118px; padding: 12px; border-radius: 16px; }
+    .item-card strong { display: block; margin-bottom: 7px; font-size: 12px; }
+    .item-card p { margin: 0; height: 5px; border-radius: 99px; opacity: 0.35; }
+    .item-card p + p { width: 72%; margin-top: 6px; }
+    .card-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 19px; }
+    .score { min-width: 42px; height: 24px; display: grid; place-items: center; border-radius: 8px; font-size: 9px; font-weight: 800; }
+
+    .meta { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 14px 20px 20px; }
+    .meta-block { min-height: 76px; border-top: 1px solid var(--line); padding-top: 12px; }
+    .meta-label { display: block; margin-bottom: 7px; color: var(--muted); font-size: 10px; font-weight: 800; letter-spacing: 0.10em; text-transform: uppercase; }
+    .palette { display: flex; gap: 6px; }
+    .swatch { width: 28px; height: 28px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.25); }
+    .font-name { font-size: 13px; font-weight: 800; }
+
+    /* Aurora */
+    .aurora { background: #fbfaff; }
+    .aurora .preview {
+      color: #f8f8ff;
+      background:
+        radial-gradient(circle at 92% 8%, rgba(149, 135, 255, 0.24), transparent 11rem),
+        linear-gradient(145deg, #17182b 0%, #20223a 60%, #29263f 100%);
+      font-family: "Outfit", sans-serif;
+    }
+    .aurora .brand-mark { background: #a99df7; color: #25213c; box-shadow: 0 0 16px rgba(169,157,247,0.5); }
+    .aurora .nav span.active { background: rgba(169,157,247,0.18); color: #dcd7ff; box-shadow: inset 0 0 0 1px rgba(169,157,247,0.25); }
+    .aurora .search { background: rgba(255,255,255,0.055); border: 1px solid rgba(255,255,255,0.09); backdrop-filter: blur(12px); }
+    .aurora .search-line { background: #c7c3df; }
+    .aurora .search-button { background: #f2b7ae; box-shadow: 0 0 18px rgba(242,183,174,0.22); }
+    .aurora .chip { background: rgba(255,255,255,0.055); color: #bab6c9; border: 1px solid rgba(255,255,255,0.07); }
+    .aurora .chip:nth-child(2) { color: #a8e0cf; border-color: rgba(168,224,207,0.24); }
+    .aurora .item-card { background: rgba(255,255,255,0.065); border: 1px solid rgba(255,255,255,0.085); backdrop-filter: blur(14px); box-shadow: 0 12px 28px rgba(7,8,22,0.16); }
+    .aurora .item-card:nth-child(1) { box-shadow: 0 0 22px rgba(169,157,247,0.12), inset 3px 0 #a99df7; }
+    .aurora .item-card:nth-child(2) { box-shadow: 0 0 22px rgba(168,224,207,0.10), inset 3px 0 #a8e0cf; }
+    .aurora .item-card:nth-child(3) { box-shadow: 0 0 22px rgba(242,183,174,0.10), inset 3px 0 #f2b7ae; }
+    .aurora .item-card:nth-child(4) { box-shadow: 0 0 22px rgba(244,210,133,0.10), inset 3px 0 #f4d285; }
+    .aurora .item-card p { background: #dedbea; }
+    .aurora .score { background: rgba(169,157,247,0.16); color: #dcd7ff; }
+
+    /* Orbit */
+    .orbit { background: #fffaf8; }
+    .orbit .preview {
+      color: #3f3140;
+      background: linear-gradient(145deg, #fffaf6 0%, #f5edf4 100%);
+      font-family: "Quicksand", sans-serif;
+    }
+    .orbit .appbar { background: rgba(255,255,255,0.62); border-bottom: 1px solid rgba(96,69,91,0.08); }
+    .orbit .brand-mark { background: #7e77bd; color: #fff; box-shadow: 0 5px 14px rgba(126,119,189,0.24); }
+    .orbit .nav span.active { background: #eeeafa; color: #695fa5; }
+    .orbit .search { background: rgba(255,255,255,0.82); border: 1px solid rgba(114,91,112,0.10); box-shadow: 0 8px 22px rgba(112,82,107,0.07); }
+    .orbit .search-line { background: #aaa0aa; }
+    .orbit .search-button { background: #9dcab9; box-shadow: 0 5px 12px rgba(95,156,133,0.18); }
+    .orbit .chip { background: #fff; color: #746876; border: 1px solid #eee6ec; }
+    .orbit .chip:nth-child(2) { background: #f2edf9; color: #786da8; }
+    .orbit .item-card { background: rgba(255,255,255,0.82); border: 1px solid rgba(111,89,106,0.08); box-shadow: 0 8px 18px rgba(111,89,106,0.07); }
+    .orbit .item-card:nth-child(1) { border-top: 3px solid #a69ed2; }
+    .orbit .item-card:nth-child(2) { border-top: 3px solid #9fcab5; }
+    .orbit .item-card:nth-child(3) { border-top: 3px solid #ecaead; }
+    .orbit .item-card:nth-child(4) { border-top: 3px solid #e8c98a; }
+    .orbit .item-card p { background: #bdb1bd; }
+    .orbit .score { background: #edeafa; color: #68609a; }
+
+    /* Eclipse */
+    .eclipse { background: #14141a; color: #f5f2f5; }
+    .eclipse .preview {
+      color: #efedf4;
+      background:
+        radial-gradient(circle at 15% 100%, rgba(196,132,186,0.12), transparent 11rem),
+        radial-gradient(circle at 90% 10%, rgba(111,178,192,0.11), transparent 10rem),
+        #16161d;
+      font-family: "Manrope", sans-serif;
+    }
+    .eclipse .appbar { background: rgba(255,255,255,0.025); border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .eclipse .brand-mark { background: #d6b2df; color: #28212e; box-shadow: 0 0 18px rgba(214,178,223,0.22); }
+    .eclipse .nav span.active { background: rgba(214,178,223,0.10); color: #dfc2e6; }
+    .eclipse .search { background: rgba(0,0,0,0.18); border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 12px 30px rgba(0,0,0,0.16); }
+    .eclipse .search-line { background: #aaa4b0; }
+    .eclipse .search-button { background: #91c7c9; box-shadow: 0 0 16px rgba(145,199,201,0.18); }
+    .eclipse .chip { background: rgba(255,255,255,0.04); color: #aaa4b0; border: 1px solid rgba(255,255,255,0.07); }
+    .eclipse .chip:nth-child(2) { color: #d8b6df; border-color: rgba(216,182,223,0.18); }
+    .eclipse .item-card { background: rgba(255,255,255,0.045); border: 1px solid rgba(255,255,255,0.07); }
+    .eclipse .item-card:nth-child(1) { box-shadow: inset 0 0 18px rgba(216,182,223,0.07), inset 2px 0 #d8b6df; }
+    .eclipse .item-card:nth-child(2) { box-shadow: inset 0 0 18px rgba(145,199,201,0.07), inset 2px 0 #91c7c9; }
+    .eclipse .item-card:nth-child(3) { box-shadow: inset 0 0 18px rgba(224,177,151,0.07), inset 2px 0 #e0b197; }
+    .eclipse .item-card:nth-child(4) { box-shadow: inset 0 0 18px rgba(227,202,137,0.07), inset 2px 0 #e3ca89; }
+    .eclipse .item-card p { background: #d8d4dc; }
+    .eclipse .score { background: rgba(216,182,223,0.10); color: #e1c1e7; }
+    .eclipse .meta-label { color: #aaa4b0; }
+    .eclipse .meta-block { border-top-color: rgba(255,255,255,0.08); }
+
+    @media (max-width: 1100px) { .concept-grid { grid-template-columns: 1fr; } .concept { min-height: auto; } .preview { height: 430px; } }
+    @media (max-width: 650px) { .page { padding: 28px 14px 40px; } .intro { align-items: start; flex-direction: column; } .cards { grid-template-columns: 1fr; } .cards .item-card:nth-last-child(-n+2) { display: none; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <div>
+        <span class="eyebrow">Direções visuais</span>
+        <h1>Escolha a atmosfera certa.</h1>
+      </div>
+      <p>Três sistemas completos para o GURPS App: todos preservam legibilidade e hierarquia, mas exploram transparência, brilho e categorização por cor em intensidades diferentes.</p>
+    </header>
+
+    <section class="concept-grid">
+      <article class="concept aurora">
+        <header class="concept-head">
+          <span class="concept-name">01 · Aurora</span>
+          <button class="choice-btn" type="button" data-choice="Aurora">Selecionar Aurora</button>
+        </header>
+        <div class="preview">
+          <div class="appbar">
+            <div class="brand"><span class="brand-mark">G</span> GURPS</div>
+            <div class="nav"><span class="active">Catálogo</span><span>Ficha</span></div>
+          </div>
+          <div class="search"><span class="search-line"></span><span class="search-button"></span></div>
+          <div class="filters"><span class="chip">Perícias</span><span class="chip">Vantagens</span><span class="chip">Desvantagens</span></div>
+          <div class="cards">
+            <div class="item-card"><strong>Memória Eidética</strong><p></p><p></p><div class="card-foot"><span class="chip">Vantagem</span><span class="score">30 PP</span></div></div>
+            <div class="item-card"><strong>Alquimia</strong><p></p><p></p><div class="card-foot"><span class="chip">Perícia</span><span class="score">NH 12</span></div></div>
+            <div class="item-card"><strong>Voz Melodiosa</strong><p></p><p></p><div class="card-foot"><span class="chip">Vantagem</span><span class="score">10 PP</span></div></div>
+            <div class="item-card"><strong>Sentidos Aguçados</strong><p></p><p></p><div class="card-foot"><span class="chip">Sensorial</span><span class="score">5 PP</span></div></div>
+          </div>
+        </div>
+        <div class="meta">
+          <div class="meta-block"><span class="meta-label">Paleta</span><div class="palette"><span class="swatch" style="background:#17182b"></span><span class="swatch" style="background:#a99df7"></span><span class="swatch" style="background:#a8e0cf"></span><span class="swatch" style="background:#f2b7ae"></span><span class="swatch" style="background:#f4d285"></span></div></div>
+          <div class="meta-block"><span class="meta-label">Tipografia</span><span class="font-name" style="font-family:'Outfit',sans-serif">Outfit + Manrope</span></div>
+        </div>
+      </article>
+
+      <article class="concept orbit">
+        <header class="concept-head">
+          <span class="concept-name">02 · Orbit</span>
+          <button class="choice-btn" type="button" data-choice="Orbit">Selecionar Orbit</button>
+        </header>
+        <div class="preview">
+          <div class="appbar">
+            <div class="brand"><span class="brand-mark">G</span> GURPS</div>
+            <div class="nav"><span class="active">Catálogo</span><span>Ficha</span></div>
+          </div>
+          <div class="search"><span class="search-line"></span><span class="search-button"></span></div>
+          <div class="filters"><span class="chip">Perícias</span><span class="chip">Vantagens</span><span class="chip">Desvantagens</span></div>
+          <div class="cards">
+            <div class="item-card"><strong>Memória Eidética</strong><p></p><p></p><div class="card-foot"><span class="chip">Vantagem</span><span class="score">30 PP</span></div></div>
+            <div class="item-card"><strong>Alquimia</strong><p></p><p></p><div class="card-foot"><span class="chip">Perícia</span><span class="score">NH 12</span></div></div>
+            <div class="item-card"><strong>Voz Melodiosa</strong><p></p><p></p><div class="card-foot"><span class="chip">Vantagem</span><span class="score">10 PP</span></div></div>
+            <div class="item-card"><strong>Sentidos Aguçados</strong><p></p><p></p><div class="card-foot"><span class="chip">Sensorial</span><span class="score">5 PP</span></div></div>
+          </div>
+        </div>
+        <div class="meta">
+          <div class="meta-block"><span class="meta-label">Paleta</span><div class="palette"><span class="swatch" style="background:#fffaf6"></span><span class="swatch" style="background:#a69ed2"></span><span class="swatch" style="background:#9fcab5"></span><span class="swatch" style="background:#ecaead"></span><span class="swatch" style="background:#e8c98a"></span></div></div>
+          <div class="meta-block"><span class="meta-label">Tipografia</span><span class="font-name" style="font-family:'Quicksand',sans-serif">Quicksand + Manrope</span></div>
+        </div>
+      </article>
+
+      <article class="concept eclipse">
+        <header class="concept-head">
+          <span class="concept-name">03 · Eclipse</span>
+          <button class="choice-btn" type="button" data-choice="Eclipse">Selecionar Eclipse</button>
+        </header>
+        <div class="preview">
+          <div class="appbar">
+            <div class="brand"><span class="brand-mark">G</span> GURPS</div>
+            <div class="nav"><span class="active">Catálogo</span><span>Ficha</span></div>
+          </div>
+          <div class="search"><span class="search-line"></span><span class="search-button"></span></div>
+          <div class="filters"><span class="chip">Perícias</span><span class="chip">Vantagens</span><span class="chip">Desvantagens</span></div>
+          <div class="cards">
+            <div class="item-card"><strong>Memória Eidética</strong><p></p><p></p><div class="card-foot"><span class="chip">Vantagem</span><span class="score">30 PP</span></div></div>
+            <div class="item-card"><strong>Alquimia</strong><p></p><p></p><div class="card-foot"><span class="chip">Perícia</span><span class="score">NH 12</span></div></div>
+            <div class="item-card"><strong>Voz Melodiosa</strong><p></p><p></p><div class="card-foot"><span class="chip">Vantagem</span><span class="score">10 PP</span></div></div>
+            <div class="item-card"><strong>Sentidos Aguçados</strong><p></p><p></p><div class="card-foot"><span class="chip">Sensorial</span><span class="score">5 PP</span></div></div>
+          </div>
+        </div>
+        <div class="meta">
+          <div class="meta-block"><span class="meta-label">Paleta</span><div class="palette"><span class="swatch" style="background:#16161d"></span><span class="swatch" style="background:#d8b6df"></span><span class="swatch" style="background:#91c7c9"></span><span class="swatch" style="background:#e0b197"></span><span class="swatch" style="background:#e3ca89"></span></div></div>
+          <div class="meta-block"><span class="meta-label">Tipografia</span><span class="font-name" style="font-family:'Manrope',sans-serif">Manrope Rounded</span></div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll("[data-choice]").forEach((button) => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll(".concept").forEach((concept) => {
+          concept.classList.remove("selected");
+        });
+        document.querySelectorAll(".choice-btn").forEach((item) => {
+          item.textContent = `Selecionar ${item.dataset.choice}`;
+        });
+
+        const concept = button.closest(".concept");
+        concept.classList.add("selected");
+        button.textContent = `${button.dataset.choice} selecionada`;
+        localStorage.setItem("gurps-visual-choice", button.dataset.choice);
+      });
+    });
+
+    const savedChoice = localStorage.getItem("gurps-visual-choice");
+    if (savedChoice) {
+      const savedButton = document.querySelector(`[data-choice="${savedChoice}"]`);
+      if (savedButton) savedButton.click();
+    }
+  </script>
+</body>
+</html>

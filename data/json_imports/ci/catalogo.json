@@ -1,0 +1,6308 @@
+[
+  {
+    "nome": "360-Degree Vision",
+    "tipo": "vantagem",
+    "custo": "25 points",
+    "pagina_pdf": 70,
+    "fonte": "CI",
+    "id": "vantagem-360-degree-vision",
+    "nome_pt": "Visão de 360 Graus"
+  },
+  {
+    "nome": "3D Spatial Sense",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 33,
+    "fonte": "CI",
+    "id": "vantagem-3d-spatial-sense",
+    "nome_pt": "Sentido Espacial 3D"
+  },
+  {
+    "nome": "Absorption",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 51,
+    "fonte": "CI",
+    "id": "vantagem-absorption",
+    "nome_pt": "Absorção"
+  },
+  {
+    "nome": "Acceleration Tolerance",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 21,
+    "fonte": "CI",
+    "id": "vantagem-acceleration-tolerance",
+    "nome_pt": "Tolerância à Aceleração"
+  },
+  {
+    "nome": "Administrative Rank",
+    "tipo": "vantagem",
+    "custo": "5 points/level",
+    "pagina_pdf": 21,
+    "fonte": "CI",
+    "id": "vantagem-administrative-rank",
+    "nome_pt": "Posto Administrativo"
+  },
+  {
+    "nome": "Alcohol Tolerance",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 21,
+    "fonte": "CI",
+    "id": "vantagem-alcohol-tolerance",
+    "nome_pt": "Tolerância ao Álcool"
+  },
+  {
+    "nome": "Ally (Unwilling)",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 21,
+    "fonte": "CI",
+    "id": "vantagem-ally-unwilling",
+    "nome_pt": "Aliado (Relutante)"
+  },
+  {
+    "nome": "Ally Group",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 21,
+    "fonte": "CI",
+    "id": "vantagem-ally-group",
+    "nome_pt": "Grupo de Aliados"
+  },
+  {
+    "nome": "Ally Group (Unwilling)",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 22,
+    "fonte": "CI",
+    "id": "vantagem-ally-group-unwilling",
+    "nome_pt": "Grupo de Aliados (Relutante)"
+  },
+  {
+    "nome": "Altered Time Rate",
+    "tipo": "vantagem",
+    "custo": "100 points/level",
+    "pagina_pdf": 51,
+    "fonte": "CI",
+    "id": "vantagem-altered-time-rate",
+    "nome_pt": "Taxa Temporal Alterada"
+  },
+  {
+    "nome": "Alternate Identity",
+    "tipo": "vantagem",
+    "custo": "15 or 5 points",
+    "pagina_pdf": 22,
+    "fonte": "CI",
+    "id": "vantagem-alternate-identity",
+    "nome_pt": "Identidade Alternativa"
+  },
+  {
+    "nome": "Amphibious",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 51,
+    "fonte": "CI",
+    "id": "vantagem-amphibious",
+    "nome_pt": "Anfíbio"
+  },
+  {
+    "nome": "Animal Form",
+    "tipo": "vantagem",
+    "custo": "100 points/form",
+    "pagina_pdf": 35,
+    "fonte": "CI",
+    "id": "vantagem-animal-form",
+    "nome_pt": "Forma Animal"
+  },
+  {
+    "nome": "Armor",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 51,
+    "fonte": "CI",
+    "id": "vantagem-armor",
+    "nome_pt": "Armadura"
+  },
+  {
+    "nome": "Autotrance",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 22,
+    "fonte": "CI",
+    "id": "vantagem-autotrance",
+    "nome_pt": "Autotransse"
+  },
+  {
+    "nome": "Awareness",
+    "tipo": "vantagem",
+    "custo": "15/35 points",
+    "pagina_pdf": 35,
+    "fonte": "CI",
+    "id": "vantagem-awareness",
+    "nome_pt": "Percepção"
+  },
+  {
+    "nome": "Bardic Immunity",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 23,
+    "fonte": "CI",
+    "id": "vantagem-bardic-immunity",
+    "nome_pt": "Imunidade Bárdica"
+  },
+  {
+    "nome": "Beast-Kin",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 23,
+    "fonte": "CI",
+    "id": "vantagem-beast-kin",
+    "nome_pt": "Afinidade com Animais"
+  },
+  {
+    "nome": "Being of Pure Thought",
+    "tipo": "vantagem",
+    "custo": "290 points",
+    "pagina_pdf": 36,
+    "fonte": "CI",
+    "id": "vantagem-being-of-pure-thought",
+    "nome_pt": "Ser de Pensamento Puro"
+  },
+  {
+    "nome": "Bioelectric Shock",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 52,
+    "fonte": "CI",
+    "id": "vantagem-bioelectric-shock",
+    "nome_pt": "Choque Bioelétrico"
+  },
+  {
+    "nome": "Bite",
+    "tipo": "vantagem",
+    "custo": "30 points + 5 points/+1 damage",
+    "pagina_pdf": 52,
+    "fonte": "CI",
+    "id": "vantagem-bite",
+    "nome_pt": "Mordida"
+  },
+  {
+    "nome": "Blessed",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 36,
+    "fonte": "CI",
+    "id": "vantagem-blessed",
+    "nome_pt": "Abençoado"
+  },
+  {
+    "nome": "Body of Air",
+    "tipo": "vantagem",
+    "custo": "50 points",
+    "pagina_pdf": 52,
+    "fonte": "CI",
+    "id": "vantagem-body-of-air",
+    "nome_pt": "Corpo de Ar"
+  },
+  {
+    "nome": "Body of Earth",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 52,
+    "fonte": "CI",
+    "id": "vantagem-body-of-earth",
+    "nome_pt": "Corpo de Terra"
+  },
+  {
+    "nome": "Body of Fire",
+    "tipo": "vantagem",
+    "custo": "5 points/level",
+    "pagina_pdf": 52,
+    "fonte": "CI",
+    "id": "vantagem-body-of-fire",
+    "nome_pt": "Corpo de Fogo"
+  },
+  {
+    "nome": "Body of Ice",
+    "tipo": "vantagem",
+    "custo": "25 points",
+    "pagina_pdf": 52,
+    "fonte": "CI",
+    "id": "vantagem-body-of-ice",
+    "nome_pt": "Corpo de Gelo"
+  },
+  {
+    "nome": "Body of Metal",
+    "tipo": "vantagem",
+    "custo": "9 points/level",
+    "pagina_pdf": 52,
+    "fonte": "CI",
+    "id": "vantagem-body-of-metal",
+    "nome_pt": "Corpo de Metal"
+  },
+  {
+    "nome": "Body of Stone",
+    "tipo": "vantagem",
+    "custo": "8 points/level",
+    "pagina_pdf": 53,
+    "fonte": "CI",
+    "id": "vantagem-body-of-stone",
+    "nome_pt": "Corpo de Pedra"
+  },
+  {
+    "nome": "Body of Water",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 53,
+    "fonte": "CI",
+    "id": "vantagem-body-of-water",
+    "nome_pt": "Corpo de Água"
+  },
+  {
+    "nome": "Bouncing",
+    "tipo": "vantagem",
+    "custo": "12 points/level",
+    "pagina_pdf": 53,
+    "fonte": "CI",
+    "id": "vantagem-bouncing",
+    "nome_pt": "Elasticidade"
+  },
+  {
+    "nome": "Brachiator",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 53,
+    "fonte": "CI",
+    "id": "vantagem-brachiator",
+    "nome_pt": "Braquiador"
+  },
+  {
+    "nome": "Breath-Holding",
+    "tipo": "vantagem",
+    "custo": "2 points/level",
+    "pagina_pdf": 23,
+    "fonte": "CI",
+    "id": "vantagem-breath-holding",
+    "nome_pt": "Retenção de Respiração"
+  },
+  {
+    "nome": "Broadcast",
+    "tipo": "vantagem",
+    "custo": "3 points/level",
+    "pagina_pdf": 53,
+    "fonte": "CI",
+    "id": "vantagem-broadcast",
+    "nome_pt": "Transmissão"
+  },
+  {
+    "nome": "Cast Iron Stomach",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 53,
+    "fonte": "CI",
+    "id": "vantagem-cast-iron-stomach",
+    "nome_pt": "Estômago de Ferro"
+  },
+  {
+    "nome": "Catfall",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 53,
+    "fonte": "CI",
+    "id": "vantagem-catfall",
+    "nome_pt": "Queda Felina"
+  },
+  {
+    "nome": "Chameleon",
+    "tipo": "vantagem",
+    "custo": "7 points/level",
+    "pagina_pdf": 53,
+    "fonte": "CI",
+    "id": "vantagem-chameleon",
+    "nome_pt": "Camuflagem"
+  },
+  {
+    "nome": "Channeling",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 36,
+    "fonte": "CI",
+    "id": "vantagem-channeling",
+    "nome_pt": "Canalização"
+  },
+  {
+    "nome": "Chronolocation",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 23,
+    "fonte": "CI",
+    "id": "vantagem-chronolocation",
+    "nome_pt": "Cronolocalização"
+  },
+  {
+    "nome": "Claim to Hospitality",
+    "tipo": "vantagem",
+    "custo": "1 to 10 points",
+    "pagina_pdf": 23,
+    "fonte": "CI",
+    "id": "vantagem-claim-to-hospitality",
+    "nome_pt": "Direito à Hospitalidade"
+  },
+  {
+    "nome": "Claws",
+    "tipo": "vantagem",
+    "custo": "15/25/40/55 points",
+    "pagina_pdf": 53,
+    "fonte": "CI",
+    "id": "vantagem-claws",
+    "nome_pt": "Garras"
+  },
+  {
+    "nome": "Clerical Investment",
+    "tipo": "vantagem",
+    "custo": "5 points/level",
+    "pagina_pdf": 24,
+    "fonte": "CI",
+    "id": "vantagem-clerical-investment",
+    "nome_pt": "Investidura Clerical"
+  },
+  {
+    "nome": "Clerical Magic",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 37,
+    "fonte": "CI",
+    "id": "vantagem-clerical-magic",
+    "nome_pt": "Magia Clerical"
+  },
+  {
+    "nome": "Clinging",
+    "tipo": "vantagem",
+    "custo": "25 points",
+    "pagina_pdf": 53,
+    "fonte": "CI",
+    "id": "vantagem-clinging",
+    "nome_pt": "Aderência"
+  },
+  {
+    "nome": "Collected",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 24,
+    "fonte": "CI",
+    "id": "vantagem-collected",
+    "nome_pt": "Despreocupado"
+  },
+  {
+    "nome": "Composed",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 24,
+    "fonte": "CI",
+    "id": "vantagem-composed",
+    "nome_pt": "Compostura"
+  },
+  {
+    "nome": "Constriction Attack",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 54,
+    "fonte": "CI",
+    "id": "vantagem-constriction-attack",
+    "nome_pt": "Ataque de Constrição"
+  },
+  {
+    "nome": "Contacts",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 24,
+    "fonte": "CI",
+    "id": "vantagem-contacts",
+    "nome_pt": "Contatos"
+  },
+  {
+    "nome": "Cool",
+    "tipo": "vantagem",
+    "custo": "1 point",
+    "pagina_pdf": 25,
+    "fonte": "CI",
+    "id": "vantagem-cool",
+    "nome_pt": "Frieza"
+  },
+  {
+    "nome": "Costume",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 54,
+    "fonte": "CI",
+    "id": "vantagem-costume",
+    "nome_pt": "Traje"
+  },
+  {
+    "nome": "Courtesy Rank",
+    "tipo": "vantagem",
+    "custo": "1 point/level",
+    "pagina_pdf": 25,
+    "fonte": "CI",
+    "id": "vantagem-courtesy-rank",
+    "nome_pt": "Posto por Cortesia"
+  },
+  {
+    "nome": "Cultural Adaptability",
+    "tipo": "vantagem",
+    "custo": "25 points",
+    "pagina_pdf": 25,
+    "fonte": "CI",
+    "id": "vantagem-cultural-adaptability",
+    "nome_pt": "Adaptabilidade Cultural"
+  },
+  {
+    "nome": "Damage Resistance",
+    "tipo": "vantagem",
+    "custo": "3 points/level",
+    "pagina_pdf": 54,
+    "fonte": "CI",
+    "id": "vantagem-damage-resistance",
+    "nome_pt": "Resistência a Danos"
+  },
+  {
+    "nome": "Daredevil",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 25,
+    "fonte": "CI",
+    "id": "vantagem-daredevil",
+    "nome_pt": "Destemido"
+  },
+  {
+    "nome": "Dark Vision",
+    "tipo": "vantagem",
+    "custo": "25 points",
+    "pagina_pdf": 54,
+    "fonte": "CI",
+    "id": "vantagem-dark-vision",
+    "nome_pt": "Visão no Escuro"
+  },
+  {
+    "nome": "Decreased Life Support",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 54,
+    "fonte": "CI",
+    "id": "vantagem-decreased-life-support",
+    "nome_pt": "Suporte Vital Reduzido"
+  },
+  {
+    "nome": "Deep Sleeper",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 25,
+    "fonte": "CI",
+    "id": "vantagem-deep-sleeper",
+    "nome_pt": "Dorminhoco Profundo"
+  },
+  {
+    "nome": "Destiny",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 37,
+    "fonte": "CI",
+    "id": "vantagem-destiny",
+    "nome_pt": "Destino"
+  },
+  {
+    "nome": "Diplomatic Immunity",
+    "tipo": "vantagem",
+    "custo": "20 points",
+    "pagina_pdf": 26,
+    "fonte": "CI",
+    "id": "vantagem-diplomatic-immunity",
+    "nome_pt": "Imunidade Diplomática"
+  },
+  {
+    "nome": "Discriminatory Smell",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 54,
+    "fonte": "CI",
+    "id": "vantagem-discriminatory-smell",
+    "nome_pt": "Olfato Discriminatório"
+  },
+  {
+    "nome": "Discriminatory Taste",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 55,
+    "fonte": "CI",
+    "id": "vantagem-discriminatory-taste",
+    "nome_pt": "Paladar Discriminatório"
+  },
+  {
+    "nome": "Disease-Resistant",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 26,
+    "fonte": "CI",
+    "id": "vantagem-disease-resistant",
+    "nome_pt": "Resistência a Doenças"
+  },
+  {
+    "nome": "Divination Talent",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 38,
+    "fonte": "CI",
+    "id": "vantagem-divination-talent",
+    "nome_pt": "Talento de Adivinhação"
+  },
+  {
+    "nome": "Divine Favor",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 38,
+    "fonte": "CI",
+    "id": "vantagem-divine-favor",
+    "nome_pt": "Favor Divino"
+  },
+  {
+    "nome": "Doesn’t Breathe",
+    "tipo": "vantagem",
+    "custo": "20 points",
+    "pagina_pdf": 55,
+    "fonte": "CI",
+    "id": "vantagem-doesn-t-breathe",
+    "nome_pt": "Não Respira"
+  },
+  {
+    "nome": "Doesn’t Eat or Drink",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 55,
+    "fonte": "CI",
+    "id": "vantagem-doesn-t-eat-or-drink",
+    "nome_pt": "Não Come Nem Bebe"
+  },
+  {
+    "nome": "Doesn’t Sleep",
+    "tipo": "vantagem",
+    "custo": "20 points",
+    "pagina_pdf": 55,
+    "fonte": "CI",
+    "id": "vantagem-doesn-t-sleep",
+    "nome_pt": "Não Dorme"
+  },
+  {
+    "nome": "Dominance",
+    "tipo": "vantagem",
+    "custo": "5 points +",
+    "pagina_pdf": 55,
+    "fonte": "CI",
+    "id": "vantagem-dominance",
+    "nome_pt": "Dominância"
+  },
+  {
+    "nome": "Drug Factory",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 55,
+    "fonte": "CI",
+    "id": "vantagem-drug-factory",
+    "nome_pt": "Fábrica de Drogas"
+  },
+  {
+    "nome": "Duplication",
+    "tipo": "vantagem",
+    "custo": "75 points/copy",
+    "pagina_pdf": 55,
+    "fonte": "CI",
+    "id": "vantagem-duplication",
+    "nome_pt": "Duplicação"
+  },
+  {
+    "nome": "Early Maturation",
+    "tipo": "vantagem",
+    "custo": "5 points/level",
+    "pagina_pdf": 55,
+    "fonte": "CI",
+    "id": "vantagem-early-maturation",
+    "nome_pt": "Maturação Precoce"
+  },
+  {
+    "nome": "Elastic Skin",
+    "tipo": "vantagem",
+    "custo": "20 points",
+    "pagina_pdf": 55,
+    "fonte": "CI",
+    "id": "vantagem-elastic-skin",
+    "nome_pt": "Pele Elástica"
+  },
+  {
+    "nome": "Enhanced Block",
+    "tipo": "vantagem",
+    "custo": "6 points",
+    "pagina_pdf": 26,
+    "fonte": "CI",
+    "id": "vantagem-enhanced-block",
+    "nome_pt": "Bloqueio Aprimorado"
+  },
+  {
+    "nome": "Enhanced Dodge",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 26,
+    "fonte": "CI",
+    "id": "vantagem-enhanced-dodge",
+    "nome_pt": "Esquiva Aprimorada"
+  },
+  {
+    "nome": "Enhanced Move",
+    "tipo": "vantagem",
+    "custo": "10 points/level",
+    "pagina_pdf": 56,
+    "fonte": "CI",
+    "id": "vantagem-enhanced-move",
+    "nome_pt": "Movimento Aprimorado"
+  },
+  {
+    "nome": "Enhanced Parry",
+    "tipo": "vantagem",
+    "custo": "6 or 10 points",
+    "pagina_pdf": 26,
+    "fonte": "CI",
+    "id": "vantagem-enhanced-parry",
+    "nome_pt": "Aparar Aprimorado"
+  },
+  {
+    "nome": "Enhanced Strength",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 26,
+    "fonte": "CI",
+    "id": "vantagem-enhanced-strength",
+    "nome_pt": "Força Aprimorada"
+  },
+  {
+    "nome": "Enhanced Time Sense",
+    "tipo": "vantagem",
+    "custo": "45 points",
+    "pagina_pdf": 56,
+    "fonte": "CI",
+    "id": "vantagem-enhanced-time-sense",
+    "nome_pt": "Sentido Temporal Aprimorado"
+  },
+  {
+    "nome": "Extended Lifespan",
+    "tipo": "vantagem",
+    "custo": "5 points/level",
+    "pagina_pdf": 56,
+    "fonte": "CI",
+    "id": "vantagem-extended-lifespan",
+    "grupo": "vantagem-longevidade",
+    "nome_pt": "Longevidade Estendida"
+  },
+  {
+    "nome": "Extra Arms",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 56,
+    "fonte": "CI",
+    "id": "vantagem-extra-arms",
+    "nome_pt": "Braços Extras"
+  },
+  {
+    "nome": "Extra Encumbrance",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 57,
+    "fonte": "CI",
+    "id": "vantagem-extra-encumbrance",
+    "nome_pt": "Capacidade de Carga Extra"
+  },
+  {
+    "nome": "Extra Fatigue",
+    "tipo": "vantagem",
+    "custo": "3 points/level",
+    "pagina_pdf": 26,
+    "fonte": "CI",
+    "id": "vantagem-extra-fatigue",
+    "nome_pt": "Fadiga Extra"
+  },
+  {
+    "nome": "Extra Flexibility",
+    "tipo": "vantagem",
+    "custo": "5 or 10 points",
+    "pagina_pdf": 57,
+    "fonte": "CI",
+    "id": "vantagem-extra-flexibility",
+    "nome_pt": "Flexibilidade Extra"
+  },
+  {
+    "nome": "Extra Hit Points",
+    "tipo": "vantagem",
+    "custo": "5 points/level",
+    "pagina_pdf": 26,
+    "fonte": "CI",
+    "id": "vantagem-extra-hit-points",
+    "nome_pt": "Pontos de Vida Extras"
+  },
+  {
+    "nome": "Extra Legs",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 57,
+    "fonte": "CI",
+    "id": "vantagem-extra-legs",
+    "nome_pt": "Pernas Extras"
+  },
+  {
+    "nome": "Extra Life",
+    "tipo": "vantagem",
+    "custo": "25 points per life",
+    "pagina_pdf": 38,
+    "fonte": "CI",
+    "id": "vantagem-extra-life",
+    "nome_pt": "Vida Extra"
+  },
+  {
+    "nome": "Extra Stun",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 26,
+    "fonte": "CI",
+    "id": "vantagem-extra-stun",
+    "nome_pt": "Atordoamento Extra"
+  },
+  {
+    "nome": "Faerie Empathy",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 38,
+    "fonte": "CI",
+    "id": "vantagem-faerie-empathy",
+    "nome_pt": "Empatia Feérica"
+  },
+  {
+    "nome": "Faith Healing",
+    "tipo": "vantagem",
+    "custo": "30 points",
+    "pagina_pdf": 38,
+    "fonte": "CI",
+    "id": "vantagem-faith-healing",
+    "nome_pt": "Cura pela Fé"
+  },
+  {
+    "nome": "Familiar",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 39,
+    "fonte": "CI",
+    "id": "vantagem-familiar",
+    "nome_pt": "Familiar"
+  },
+  {
+    "nome": "Fashion Sense",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 26,
+    "fonte": "CI",
+    "id": "vantagem-fashion-sense",
+    "nome_pt": "Bom Senso de Moda"
+  },
+  {
+    "nome": "Favor",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 27,
+    "fonte": "CI",
+    "id": "vantagem-favor",
+    "nome_pt": "Favor"
+  },
+  {
+    "nome": "Faz Sense",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 57,
+    "fonte": "CI",
+    "id": "vantagem-faz-sense",
+    "nome_pt": "Sentido Faz"
+  },
+  {
+    "nome": "Fearlessness",
+    "tipo": "vantagem",
+    "custo": "2 points/level",
+    "pagina_pdf": 27,
+    "fonte": "CI",
+    "id": "vantagem-fearlessness",
+    "nome_pt": "Destemor"
+  },
+  {
+    "nome": "Field Sense",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 57,
+    "fonte": "CI",
+    "id": "vantagem-field-sense",
+    "nome_pt": "Sentido de Campo"
+  },
+  {
+    "nome": "Filter Lungs",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 58,
+    "fonte": "CI",
+    "id": "vantagem-filter-lungs",
+    "nome_pt": "Pulmões Filtrantes"
+  },
+  {
+    "nome": "Fit",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 27,
+    "fonte": "CI",
+    "id": "vantagem-fit",
+    "nome_pt": "Boa Forma"
+  },
+  {
+    "nome": "Flexibility",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 58,
+    "fonte": "CI",
+    "id": "vantagem-flexibility",
+    "nome_pt": "Flexibilidade"
+  },
+  {
+    "nome": "Flight",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 58,
+    "fonte": "CI",
+    "id": "vantagem-flight",
+    "nome_pt": "Voar"
+  },
+  {
+    "nome": "Fugue",
+    "tipo": "vantagem",
+    "custo": "50 points",
+    "pagina_pdf": 40,
+    "fonte": "CI",
+    "id": "vantagem-fugue",
+    "nome_pt": "Fuga"
+  },
+  {
+    "nome": "Full Coordination",
+    "tipo": "vantagem",
+    "custo": "50 points/attack",
+    "pagina_pdf": 58,
+    "fonte": "CI",
+    "id": "vantagem-full-coordination",
+    "nome_pt": "Coordenação Completa"
+  },
+  {
+    "nome": "Fur",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 58,
+    "fonte": "CI",
+    "id": "vantagem-fur",
+    "nome_pt": "Pelagem"
+  },
+  {
+    "nome": "G-Experience",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 27,
+    "fonte": "CI",
+    "id": "vantagem-g-experience",
+    "nome_pt": "Experiência em G"
+  },
+  {
+    "nome": "Gadgeteer",
+    "tipo": "vantagem",
+    "custo": "25 or 50 points",
+    "pagina_pdf": 27,
+    "fonte": "CI",
+    "id": "vantagem-gadgeteer",
+    "nome_pt": "Engenhoqueiro"
+  },
+  {
+    "nome": "Gills",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 58,
+    "fonte": "CI",
+    "id": "vantagem-gills",
+    "nome_pt": "Guelras"
+  },
+  {
+    "nome": "Growth",
+    "tipo": "vantagem",
+    "custo": "10 points/level",
+    "pagina_pdf": 58,
+    "fonte": "CI",
+    "id": "vantagem-growth",
+    "nome_pt": "Crescimento"
+  },
+  {
+    "nome": "Hard to Kill",
+    "tipo": "vantagem",
+    "custo": "5 points/level",
+    "pagina_pdf": 27,
+    "fonte": "CI",
+    "id": "vantagem-hard-to-kill",
+    "nome_pt": "Difícil de Matar"
+  },
+  {
+    "nome": "Harmony with the Tao",
+    "tipo": "vantagem",
+    "custo": "20 points",
+    "pagina_pdf": 40,
+    "fonte": "CI",
+    "id": "vantagem-harmony-with-the-tao",
+    "nome_pt": "Harmonia com o Tao"
+  },
+  {
+    "nome": "Healing",
+    "tipo": "vantagem",
+    "custo": "25 points",
+    "pagina_pdf": 59,
+    "fonte": "CI",
+    "id": "vantagem-healing",
+    "nome_pt": "Cura"
+  },
+  {
+    "nome": "Heir",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 27,
+    "fonte": "CI",
+    "id": "vantagem-heir",
+    "nome_pt": "Herdeiro"
+  },
+  {
+    "nome": "Hermaphromorph",
+    "tipo": "vantagem",
+    "custo": "2 points",
+    "pagina_pdf": 59,
+    "fonte": "CI",
+    "id": "vantagem-hermaphromorph",
+    "nome_pt": "Hermafroditismo"
+  },
+  {
+    "nome": "Heroic ST",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 59,
+    "fonte": "CI",
+    "id": "vantagem-heroic-st",
+    "nome_pt": "ST Heróico"
+  },
+  {
+    "nome": "Hide or Scales",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 59,
+    "fonte": "CI",
+    "id": "vantagem-hide-or-scales",
+    "nome_pt": "Couro ou Escamas"
+  },
+  {
+    "nome": "High Technology",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 28,
+    "fonte": "CI",
+    "id": "vantagem-high-technology",
+    "nome_pt": "Tecnologia Avançada"
+  },
+  {
+    "nome": "Higher Purpose",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 28,
+    "fonte": "CI",
+    "id": "vantagem-higher-purpose",
+    "nome_pt": "Propósito Superior"
+  },
+  {
+    "nome": "Horns",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 59,
+    "fonte": "CI",
+    "id": "vantagem-horns",
+    "nome_pt": "Chifres"
+  },
+  {
+    "nome": "Hyper-Reflexes",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 60,
+    "fonte": "CI",
+    "id": "vantagem-hyper-reflexes",
+    "nome_pt": "Hiper-reflexos"
+  },
+  {
+    "nome": "Hyper-Strength",
+    "tipo": "vantagem",
+    "custo": "30 points",
+    "pagina_pdf": 60,
+    "fonte": "CI",
+    "id": "vantagem-hyper-strength",
+    "nome_pt": "Hiperforça"
+  },
+  {
+    "nome": "Hyperactive",
+    "tipo": "vantagem",
+    "custo": "30 points",
+    "pagina_pdf": 59,
+    "fonte": "CI",
+    "id": "vantagem-hyperactive",
+    "nome_pt": "Hiperativo"
+  },
+  {
+    "nome": "Hyperflight",
+    "tipo": "vantagem",
+    "custo": "50/75 points",
+    "pagina_pdf": 59,
+    "fonte": "CI",
+    "id": "vantagem-hyperflight",
+    "nome_pt": "Hiper-voo"
+  },
+  {
+    "nome": "Ice Skates",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 60,
+    "fonte": "CI",
+    "id": "vantagem-ice-skates",
+    "nome_pt": "Patins de Gelo"
+  },
+  {
+    "nome": "Illuminated",
+    "tipo": "vantagem",
+    "custo": "60 points",
+    "pagina_pdf": 40,
+    "fonte": "CI",
+    "id": "vantagem-illuminated",
+    "nome_pt": "Iluminado"
+  },
+  {
+    "nome": "Immortality",
+    "tipo": "vantagem",
+    "custo": "140 points",
+    "pagina_pdf": 40,
+    "fonte": "CI",
+    "id": "vantagem-immortality",
+    "nome_pt": "Imortalidade"
+  },
+  {
+    "nome": "Immunity to Poison",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 60,
+    "fonte": "CI",
+    "id": "vantagem-immunity-to-poison",
+    "nome_pt": "Imunidade a Veneno"
+  },
+  {
+    "nome": "Immunity to Timesickness",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 28,
+    "fonte": "CI",
+    "id": "vantagem-immunity-to-timesickness",
+    "nome_pt": "Imunidade ? Cinetose Temporal"
+  },
+  {
+    "nome": "Imperturbable",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 28,
+    "fonte": "CI",
+    "id": "vantagem-imperturbable",
+    "nome_pt": "Imperturbável"
+  },
+  {
+    "nome": "Improved G-Tolerance",
+    "tipo": "vantagem",
+    "custo": "5 to 25 points",
+    "pagina_pdf": 28,
+    "fonte": "CI",
+    "id": "vantagem-improved-g-tolerance",
+    "nome_pt": "Tolerância a G Aprimorada"
+  },
+  {
+    "nome": "Increased Density",
+    "tipo": "vantagem",
+    "custo": "5 points/100-lb.",
+    "pagina_pdf": 60,
+    "fonte": "CI",
+    "id": "vantagem-increased-density",
+    "nome_pt": "Densidade Aumentada"
+  },
+  {
+    "nome": "Increased Speed",
+    "tipo": "vantagem",
+    "custo": "25 points/level",
+    "pagina_pdf": 28,
+    "fonte": "CI",
+    "id": "vantagem-increased-speed",
+    "nome_pt": "Velocidade Aumentada"
+  },
+  {
+    "nome": "Independently Focusable Eyes",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 60,
+    "fonte": "CI",
+    "id": "vantagem-independently-focusable-eyes",
+    "nome_pt": "Olhos com Foco Independente"
+  },
+  {
+    "nome": "Infravision",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 60,
+    "fonte": "CI",
+    "id": "vantagem-infravision",
+    "nome_pt": "Infravisão"
+  },
+  {
+    "nome": "Inherent Magic (Knacks)",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 40,
+    "fonte": "CI",
+    "id": "vantagem-inherent-magic-knacks",
+    "nome_pt": "Magia Inata (Truques)"
+  },
+  {
+    "nome": "Injury Tolerance",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 60,
+    "fonte": "CI",
+    "id": "vantagem-injury-tolerance",
+    "nome_pt": "Tolerância a Ferimentos"
+  },
+  {
+    "nome": "Insubstantiality",
+    "tipo": "vantagem",
+    "custo": "80 points",
+    "pagina_pdf": 40,
+    "fonte": "CI",
+    "id": "vantagem-insubstantiality",
+    "nome_pt": "Intangibilidade"
+  },
+  {
+    "nome": "Interface Jack",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 28,
+    "fonte": "CI",
+    "id": "vantagem-interface-jack",
+    "nome_pt": "Conector de Interface"
+  },
+  {
+    "nome": "Intuitive Mathematician",
+    "tipo": "vantagem",
+    "custo": "25 points",
+    "pagina_pdf": 28,
+    "fonte": "CI",
+    "id": "vantagem-intuitive-mathematician",
+    "nome_pt": "Matemático Intuitivo"
+  },
+  {
+    "nome": "Invisibility",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 61,
+    "fonte": "CI",
+    "id": "vantagem-invisibility",
+    "nome_pt": "Invisibilidade"
+  },
+  {
+    "nome": "Invisibility to Machines",
+    "tipo": "vantagem",
+    "custo": "20 points",
+    "pagina_pdf": 61,
+    "fonte": "CI",
+    "id": "vantagem-invisibility-to-machines",
+    "nome_pt": "Invisibilidade contra MÃ¡quinas"
+  },
+  {
+    "nome": "Invulnerability",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 61,
+    "fonte": "CI",
+    "id": "vantagem-invulnerability",
+    "nome_pt": "Invulnerabilidade"
+  },
+  {
+    "nome": "Iron Hand",
+    "tipo": "vantagem",
+    "custo": "10/15 points",
+    "pagina_pdf": 28,
+    "fonte": "CI",
+    "id": "vantagem-iron-hand",
+    "nome_pt": "MÃ£o de Ferro"
+  },
+  {
+    "nome": "Karmic Ties",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 41,
+    "fonte": "CI",
+    "id": "vantagem-karmic-ties",
+    "nome_pt": "LaÃ§os KÃ¡rmicos"
+  },
+  {
+    "nome": "Legal Immunity",
+    "tipo": "vantagem",
+    "custo": "5, 10, 15 or 20 points",
+    "pagina_pdf": 29,
+    "fonte": "CI",
+    "id": "vantagem-legal-immunity",
+    "nome_pt": "Imunidade Legal"
+  },
+  {
+    "nome": "Less Sleep",
+    "tipo": "vantagem",
+    "custo": "3 points/level",
+    "pagina_pdf": 29,
+    "fonte": "CI",
+    "id": "vantagem-less-sleep",
+    "nome_pt": "Sono Menor"
+  },
+  {
+    "nome": "Light Hangover",
+    "tipo": "vantagem",
+    "custo": "2 points",
+    "pagina_pdf": 29,
+    "fonte": "CI",
+    "id": "vantagem-light-hangover",
+    "nome_pt": "Ressaca Leve"
+  },
+  {
+    "nome": "Lunar Influence",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 41,
+    "fonte": "CI",
+    "id": "vantagem-lunar-influence",
+    "nome_pt": "InfluÃªncia Lunar"
+  },
+  {
+    "nome": "Lycanthropic Dominance",
+    "tipo": "vantagem",
+    "custo": "5 points +",
+    "pagina_pdf": 62,
+    "fonte": "CI",
+    "id": "vantagem-lycanthropic-dominance",
+    "nome_pt": "DomÃ­nio Licantropo"
+  },
+  {
+    "nome": "Magery, Limited",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 41,
+    "fonte": "CI",
+    "id": "vantagem-magery-limited",
+    "nome_pt": "Magia, Limitada"
+  },
+  {
+    "nome": "Magnetic Sense",
+    "tipo": "vantagem",
+    "custo": "5 points/level",
+    "pagina_pdf": 62,
+    "fonte": "CI",
+    "id": "vantagem-magnetic-sense",
+    "nome_pt": "Sentido MagnÃ©tico"
+  },
+  {
+    "nome": "Mana Damper",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 42,
+    "fonte": "CI",
+    "id": "vantagem-mana-damper",
+    "nome_pt": "Amortecedor de Mana"
+  },
+  {
+    "nome": "Mana Enhancer",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 42,
+    "fonte": "CI",
+    "id": "vantagem-mana-enhancer",
+    "nome_pt": "Amplificador de Mana"
+  },
+  {
+    "nome": "Manual Dexterity",
+    "tipo": "vantagem",
+    "custo": "3 points/level",
+    "pagina_pdf": 29,
+    "fonte": "CI",
+    "id": "vantagem-manual-dexterity",
+    "nome_pt": "Destreza Manual"
+  },
+  {
+    "nome": "Matter Surfing",
+    "tipo": "vantagem",
+    "custo": "30 points",
+    "pagina_pdf": 62,
+    "fonte": "CI",
+    "id": "vantagem-matter-surfing",
+    "nome_pt": "Surfe na Mat?ria"
+  },
+  {
+    "nome": "Mechanical Telepathy",
+    "tipo": "vantagem",
+    "custo": "120 points",
+    "pagina_pdf": 29,
+    "fonte": "CI",
+    "id": "vantagem-mechanical-telepathy",
+    "nome_pt": "Telepatia MecÃ¢nica"
+  },
+  {
+    "nome": "Medium",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 43,
+    "fonte": "CI",
+    "id": "vantagem-medium",
+    "nome_pt": "Mediunidade"
+  },
+  {
+    "nome": "Metabolism Control",
+    "tipo": "vantagem",
+    "custo": "5 points/level",
+    "pagina_pdf": 62,
+    "fonte": "CI",
+    "id": "vantagem-metabolism-control",
+    "nome_pt": "Controle do Metabolismo"
+  },
+  {
+    "nome": "Microscopic Vision",
+    "tipo": "vantagem",
+    "custo": "4 points/level",
+    "pagina_pdf": 62,
+    "fonte": "CI",
+    "id": "vantagem-microscopic-vision",
+    "nome_pt": "VisÃ£o MicroscÃ³pica"
+  },
+  {
+    "nome": "Mimicry",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 62,
+    "fonte": "CI",
+    "id": "vantagem-mimicry",
+    "nome_pt": "ImitaÃ§Ã£o"
+  },
+  {
+    "nome": "Mindlink",
+    "tipo": "vantagem",
+    "custo": "1 point/level",
+    "pagina_pdf": 43,
+    "fonte": "CI",
+    "id": "vantagem-mindlink",
+    "nome_pt": "VÃ­nculo Mental"
+  },
+  {
+    "nome": "Mindshare",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 62,
+    "fonte": "CI",
+    "id": "vantagem-mindshare",
+    "nome_pt": "Compartilhamento Mental"
+  },
+  {
+    "nome": "Modified Arm DX",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 63,
+    "fonte": "CI",
+    "id": "vantagem-modified-arm-dx",
+    "nome_pt": "DX Modificado no BraÃ§o"
+  },
+  {
+    "nome": "Modified Arm ST",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 63,
+    "fonte": "CI",
+    "id": "vantagem-modified-arm-st",
+    "nome_pt": "ST Modificado no BraÃ§o"
+  },
+  {
+    "nome": "Morph",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 63,
+    "fonte": "CI",
+    "id": "vantagem-morph",
+    "nome_pt": "Morfose"
+  },
+  {
+    "nome": "Move Through Ice",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 64,
+    "fonte": "CI",
+    "id": "vantagem-move-through-ice",
+    "nome_pt": "Mover-se pelo Gelo"
+  },
+  {
+    "nome": "Multimillionaire",
+    "tipo": "vantagem",
+    "custo": "25 points/level",
+    "pagina_pdf": 29,
+    "fonte": "CI",
+    "id": "vantagem-multimillionaire",
+    "nome_pt": "MultimilionÃ¡rio"
+  },
+  {
+    "nome": "Multiple Forms",
+    "tipo": "vantagem",
+    "custo": "5 points per form",
+    "pagina_pdf": 64,
+    "fonte": "CI",
+    "id": "vantagem-multiple-forms",
+    "nome_pt": "MÃºltiplas Formas"
+  },
+  {
+    "nome": "Natural Spellcasting",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 43,
+    "fonte": "CI",
+    "id": "vantagem-natural-spellcasting",
+    "nome_pt": "ConjuraÃ§Ã£o Natural"
+  },
+  {
+    "nome": "Neural Cyberdeck Interface",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 29,
+    "fonte": "CI",
+    "id": "vantagem-neural-cyberdeck-interface",
+    "nome_pt": "Interface Neural com Cyberdeck"
+  },
+  {
+    "nome": "Nictating Membrane",
+    "tipo": "vantagem",
+    "custo": "10 points/level",
+    "pagina_pdf": 64,
+    "fonte": "CI",
+    "id": "vantagem-nictating-membrane",
+    "nome_pt": "Membrana Nictante"
+  },
+  {
+    "nome": "No Hangover",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 30,
+    "fonte": "CI",
+    "id": "vantagem-no-hangover",
+    "nome_pt": "Sem Ressaca"
+  },
+  {
+    "nome": "Non-Reciprocal Damage",
+    "tipo": "vantagem",
+    "custo": "30 points",
+    "pagina_pdf": 43,
+    "fonte": "CI",
+    "id": "vantagem-non-reciprocal-damage",
+    "nome_pt": "Dano NÃ£o RecÃ­proco"
+  },
+  {
+    "nome": "Oracle",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 44,
+    "fonte": "CI",
+    "id": "vantagem-oracle",
+    "nome_pt": "OrÃ¡culo"
+  },
+  {
+    "nome": "Oxygen Storage",
+    "tipo": "vantagem",
+    "custo": "14 points",
+    "pagina_pdf": 64,
+    "fonte": "CI",
+    "id": "vantagem-oxygen-storage",
+    "nome_pt": "Reserva de OxigÃªnio"
+  },
+  {
+    "nome": "Panimmunity",
+    "tipo": "vantagem",
+    "custo": "2/5/10 points",
+    "pagina_pdf": 30,
+    "fonte": "CI",
+    "id": "vantagem-panimmunity",
+    "nome_pt": "Pan-imunidade"
+  },
+  {
+    "nome": "Parabolic Hearing",
+    "tipo": "vantagem",
+    "custo": "4 points/level",
+    "pagina_pdf": 64,
+    "fonte": "CI",
+    "id": "vantagem-parabolic-hearing",
+    "nome_pt": "AudiÃ§Ã£o ParabÃ³lica"
+  },
+  {
+    "nome": "Passive Defense",
+    "tipo": "vantagem",
+    "custo": "25 points/level up to 6",
+    "pagina_pdf": 65,
+    "fonte": "CI",
+    "id": "vantagem-passive-defense",
+    "nome_pt": "Defesa Passiva"
+  },
+  {
+    "nome": "Patron (Secret)",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 30,
+    "fonte": "CI",
+    "id": "vantagem-patron-secret",
+    "nome_pt": "Patrono (Secreto)"
+  },
+  {
+    "nome": "Patron (Unwilling)",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 30,
+    "fonte": "CI",
+    "id": "vantagem-patron-unwilling",
+    "nome_pt": "Patrono (Relutante)"
+  },
+  {
+    "nome": "Penetrating Call",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 65,
+    "fonte": "CI",
+    "id": "vantagem-penetrating-call",
+    "nome_pt": "Chamada Penetrante"
+  },
+  {
+    "nome": "Penetrating Vision",
+    "tipo": "vantagem",
+    "custo": "10 points/level",
+    "pagina_pdf": 65,
+    "fonte": "CI",
+    "id": "vantagem-penetrating-vision",
+    "nome_pt": "VisÃ£o Penetrante"
+  },
+  {
+    "nome": "Perfect Balance",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 65,
+    "fonte": "CI",
+    "id": "vantagem-perfect-balance",
+    "nome_pt": "EquilÃ­brio Perfeito"
+  },
+  {
+    "nome": "Pheromone Control",
+    "tipo": "vantagem",
+    "custo": "25 points",
+    "pagina_pdf": 65,
+    "fonte": "CI",
+    "id": "vantagem-pheromone-control",
+    "nome_pt": "Controle de FeromÃ´nios"
+  },
+  {
+    "nome": "Pious",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 31,
+    "fonte": "CI",
+    "id": "vantagem-pious",
+    "nome_pt": "Piedoso"
+  },
+  {
+    "nome": "Plant Empathy",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 31,
+    "fonte": "CI",
+    "id": "vantagem-plant-empathy",
+    "nome_pt": "Empatia com Plantas"
+  },
+  {
+    "nome": "Polarized Eyes",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 65,
+    "fonte": "CI",
+    "id": "vantagem-polarized-eyes",
+    "nome_pt": "Olhos Polarizados"
+  },
+  {
+    "nome": "Power Investiture",
+    "tipo": "vantagem",
+    "custo": "10 points/level",
+    "pagina_pdf": 44,
+    "fonte": "CI",
+    "id": "vantagem-power-investiture",
+    "nome_pt": "Investidura de Poder"
+  },
+  {
+    "nome": "Pressure Support",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 65,
+    "fonte": "CI",
+    "id": "vantagem-pressure-support",
+    "nome_pt": "Suporte Ã  PressÃ£o"
+  },
+  {
+    "nome": "Psionic Resistance",
+    "tipo": "vantagem",
+    "custo": "2 points/level",
+    "pagina_pdf": 44,
+    "fonte": "CI",
+    "id": "vantagem-psionic-resistance",
+    "grupo": "vantagem-resistencia-pisiquica",
+    "nome_pt": "ResistÃªncia PsiÃ´nica"
+  },
+  {
+    "nome": "Racial Memory",
+    "tipo": "vantagem",
+    "custo": "15/40 points",
+    "pagina_pdf": 44,
+    "fonte": "CI",
+    "id": "vantagem-racial-memory",
+    "nome_pt": "MemÃ³ria Racial"
+  },
+  {
+    "nome": "Radar Sense",
+    "tipo": "vantagem",
+    "custo": "50 points",
+    "pagina_pdf": 65,
+    "fonte": "CI",
+    "id": "vantagem-radar-sense",
+    "nome_pt": "Sentido de Radar"
+  },
+  {
+    "nome": "Radio Hearing",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 66,
+    "fonte": "CI",
+    "id": "vantagem-radio-hearing",
+    "nome_pt": "AudiÃ§Ã£o de RÃ¡dio"
+  },
+  {
+    "nome": "Radio Speech",
+    "tipo": "vantagem",
+    "custo": "25 points",
+    "pagina_pdf": 66,
+    "fonte": "CI",
+    "id": "vantagem-radio-speech",
+    "nome_pt": "Voz de RÃ¡dio"
+  },
+  {
+    "nome": "Rank",
+    "tipo": "vantagem",
+    "custo": "5 to 10 points/level",
+    "pagina_pdf": 31,
+    "fonte": "CI",
+    "id": "vantagem-rank",
+    "nome_pt": "Posto"
+  },
+  {
+    "nome": "Rapier Wit",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 31,
+    "fonte": "CI",
+    "id": "vantagem-rapier-wit",
+    "nome_pt": "Esp?rito Afiado"
+  },
+  {
+    "nome": "Reawakened",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 45,
+    "fonte": "CI",
+    "id": "vantagem-reawakened",
+    "nome_pt": "Renascido"
+  },
+  {
+    "nome": "Reciprocal Rest",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 45,
+    "fonte": "CI",
+    "id": "vantagem-reciprocal-rest",
+    "nome_pt": "Descanso RecÃ­proco"
+  },
+  {
+    "nome": "Recovery",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 66,
+    "fonte": "CI",
+    "id": "vantagem-recovery",
+    "nome_pt": "RecuperaÃ§Ã£o"
+  },
+  {
+    "nome": "Reduced Sleep",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 66,
+    "fonte": "CI",
+    "id": "vantagem-reduced-sleep",
+    "nome_pt": "Sono Reduzido"
+  },
+  {
+    "nome": "Reflection",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 66,
+    "fonte": "CI",
+    "id": "vantagem-reflection",
+    "nome_pt": "ReflexÃ£o"
+  },
+  {
+    "nome": "Regeneration",
+    "tipo": "vantagem",
+    "custo": "10/25/50/100 points",
+    "pagina_pdf": 66,
+    "fonte": "CI",
+    "id": "vantagem-regeneration",
+    "nome_pt": "RegeneraÃ§Ã£o"
+  },
+  {
+    "nome": "Regnancy",
+    "tipo": "vantagem",
+    "custo": "15 points/100 pts. controlled",
+    "pagina_pdf": 66,
+    "fonte": "CI",
+    "id": "vantagem-regnancy",
+    "nome_pt": "Reg?ncia"
+  },
+  {
+    "nome": "Regrowth",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 66,
+    "fonte": "CI",
+    "id": "vantagem-regrowth",
+    "nome_pt": "Rebrotamento"
+  },
+  {
+    "nome": "Religious Rank",
+    "tipo": "vantagem",
+    "custo": "5 points/level of Rank",
+    "pagina_pdf": 31,
+    "fonte": "CI",
+    "id": "vantagem-religious-rank",
+    "nome_pt": "Posto Religioso"
+  },
+  {
+    "nome": "Resistant to Poison",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 31,
+    "fonte": "CI",
+    "id": "vantagem-resistant-to-poison",
+    "nome_pt": "ResistÃªncia a Veneno"
+  },
+  {
+    "nome": "Resurrection",
+    "tipo": "vantagem",
+    "custo": "150 points",
+    "pagina_pdf": 66,
+    "fonte": "CI",
+    "id": "vantagem-resurrection",
+    "nome_pt": "RessurreiÃ§Ã£o"
+  },
+  {
+    "nome": "Retrogression",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 45,
+    "fonte": "CI",
+    "id": "vantagem-retrogression",
+    "nome_pt": "RetrogressÃ£o"
+  },
+  {
+    "nome": "Ridiculous Luck",
+    "tipo": "vantagem",
+    "custo": "60 points",
+    "pagina_pdf": 31,
+    "fonte": "CI",
+    "id": "vantagem-ridiculous-luck",
+    "nome_pt": "Sorte RidÃ­cula"
+  },
+  {
+    "nome": "Sanctity",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 31,
+    "fonte": "CI",
+    "id": "vantagem-sanctity",
+    "nome_pt": "Santidade"
+  },
+  {
+    "nome": "Sanitized Metabolism",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 67,
+    "fonte": "CI",
+    "id": "vantagem-sanitized-metabolism",
+    "nome_pt": "Metabolismo Sanitizado"
+  },
+  {
+    "nome": "Second Sight",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 45,
+    "fonte": "CI",
+    "id": "vantagem-second-sight",
+    "nome_pt": "Segunda VisÃ£o"
+  },
+  {
+    "nome": "Secret Communication",
+    "tipo": "vantagem",
+    "custo": "20 points",
+    "pagina_pdf": 67,
+    "fonte": "CI",
+    "id": "vantagem-secret-communication",
+    "nome_pt": "ComunicaÃ§Ã£o Secreta"
+  },
+  {
+    "nome": "Security Clearance",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 31,
+    "fonte": "CI",
+    "id": "vantagem-security-clearance",
+    "nome_pt": "Credencial de SeguranÃ§a"
+  },
+  {
+    "nome": "See Invisible",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 67,
+    "fonte": "CI",
+    "id": "vantagem-see-invisible",
+    "nome_pt": "Ver o InvisÃ­vel"
+  },
+  {
+    "nome": "Semi-Literacy",
+    "tipo": "vantagem",
+    "custo": "0 or 5 points",
+    "pagina_pdf": 31,
+    "fonte": "CI",
+    "id": "vantagem-semi-literacy",
+    "nome_pt": "Semianalfabetismo"
+  },
+  {
+    "nome": "Sense of Perception",
+    "tipo": "vantagem",
+    "custo": "100 points",
+    "pagina_pdf": 67,
+    "fonte": "CI",
+    "id": "vantagem-sense-of-perception",
+    "nome_pt": "Sentido de Percep??o"
+  },
+  {
+    "nome": "Sensie Talent",
+    "tipo": "vantagem",
+    "custo": "2 points/level",
+    "pagina_pdf": 32,
+    "fonte": "CI",
+    "id": "vantagem-sensie-talent",
+    "nome_pt": "Talento Sensie"
+  },
+  {
+    "nome": "Sensitive",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 32,
+    "fonte": "CI",
+    "id": "vantagem-sensitive",
+    "nome_pt": "Sensitivo"
+  },
+  {
+    "nome": "Sensitive Touch",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 67,
+    "fonte": "CI",
+    "id": "vantagem-sensitive-touch",
+    "nome_pt": "Toque SensÃ­vel"
+  },
+  {
+    "nome": "Serendipity",
+    "tipo": "vantagem",
+    "custo": "15/30 points",
+    "pagina_pdf": 32,
+    "fonte": "CI",
+    "id": "vantagem-serendipity",
+    "nome_pt": "Serendipidade"
+  },
+  {
+    "nome": "Shadow Form",
+    "tipo": "vantagem",
+    "custo": "50 points",
+    "pagina_pdf": 67,
+    "fonte": "CI",
+    "id": "vantagem-shadow-form",
+    "nome_pt": "Forma Sombria"
+  },
+  {
+    "nome": "Shapeshifter (“Were”)",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 45,
+    "fonte": "CI",
+    "id": "vantagem-shapeshifter-were",
+    "nome_pt": "Metamorfo (Lobisomem)"
+  },
+  {
+    "nome": "Sharpshooter",
+    "tipo": "vantagem",
+    "custo": "45 points",
+    "pagina_pdf": 32,
+    "fonte": "CI",
+    "id": "vantagem-sharpshooter",
+    "nome_pt": "Mira Precisa"
+  },
+  {
+    "nome": "Shrinking",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 67,
+    "fonte": "CI",
+    "id": "vantagem-shrinking",
+    "nome_pt": "Encolhimento"
+  },
+  {
+    "nome": "Silence",
+    "tipo": "vantagem",
+    "custo": "5 points/level",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-silence",
+    "nome_pt": "SilÃªncio"
+  },
+  {
+    "nome": "Single-Minded",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 32,
+    "fonte": "CI",
+    "id": "vantagem-single-minded",
+    "nome_pt": "DeterminaÃ§Ã£o"
+  },
+  {
+    "nome": "Snatcher",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 47,
+    "fonte": "CI",
+    "id": "vantagem-snatcher",
+    "nome_pt": "Teleporte de Objetos"
+  },
+  {
+    "nome": "Sonar Vision",
+    "tipo": "vantagem",
+    "custo": "0/25 points",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-sonar-vision",
+    "nome_pt": "VisÃ£o Sonar"
+  },
+  {
+    "nome": "Speak Underwater",
+    "tipo": "vantagem",
+    "custo": "8 points",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-speak-underwater",
+    "nome_pt": "Falar Submerso"
+  },
+  {
+    "nome": "Speak with Animals",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-speak-with-animals",
+    "nome_pt": "Falar com Animais"
+  },
+  {
+    "nome": "Speak with Fish",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-speak-with-fish",
+    "nome_pt": "Falar com Peixes"
+  },
+  {
+    "nome": "Speak with Plants",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-speak-with-plants",
+    "nome_pt": "Falar com Plantas"
+  },
+  {
+    "nome": "Spear",
+    "tipo": "vantagem",
+    "custo": "30 points",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-spear",
+    "nome_pt": "Lan?a"
+  },
+  {
+    "nome": "Special Rapport",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 48,
+    "fonte": "CI",
+    "id": "vantagem-special-rapport",
+    "nome_pt": "Rapport Especial"
+  },
+  {
+    "nome": "Spectrum Vision",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-spectrum-vision",
+    "nome_pt": "VisÃ£o de Espectro"
+  },
+  {
+    "nome": "Spines",
+    "tipo": "vantagem",
+    "custo": "5/15 points",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-spines",
+    "nome_pt": "Espinhos"
+  },
+  {
+    "nome": "Spirit Empathy",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 48,
+    "fonte": "CI",
+    "id": "vantagem-spirit-empathy",
+    "nome_pt": "Empatia Espiritual"
+  },
+  {
+    "nome": "Stretching",
+    "tipo": "vantagem",
+    "custo": "30 points + 15 points/",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-stretching",
+    "nome_pt": "Alongamento"
+  },
+  {
+    "nome": "Strikers",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 68,
+    "fonte": "CI",
+    "id": "vantagem-strikers",
+    "nome_pt": "Golpes Naturais"
+  },
+  {
+    "nome": "Style Familiarity",
+    "tipo": "vantagem",
+    "custo": "1 to 25 points",
+    "pagina_pdf": 32,
+    "fonte": "CI",
+    "id": "vantagem-style-familiarity",
+    "nome_pt": "Familiaridade com Estilo"
+  },
+  {
+    "nome": "Subsonic Hearing",
+    "tipo": "vantagem",
+    "custo": "0/5 points",
+    "pagina_pdf": 69,
+    "fonte": "CI",
+    "id": "vantagem-subsonic-hearing",
+    "nome_pt": "Audição Subsonora"
+  },
+  {
+    "nome": "Subsonic Speech",
+    "tipo": "vantagem",
+    "custo": "0/20 points",
+    "pagina_pdf": 69,
+    "fonte": "CI",
+    "id": "vantagem-subsonic-speech",
+    "nome_pt": "Voz Subsonora"
+  },
+  {
+    "nome": "Super Climbing",
+    "tipo": "vantagem",
+    "custo": "3 points/level",
+    "pagina_pdf": 69,
+    "fonte": "CI",
+    "id": "vantagem-super-climbing",
+    "nome_pt": "Escalada Super"
+  },
+  {
+    "nome": "Super Flight",
+    "tipo": "vantagem",
+    "custo": "20 points/level",
+    "pagina_pdf": 69,
+    "fonte": "CI",
+    "id": "vantagem-super-flight",
+    "nome_pt": "Voo Super"
+  },
+  {
+    "nome": "Super Jump",
+    "tipo": "vantagem",
+    "custo": "10 points/level",
+    "pagina_pdf": 70,
+    "fonte": "CI",
+    "id": "vantagem-super-jump",
+    "nome_pt": "Super-salto"
+  },
+  {
+    "nome": "Super Luck",
+    "tipo": "vantagem",
+    "custo": "100 points",
+    "pagina_pdf": 48,
+    "fonte": "CI",
+    "id": "vantagem-super-luck",
+    "nome_pt": "Super Sorte"
+  },
+  {
+    "nome": "Super Running",
+    "tipo": "vantagem",
+    "custo": "20 points/level",
+    "pagina_pdf": 70,
+    "fonte": "CI",
+    "id": "vantagem-super-running",
+    "nome_pt": "Super Corrida"
+  },
+  {
+    "nome": "Super Swimming",
+    "tipo": "vantagem",
+    "custo": "10 points/level",
+    "pagina_pdf": 70,
+    "fonte": "CI",
+    "id": "vantagem-super-swimming",
+    "nome_pt": "Super NataÃ§Ã£o"
+  },
+  {
+    "nome": "Teeth",
+    "tipo": "vantagem",
+    "custo": "0/5/10 points",
+    "pagina_pdf": 70,
+    "fonte": "CI",
+    "id": "vantagem-teeth",
+    "nome_pt": "Dentes"
+  },
+  {
+    "nome": "Telescopic Vision",
+    "tipo": "vantagem",
+    "custo": "6 points/level",
+    "pagina_pdf": 70,
+    "fonte": "CI",
+    "id": "vantagem-telescopic-vision",
+    "nome_pt": "VisÃ£o TelescÃ³pica"
+  },
+  {
+    "nome": "Temperature Tolerance",
+    "tipo": "vantagem",
+    "custo": "1 point/level",
+    "pagina_pdf": 32,
+    "fonte": "CI",
+    "id": "vantagem-temperature-tolerance",
+    "nome_pt": "TolerÃ¢ncia a Temperatura"
+  },
+  {
+    "nome": "Temporal Inertia",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 48,
+    "fonte": "CI",
+    "id": "vantagem-temporal-inertia",
+    "nome_pt": "InÃ©rcia Temporal"
+  },
+  {
+    "nome": "Tenure",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 33,
+    "fonte": "CI",
+    "id": "vantagem-tenure",
+    "nome_pt": "Estabilidade Acadêmica"
+  },
+  {
+    "nome": "Time-Jumper",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 48,
+    "fonte": "CI",
+    "id": "vantagem-time-jumper",
+    "nome_pt": "Viajante do Tempo"
+  },
+  {
+    "nome": "Trained By A Master",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 33,
+    "fonte": "CI",
+    "id": "vantagem-trained-by-a-master",
+    "nome_pt": "Treinado por um Mestre"
+  },
+  {
+    "nome": "Transference",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 70,
+    "fonte": "CI",
+    "id": "vantagem-transference",
+    "nome_pt": "TransferÃªncia"
+  },
+  {
+    "nome": "Transformation",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 70,
+    "fonte": "CI",
+    "id": "vantagem-transformation",
+    "nome_pt": "TransformaÃ§Ã£o"
+  },
+  {
+    "nome": "Tree-Kin",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 33,
+    "fonte": "CI",
+    "id": "vantagem-tree-kin",
+    "nome_pt": "Parente das Árvores"
+  },
+  {
+    "nome": "True Faith",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 49,
+    "fonte": "CI",
+    "id": "vantagem-true-faith",
+    "nome_pt": "FÃ© Verdadeira"
+  },
+  {
+    "nome": "Tunnel",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 71,
+    "fonte": "CI",
+    "id": "vantagem-tunnel",
+    "nome_pt": "TÃºnel"
+  },
+  {
+    "nome": "Ultrahearing",
+    "tipo": "vantagem",
+    "custo": "0/5 points",
+    "pagina_pdf": 71,
+    "fonte": "CI",
+    "id": "vantagem-ultrahearing",
+    "nome_pt": "Ultra-audiÃ§Ã£o"
+  },
+  {
+    "nome": "Ultrasonic Speech",
+    "tipo": "vantagem",
+    "custo": "0/25 points",
+    "pagina_pdf": 71,
+    "fonte": "CI",
+    "id": "vantagem-ultrasonic-speech",
+    "nome_pt": "Voz UltrassÃ´nica"
+  },
+  {
+    "nome": "Unaging",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 71,
+    "fonte": "CI",
+    "id": "vantagem-unaging",
+    "nome_pt": "Sem Envelhecimento"
+  },
+  {
+    "nome": "Undying",
+    "tipo": "vantagem",
+    "custo": "175 points",
+    "pagina_pdf": 71,
+    "fonte": "CI",
+    "id": "vantagem-undying",
+    "nome_pt": "Imortal"
+  },
+  {
+    "nome": "Unfazeable",
+    "tipo": "vantagem",
+    "custo": "15 points or more",
+    "pagina_pdf": 33,
+    "fonte": "CI",
+    "id": "vantagem-unfazeable",
+    "nome_pt": "Inabalável"
+  },
+  {
+    "nome": "Universal Digestion",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 71,
+    "fonte": "CI",
+    "id": "vantagem-universal-digestion",
+    "nome_pt": "DigestÃ£o Universal"
+  },
+  {
+    "nome": "Vacuum Adaptation",
+    "tipo": "vantagem",
+    "custo": "27 points",
+    "pagina_pdf": 71,
+    "fonte": "CI",
+    "id": "vantagem-vacuum-adaptation",
+    "nome_pt": "AdaptaÃ§Ã£o ao VÃ¡cuo"
+  },
+  {
+    "nome": "Vacuum Support",
+    "tipo": "vantagem",
+    "custo": "40 points",
+    "pagina_pdf": 72,
+    "fonte": "CI",
+    "id": "vantagem-vacuum-support",
+    "nome_pt": "Suporte ao VÃ¡cuo"
+  },
+  {
+    "nome": "Vampiric Dominance",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 72,
+    "fonte": "CI",
+    "id": "vantagem-vampiric-dominance",
+    "nome_pt": "DomÃ­nio VampÃ­rico"
+  },
+  {
+    "nome": "Vampiric Immortality",
+    "tipo": "vantagem",
+    "custo": "60 points",
+    "pagina_pdf": 72,
+    "fonte": "CI",
+    "id": "vantagem-vampiric-immortality",
+    "nome_pt": "Imortalidade VampÃ­rica"
+  },
+  {
+    "nome": "Vampiric Invulnerability",
+    "tipo": "vantagem",
+    "custo": "150 points",
+    "pagina_pdf": 72,
+    "fonte": "CI",
+    "id": "vantagem-vampiric-invulnerability",
+    "nome_pt": "Invulnerabilidade VampÃ­rica"
+  },
+  {
+    "nome": "Venom",
+    "tipo": "vantagem",
+    "custo": "15 points/level",
+    "pagina_pdf": 73,
+    "fonte": "CI",
+    "id": "vantagem-venom",
+    "nome_pt": "Veneno"
+  },
+  {
+    "nome": "Versatile",
+    "tipo": "vantagem",
+    "custo": "5 points",
+    "pagina_pdf": 33,
+    "fonte": "CI",
+    "id": "vantagem-versatile",
+    "nome_pt": "VersÃ¡til"
+  },
+  {
+    "nome": "Very Fit",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 33,
+    "fonte": "CI",
+    "id": "vantagem-very-fit",
+    "nome_pt": "Muito em Forma"
+  },
+  {
+    "nome": "Very Rapid Healing",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 33,
+    "fonte": "CI",
+    "id": "vantagem-very-rapid-healing",
+    "nome_pt": "Cura Muito Rápida"
+  },
+  {
+    "nome": "Visualization",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 49,
+    "fonte": "CI",
+    "id": "vantagem-visualization",
+    "nome_pt": "Visualização"
+  },
+  {
+    "nome": "Walk on Air",
+    "tipo": "vantagem",
+    "custo": "20 points",
+    "pagina_pdf": 73,
+    "fonte": "CI",
+    "id": "vantagem-walk-on-air",
+    "nome_pt": "Andar no Ar"
+  },
+  {
+    "nome": "Walk on Liquid",
+    "tipo": "vantagem",
+    "custo": "15 points",
+    "pagina_pdf": 73,
+    "fonte": "CI",
+    "id": "vantagem-walk-on-liquid",
+    "nome_pt": "Andar sobre Líquidos"
+  },
+  {
+    "nome": "Weapon Master",
+    "tipo": "vantagem",
+    "custo": "45 or 20 points",
+    "pagina_pdf": 34,
+    "fonte": "CI",
+    "id": "vantagem-weapon-master",
+    "nome_pt": "Mestre de Armas"
+  },
+  {
+    "nome": "Webbing",
+    "tipo": "vantagem",
+    "custo": "20 points + 2 points/ST point",
+    "pagina_pdf": 73,
+    "fonte": "CI",
+    "id": "vantagem-webbing",
+    "nome_pt": "Teia"
+  },
+  {
+    "nome": "World Sight",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 50,
+    "fonte": "CI",
+    "id": "vantagem-world-sight",
+    "nome_pt": "Visão do Mundo"
+  },
+  {
+    "nome": "World-Jumper",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 50,
+    "fonte": "CI",
+    "id": "vantagem-world-jumper",
+    "nome_pt": "Saltador de Mundos"
+  },
+  {
+    "nome": "Wyrd",
+    "tipo": "vantagem",
+    "custo": "Variable",
+    "pagina_pdf": 50,
+    "fonte": "CI",
+    "id": "vantagem-wyrd",
+    "nome_pt": "Wyrd"
+  },
+  {
+    "nome": "Zeroed",
+    "tipo": "vantagem",
+    "custo": "10 points",
+    "pagina_pdf": 34,
+    "fonte": "CI",
+    "id": "vantagem-zeroed",
+    "nome_pt": "Anulado"
+  },
+  {
+    "nome": "Accelerated Aging",
+    "tipo": "desvantagem",
+    "custo": "-10 points/level",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-accelerated-aging",
+    "nome_pt": "Envelhecimento Acelerado"
+  },
+  {
+    "nome": "Acceleration Weakness",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 81,
+    "fonte": "CI",
+    "id": "desvantagem-acceleration-weakness",
+    "nome_pt": "Fraqueza por Aceleração"
+  },
+  {
+    "nome": "Alcohol-Related Quirks",
+    "tipo": "desvantagem",
+    "custo": "-1 point/quirk",
+    "pagina_pdf": 81,
+    "fonte": "CI",
+    "id": "desvantagem-alcohol-related-quirks",
+    "nome_pt": "Manias Relacionadas ao Álcool"
+  },
+  {
+    "nome": "Allergic Susceptibility",
+    "tipo": "desvantagem",
+    "custo": "-5 to -15 points",
+    "pagina_pdf": 98,
+    "fonte": "CI",
+    "id": "desvantagem-allergic-susceptibility",
+    "nome_pt": "Susceptibilidade a Alergias"
+  },
+  {
+    "nome": "Altered Time Rate",
+    "tipo": "desvantagem",
+    "custo": "-100 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-altered-time-rate",
+    "nome_pt": "Taxa de Tempo Alterada"
+  },
+  {
+    "nome": "Amnesia",
+    "tipo": "desvantagem",
+    "custo": "-10/-25 points",
+    "pagina_pdf": 88,
+    "fonte": "CI",
+    "id": "desvantagem-amnesia",
+    "nome_pt": "Amnésia"
+  },
+  {
+    "nome": "Anaerobic",
+    "tipo": "desvantagem",
+    "custo": "-30 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-anaerobic",
+    "nome_pt": "Anaeróbico"
+  },
+  {
+    "nome": "Appearance: Horrific",
+    "tipo": "desvantagem",
+    "custo": "-30 points",
+    "pagina_pdf": 82,
+    "fonte": "CI",
+    "id": "desvantagem-appearance-horrific",
+    "nome_pt": "Aparência: Horripilante"
+  },
+  {
+    "nome": "Appearance: Monstrous",
+    "tipo": "desvantagem",
+    "custo": "-25 points",
+    "pagina_pdf": 82,
+    "fonte": "CI",
+    "id": "desvantagem-appearance-monstrous",
+    "nome_pt": "Aparência: Monstruosa"
+  },
+  {
+    "nome": "Aquatic",
+    "tipo": "desvantagem",
+    "custo": "-40 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-aquatic",
+    "nome_pt": "Aquático"
+  },
+  {
+    "nome": "Astral Entity",
+    "tipo": "desvantagem",
+    "custo": "-25 points",
+    "pagina_pdf": 98,
+    "fonte": "CI",
+    "id": "desvantagem-astral-entity",
+    "nome_pt": "Entidade Astral"
+  },
+  {
+    "nome": "Attentive",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 88,
+    "fonte": "CI",
+    "id": "desvantagem-attentive",
+    "nome_pt": "Atento"
+  },
+  {
+    "nome": "Bad Back",
+    "tipo": "desvantagem",
+    "custo": "-15/-25 points",
+    "pagina_pdf": 82,
+    "fonte": "CI",
+    "id": "desvantagem-bad-back",
+    "nome_pt": "Coluna Ruim"
+  },
+  {
+    "nome": "Bad Smell",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 82,
+    "fonte": "CI",
+    "id": "desvantagem-bad-smell",
+    "nome_pt": "Mau Cheiro"
+  },
+  {
+    "nome": "Bad/Poor Grip",
+    "tipo": "desvantagem",
+    "custo": "-10/-5 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-bad-poor-grip",
+    "nome_pt": "Preensão Deficiente"
+  },
+  {
+    "nome": "Bestial",
+    "tipo": "desvantagem",
+    "custo": "-10/-15 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-bestial",
+    "nome_pt": "Bestial"
+  },
+  {
+    "nome": "Bloodthirst",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 98,
+    "fonte": "CI",
+    "id": "desvantagem-bloodthirst",
+    "nome_pt": "Sede de Sangue"
+  },
+  {
+    "nome": "Body of Air",
+    "tipo": "desvantagem",
+    "custo": "-30 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-body-of-air",
+    "nome_pt": "Corpo de Ar"
+  },
+  {
+    "nome": "Body of Water",
+    "tipo": "desvantagem",
+    "custo": "-20 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-body-of-water",
+    "nome_pt": "Corpo de Água"
+  },
+  {
+    "nome": "Bowlegged",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 82,
+    "fonte": "CI",
+    "id": "desvantagem-bowlegged",
+    "nome_pt": "Pernas Tortas"
+  },
+  {
+    "nome": "Broad-Minded",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 88,
+    "fonte": "CI",
+    "id": "desvantagem-broad-minded",
+    "nome_pt": "Mente Aberta"
+  },
+  {
+    "nome": "Callous",
+    "tipo": "desvantagem",
+    "custo": "-6 points",
+    "pagina_pdf": 88,
+    "fonte": "CI",
+    "id": "desvantagem-callous",
+    "nome_pt": "Insensível"
+  },
+  {
+    "nome": "Cannot Climb",
+    "tipo": "desvantagem",
+    "custo": "-1/0 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-cannot-climb",
+    "nome_pt": "Não Pode Escalar"
+  },
+  {
+    "nome": "Cannot Harm Innocents",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 88,
+    "fonte": "CI",
+    "id": "desvantagem-cannot-harm-innocents",
+    "nome_pt": "Não Pode Ferir Inocentes"
+  },
+  {
+    "nome": "Cannot Learn",
+    "tipo": "desvantagem",
+    "custo": "-30 points",
+    "pagina_pdf": 88,
+    "fonte": "CI",
+    "id": "desvantagem-cannot-learn",
+    "nome_pt": "Incapaz de Aprender"
+  },
+  {
+    "nome": "Cannot Swim",
+    "tipo": "desvantagem",
+    "custo": "-1/0 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-cannot-swim",
+    "nome_pt": "Não Pode Nadar"
+  },
+  {
+    "nome": "Careful",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 88,
+    "fonte": "CI",
+    "id": "desvantagem-careful",
+    "nome_pt": "Cuidadoso"
+  },
+  {
+    "nome": "Centauroid",
+    "tipo": "desvantagem",
+    "custo": "0 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-centauroid",
+    "nome_pt": "Centauroide"
+  },
+  {
+    "nome": "Charitable",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 88,
+    "fonte": "CI",
+    "id": "desvantagem-charitable",
+    "nome_pt": "Caridoso"
+  },
+  {
+    "nome": "Chauvinistic",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 89,
+    "fonte": "CI",
+    "id": "desvantagem-chauvinistic",
+    "nome_pt": "Chauvinista"
+  },
+  {
+    "nome": "Chronic Depression",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 89,
+    "fonte": "CI",
+    "id": "desvantagem-chronic-depression",
+    "nome_pt": "Depressão Crônica"
+  },
+  {
+    "nome": "Chummy",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 89,
+    "fonte": "CI",
+    "id": "desvantagem-chummy",
+    "nome_pt": "Sociável"
+  },
+  {
+    "nome": "Clueless",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 89,
+    "fonte": "CI",
+    "id": "desvantagem-clueless",
+    "nome_pt": "Sem Noção"
+  },
+  {
+    "nome": "Cold-Blooded",
+    "tipo": "desvantagem",
+    "custo": "-5/-10 points",
+    "pagina_pdf": 103,
+    "fonte": "CI",
+    "id": "desvantagem-cold-blooded",
+    "nome_pt": "Sangue Frio"
+  },
+  {
+    "nome": "Compulsive Carousing",
+    "tipo": "desvantagem",
+    "custo": "-5 or -10 points",
+    "pagina_pdf": 89,
+    "fonte": "CI",
+    "id": "desvantagem-compulsive-carousing",
+    "nome_pt": "Farra Compulsiva"
+  },
+  {
+    "nome": "Compulsive Gambling",
+    "tipo": "desvantagem",
+    "custo": "-5/-10/-15 points",
+    "pagina_pdf": 90,
+    "fonte": "CI",
+    "id": "desvantagem-compulsive-gambling",
+    "nome_pt": "Jogatina Compulsiva"
+  },
+  {
+    "nome": "Compulsive Generosity",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 90,
+    "fonte": "CI",
+    "id": "desvantagem-compulsive-generosity",
+    "nome_pt": "Generosidade Compulsiva"
+  },
+  {
+    "nome": "Compulsive Vowing",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 90,
+    "fonte": "CI",
+    "id": "desvantagem-compulsive-vowing",
+    "nome_pt": "Votos Compulsivos"
+  },
+  {
+    "nome": "Confused",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 90,
+    "fonte": "CI",
+    "id": "desvantagem-confused",
+    "nome_pt": "Confuso"
+  },
+  {
+    "nome": "Congenial",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 91,
+    "fonte": "CI",
+    "id": "desvantagem-congenial",
+    "nome_pt": "Afável"
+  },
+  {
+    "nome": "Curious",
+    "tipo": "desvantagem",
+    "custo": "-5, -10 or -15 points",
+    "pagina_pdf": 91,
+    "fonte": "CI",
+    "id": "desvantagem-curious",
+    "nome_pt": "Curioso"
+  },
+  {
+    "nome": "Cursed",
+    "tipo": "desvantagem",
+    "custo": "-75 points",
+    "pagina_pdf": 98,
+    "fonte": "CI",
+    "id": "desvantagem-cursed",
+    "nome_pt": "Amaldiçoado"
+  },
+  {
+    "nome": "Cursed (Divine Curse)",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 98,
+    "fonte": "CI",
+    "id": "desvantagem-cursed-divine-curse",
+    "nome_pt": "Amaldiçoado (Maldição Divina)"
+  },
+  {
+    "nome": "Cyber-Rejection",
+    "tipo": "desvantagem",
+    "custo": "-10/-25 points",
+    "pagina_pdf": 83,
+    "fonte": "CI",
+    "id": "desvantagem-cyber-rejection",
+    "nome_pt": "Rejeição Cibernética"
+  },
+  {
+    "nome": "Delicate Metabolism",
+    "tipo": "desvantagem",
+    "custo": "-20/-40 points",
+    "pagina_pdf": 83,
+    "fonte": "CI",
+    "id": "desvantagem-delicate-metabolism",
+    "nome_pt": "Metabolismo Delicado"
+  },
+  {
+    "nome": "Dependency",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 83,
+    "fonte": "CI",
+    "id": "desvantagem-dependency",
+    "nome_pt": "Dependência"
+  },
+  {
+    "nome": "Destiny",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 99,
+    "fonte": "CI",
+    "id": "desvantagem-destiny",
+    "nome_pt": "Destino"
+  },
+  {
+    "nome": "Disciplines of Faith",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 91,
+    "fonte": "CI",
+    "id": "desvantagem-disciplines-of-faith",
+    "nome_pt": "Disciplinas da Fé"
+  },
+  {
+    "nome": "Disembodied Brain",
+    "tipo": "desvantagem",
+    "custo": "-100 points",
+    "pagina_pdf": 83,
+    "fonte": "CI",
+    "id": "desvantagem-disembodied-brain",
+    "nome_pt": "Cérebro Desincorporado"
+  },
+  {
+    "nome": "Disowned",
+    "tipo": "desvantagem",
+    "custo": "-5/-15 points",
+    "pagina_pdf": 79,
+    "fonte": "CI",
+    "id": "desvantagem-disowned",
+    "nome_pt": "Deserdado"
+  },
+  {
+    "nome": "Distractible",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 91,
+    "fonte": "CI",
+    "id": "desvantagem-distractible",
+    "nome_pt": "Distraível"
+  },
+  {
+    "nome": "Disturbing Voice",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 83,
+    "fonte": "CI",
+    "id": "desvantagem-disturbing-voice",
+    "nome_pt": "Voz Perturbadora"
+  },
+  {
+    "nome": "Dread",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 99,
+    "fonte": "CI",
+    "id": "desvantagem-dread",
+    "nome_pt": "Pavor"
+  },
+  {
+    "nome": "Dreamer",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 91,
+    "fonte": "CI",
+    "id": "desvantagem-dreamer",
+    "nome_pt": "Sonhador"
+  },
+  {
+    "nome": "Dull",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 91,
+    "fonte": "CI",
+    "id": "desvantagem-dull",
+    "nome_pt": "Obtuso"
+  },
+  {
+    "nome": "Duty (Involuntary)",
+    "tipo": "desvantagem",
+    "custo": "An extra -5 points;",
+    "pagina_pdf": 79,
+    "fonte": "CI",
+    "id": "desvantagem-duty-involuntary",
+    "nome_pt": "Dever (Involuntário)"
+  },
+  {
+    "nome": "Dying Race",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 104,
+    "fonte": "CI",
+    "id": "desvantagem-dying-race",
+    "nome_pt": "Raça Condenada"
+  },
+  {
+    "nome": "Easy to Read",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 91,
+    "fonte": "CI",
+    "id": "desvantagem-easy-to-read",
+    "nome_pt": "Fácil de Ler"
+  },
+  {
+    "nome": "Edgy",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 92,
+    "fonte": "CI",
+    "id": "desvantagem-edgy",
+    "nome_pt": "Tenso"
+  },
+  {
+    "nome": "Enemy (Unknown)",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 79,
+    "fonte": "CI",
+    "id": "desvantagem-enemy-unknown",
+    "nome_pt": "Inimigo (Desconhecido)"
+  },
+  {
+    "nome": "Evil Twin",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 79,
+    "fonte": "CI",
+    "id": "desvantagem-evil-twin",
+    "nome_pt": "Gêmeo Maligno"
+  },
+  {
+    "nome": "Excommunicated",
+    "tipo": "desvantagem",
+    "custo": "-5/-10 points",
+    "pagina_pdf": 80,
+    "fonte": "CI",
+    "id": "desvantagem-excommunicated",
+    "nome_pt": "Excomungado"
+  },
+  {
+    "nome": "Extra Sleep",
+    "tipo": "desvantagem",
+    "custo": "-3 points/level",
+    "pagina_pdf": 83,
+    "fonte": "CI",
+    "id": "desvantagem-extra-sleep",
+    "nome_pt": "Necessidade de Sono Extra"
+  },
+  {
+    "nome": "Extravagance",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 92,
+    "fonte": "CI",
+    "id": "desvantagem-extravagance",
+    "nome_pt": "Extravagância"
+  },
+  {
+    "nome": "Extreme Fanaticism",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 92,
+    "fonte": "CI",
+    "id": "desvantagem-extreme-fanaticism",
+    "nome_pt": "Fanatismo Extremo"
+  },
+  {
+    "nome": "Extremely Hazardous Duty",
+    "tipo": "desvantagem",
+    "custo": "-20 points",
+    "pagina_pdf": 80,
+    "fonte": "CI",
+    "id": "desvantagem-extremely-hazardous-duty",
+    "nome_pt": "Serviço Extremamente Perigoso"
+  },
+  {
+    "nome": "Flashbacks",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 92,
+    "fonte": "CI",
+    "id": "desvantagem-flashbacks",
+    "nome_pt": "Flashbacks"
+  },
+  {
+    "nome": "Fragile",
+    "tipo": "desvantagem",
+    "custo": "-20 points",
+    "pagina_pdf": 104,
+    "fonte": "CI",
+    "id": "desvantagem-fragile",
+    "nome_pt": "Frágil"
+  },
+  {
+    "nome": "Free Sick",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 83,
+    "fonte": "CI",
+    "id": "desvantagem-free-sick",
+    "nome_pt": "Doença Gratuita"
+  },
+  {
+    "nome": "Frightens Animals",
+    "tipo": "desvantagem",
+    "custo": "-5/-10 points",
+    "pagina_pdf": 99,
+    "fonte": "CI",
+    "id": "desvantagem-frightens-animals",
+    "nome_pt": "Assusta Animais"
+  },
+  {
+    "nome": "G-Intolerance",
+    "tipo": "desvantagem",
+    "custo": "-10/-20 points",
+    "pagina_pdf": 83,
+    "fonte": "CI",
+    "id": "desvantagem-g-intolerance",
+    "nome_pt": "Intolerância a G"
+  },
+  {
+    "nome": "Glory Hound",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 92,
+    "fonte": "CI",
+    "id": "desvantagem-glory-hound",
+    "nome_pt": "Caçador de Glória"
+  },
+  {
+    "nome": "Gregarious",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 92,
+    "fonte": "CI",
+    "id": "desvantagem-gregarious",
+    "nome_pt": "Gregário"
+  },
+  {
+    "nome": "Guilt Complex",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 92,
+    "fonte": "CI",
+    "id": "desvantagem-guilt-complex",
+    "nome_pt": "Complexo de Culpa"
+  },
+  {
+    "nome": "Hidebound",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-hidebound",
+    "nome_pt": "Mentalidade Restrita"
+  },
+  {
+    "nome": "Hive Mentality",
+    "tipo": "desvantagem",
+    "custo": "-20 points",
+    "pagina_pdf": 104,
+    "fonte": "CI",
+    "id": "desvantagem-hive-mentality",
+    "nome_pt": "Mentalidade de Colmeia"
+  },
+  {
+    "nome": "Horizontal",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 104,
+    "fonte": "CI",
+    "id": "desvantagem-horizontal",
+    "nome_pt": "Horizontal"
+  },
+  {
+    "nome": "Humble",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-humble",
+    "nome_pt": "Humilde"
+  },
+  {
+    "nome": "Hunchback",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 83,
+    "fonte": "CI",
+    "id": "desvantagem-hunchback",
+    "nome_pt": "Corcunda"
+  },
+  {
+    "nome": "Ignorance",
+    "tipo": "desvantagem",
+    "custo": "-5 points/skill",
+    "pagina_pdf": 80,
+    "fonte": "CI",
+    "id": "desvantagem-ignorance",
+    "nome_pt": "Ignorância"
+  },
+  {
+    "nome": "Imaginative",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-imaginative",
+    "nome_pt": "Imaginativo"
+  },
+  {
+    "nome": "Incompetence",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-incompetence",
+    "nome_pt": "Incompetência"
+  },
+  {
+    "nome": "Inconvenient Size",
+    "tipo": "desvantagem",
+    "custo": "-10/-15 points",
+    "pagina_pdf": 104,
+    "fonte": "CI",
+    "id": "desvantagem-inconvenient-size",
+    "nome_pt": "Tamanho Inconveniente"
+  },
+  {
+    "nome": "Increased Life Support",
+    "tipo": "desvantagem",
+    "custo": "-10 points/level",
+    "pagina_pdf": 84,
+    "fonte": "CI",
+    "id": "desvantagem-increased-life-support",
+    "nome_pt": "Suporte de Vida Ampliado"
+  },
+  {
+    "nome": "Incurious",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-incurious",
+    "nome_pt": "Desinteressado"
+  },
+  {
+    "nome": "Indecisive",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-indecisive",
+    "nome_pt": "Indeciso"
+  },
+  {
+    "nome": "Infectious Attack",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 99,
+    "fonte": "CI",
+    "id": "desvantagem-infectious-attack",
+    "nome_pt": "Ataque Infeccioso"
+  },
+  {
+    "nome": "Innumerate",
+    "tipo": "desvantagem",
+    "custo": "-1, -5 or -10 points",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-innumerate",
+    "nome_pt": "Anumerismo"
+  },
+  {
+    "nome": "Insomniac",
+    "tipo": "desvantagem",
+    "custo": "-10 or -15 points",
+    "pagina_pdf": 84,
+    "fonte": "CI",
+    "id": "desvantagem-insomniac",
+    "nome_pt": "Insone"
+  },
+  {
+    "nome": "Intolerance (Religious)",
+    "tipo": "desvantagem",
+    "custo": "-5/-10 points;",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-intolerance-religious",
+    "nome_pt": "Intolerância (Religiosa)"
+  },
+  {
+    "nome": "Invertebrate",
+    "tipo": "desvantagem",
+    "custo": "-20 points",
+    "pagina_pdf": 104,
+    "fonte": "CI",
+    "id": "desvantagem-invertebrate",
+    "nome_pt": "Invertebrado"
+  },
+  {
+    "nome": "Involuntary Dampen",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 104,
+    "fonte": "CI",
+    "id": "desvantagem-involuntary-dampen",
+    "nome_pt": "Amortecimento Involuntário"
+  },
+  {
+    "nome": "Jinxed",
+    "tipo": "desvantagem",
+    "custo": "-20/-40/-60 points",
+    "pagina_pdf": 100,
+    "fonte": "CI",
+    "id": "desvantagem-jinxed",
+    "nome_pt": "Azarado"
+  },
+  {
+    "nome": "Karmic Ties",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 100,
+    "fonte": "CI",
+    "id": "desvantagem-karmic-ties",
+    "nome_pt": "Vínculos Kármicos"
+  },
+  {
+    "nome": "Killjoy",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 84,
+    "fonte": "CI",
+    "id": "desvantagem-killjoy",
+    "nome_pt": "Estraga-Prazeres"
+  },
+  {
+    "nome": "Klutz",
+    "tipo": "desvantagem",
+    "custo": "-5/-15 points",
+    "pagina_pdf": 84,
+    "fonte": "CI",
+    "id": "desvantagem-klutz",
+    "nome_pt": "Desajeitado"
+  },
+  {
+    "nome": "Lifebane",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 100,
+    "fonte": "CI",
+    "id": "desvantagem-lifebane",
+    "nome_pt": "Inimigo da Vida"
+  },
+  {
+    "nome": "Light Sleeper",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 84,
+    "fonte": "CI",
+    "id": "desvantagem-light-sleeper",
+    "nome_pt": "Sono Leve"
+  },
+  {
+    "nome": "Loner",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-loner",
+    "nome_pt": "Solitário"
+  },
+  {
+    "nome": "Lover’s Distraction",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-lover-s-distraction",
+    "nome_pt": "Distraído por Amor"
+  },
+  {
+    "nome": "Low Empathy",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 93,
+    "fonte": "CI",
+    "id": "desvantagem-low-empathy",
+    "nome_pt": "Baixa Empatia"
+  },
+  {
+    "nome": "Low Self-Image",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 94,
+    "fonte": "CI",
+    "id": "desvantagem-low-self-image",
+    "nome_pt": "Baixa Autoestima"
+  },
+  {
+    "nome": "Lunacy",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 94,
+    "fonte": "CI",
+    "id": "desvantagem-lunacy",
+    "nome_pt": "Loucura"
+  },
+  {
+    "nome": "Magic Susceptibility",
+    "tipo": "desvantagem",
+    "custo": "-3 points/level",
+    "pagina_pdf": 100,
+    "fonte": "CI",
+    "id": "desvantagem-magic-susceptibility",
+    "nome_pt": "Susceptibilidade à Magia"
+  },
+  {
+    "nome": "Manic-Depressive",
+    "tipo": "desvantagem",
+    "custo": "-20 points",
+    "pagina_pdf": 94,
+    "fonte": "CI",
+    "id": "desvantagem-manic-depressive",
+    "nome_pt": "Maníaco-Depressivo"
+  },
+  {
+    "nome": "Migraine",
+    "tipo": "desvantagem",
+    "custo": "-5 to -20 points",
+    "pagina_pdf": 84,
+    "fonte": "CI",
+    "id": "desvantagem-migraine",
+    "nome_pt": "Enxaqueca"
+  },
+  {
+    "nome": "Missing Digit",
+    "tipo": "desvantagem",
+    "custo": "-2/-5 points",
+    "pagina_pdf": 84,
+    "fonte": "CI",
+    "id": "desvantagem-missing-digit",
+    "nome_pt": "Dedo Ausente"
+  },
+  {
+    "nome": "Mistaken Identity",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 80,
+    "fonte": "CI",
+    "id": "desvantagem-mistaken-identity",
+    "nome_pt": "Identidade Trocada"
+  },
+  {
+    "nome": "Motion Sickness",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 84,
+    "fonte": "CI",
+    "id": "desvantagem-motion-sickness",
+    "nome_pt": "Enjoo de Movimento"
+  },
+  {
+    "nome": "Mundane Background",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 100,
+    "fonte": "CI",
+    "id": "desvantagem-mundane-background",
+    "nome_pt": "Origem Mundana"
+  },
+  {
+    "nome": "Murder Addiction",
+    "tipo": "desvantagem",
+    "custo": "-60 points",
+    "pagina_pdf": 100,
+    "fonte": "CI",
+    "id": "desvantagem-murder-addiction",
+    "nome_pt": "Dependência de Assassinato"
+  },
+  {
+    "nome": "Night Blindness",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 84,
+    "fonte": "CI",
+    "id": "desvantagem-night-blindness",
+    "nome_pt": "Cegueira Noturna"
+  },
+  {
+    "nome": "Nightmares",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 94,
+    "fonte": "CI",
+    "id": "desvantagem-nightmares",
+    "nome_pt": "Pesadelos"
+  },
+  {
+    "nome": "No Body Heat",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 101,
+    "fonte": "CI",
+    "id": "desvantagem-no-body-heat",
+    "nome_pt": "Sem Calor Corporal"
+  },
+  {
+    "nome": "No Depth Perception",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 84,
+    "fonte": "CI",
+    "id": "desvantagem-no-depth-perception",
+    "nome_pt": "Sem Percepção de Profundidade"
+  },
+  {
+    "nome": "No Fine Manipulators",
+    "tipo": "desvantagem",
+    "custo": "-30 points",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-no-fine-manipulators",
+    "nome_pt": "Sem Manipuladores de Precisão"
+  },
+  {
+    "nome": "No Manipulators",
+    "tipo": "desvantagem",
+    "custo": "-50 points",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-no-manipulators",
+    "nome_pt": "Sem Manipuladores"
+  },
+  {
+    "nome": "No Natural Healing",
+    "tipo": "desvantagem",
+    "custo": "-20 points",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-no-natural-healing",
+    "nome_pt": "Sem Cura Natural"
+  },
+  {
+    "nome": "No Physical Body",
+    "tipo": "desvantagem",
+    "custo": "-100 points",
+    "pagina_pdf": 85,
+    "fonte": "CI",
+    "id": "desvantagem-no-physical-body",
+    "nome_pt": "Sem Corpo Físico"
+  },
+  {
+    "nome": "No Reflection",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-no-reflection",
+    "nome_pt": "Sem Reflexo"
+  },
+  {
+    "nome": "No Sense of Humor",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 94,
+    "fonte": "CI",
+    "id": "desvantagem-no-sense-of-humor",
+    "nome_pt": "Sem Senso de Humor"
+  },
+  {
+    "nome": "No Shadow",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-no-shadow",
+    "nome_pt": "Sem Sombra"
+  },
+  {
+    "nome": "Nocturnal",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-nocturnal",
+    "nome_pt": "Noturno"
+  },
+  {
+    "nome": "Non-Iconographic",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 94,
+    "fonte": "CI",
+    "id": "desvantagem-non-iconographic",
+    "nome_pt": "Não Iconográfico"
+  },
+  {
+    "nome": "Nosy",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 94,
+    "fonte": "CI",
+    "id": "desvantagem-nosy",
+    "nome_pt": "Entrometido"
+  },
+  {
+    "nome": "Obdurate",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 94,
+    "fonte": "CI",
+    "id": "desvantagem-obdurate",
+    "nome_pt": "Obstinado"
+  },
+  {
+    "nome": "Oblivious",
+    "tipo": "desvantagem",
+    "custo": "-3 points",
+    "pagina_pdf": 94,
+    "fonte": "CI",
+    "id": "desvantagem-oblivious",
+    "nome_pt": "Desatento"
+  },
+  {
+    "nome": "Obsession",
+    "tipo": "desvantagem",
+    "custo": "-5 to -15 points",
+    "pagina_pdf": 95,
+    "fonte": "CI",
+    "id": "desvantagem-obsession",
+    "nome_pt": "Obsessão"
+  },
+  {
+    "nome": "On the Edge",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 95,
+    "fonte": "CI",
+    "id": "desvantagem-on-the-edge",
+    "nome_pt": "Às Beiras"
+  },
+  {
+    "nome": "One Fine Manipulator",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-one-fine-manipulator",
+    "nome_pt": "Um Manipulador Nato"
+  },
+  {
+    "nome": "Pallor",
+    "tipo": "desvantagem",
+    "custo": "-10/-5 points",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-pallor",
+    "nome_pt": "Palidez"
+  },
+  {
+    "nome": "Parasite",
+    "tipo": "desvantagem",
+    "custo": "-15 or -30 points",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-parasite",
+    "nome_pt": "Parasita"
+  },
+  {
+    "nome": "Parthenomania",
+    "tipo": "desvantagem",
+    "custo": "-10/-20 points",
+    "pagina_pdf": 95,
+    "fonte": "CI",
+    "id": "desvantagem-parthenomania",
+    "nome_pt": "Medo da Perda da Virgindade"
+  },
+  {
+    "nome": "Phobias",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 95,
+    "fonte": "CI",
+    "id": "desvantagem-phobias",
+    "grupo": "desvantagem-fobias",
+    "nome_pt": "Fobias"
+  },
+  {
+    "nome": "Planetbound",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-planetbound",
+    "nome_pt": "Vinculado ao Planeta"
+  },
+  {
+    "nome": "Post-Combat Shakes",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 95,
+    "fonte": "CI",
+    "id": "desvantagem-post-combat-shakes",
+    "nome_pt": "Tremores Pós-Combate"
+  },
+  {
+    "nome": "Prefrontal Lobotomy",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 85,
+    "fonte": "CI",
+    "id": "desvantagem-prefrontal-lobotomy",
+    "nome_pt": "Lobotomia Pré-frontal"
+  },
+  {
+    "nome": "Presentient",
+    "tipo": "desvantagem",
+    "custo": "-20 points",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-presentient",
+    "nome_pt": "Pr?-senciente"
+  },
+  {
+    "nome": "Proud",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 95,
+    "fonte": "CI",
+    "id": "desvantagem-proud",
+    "nome_pt": "Orgulhoso"
+  },
+  {
+    "nome": "Quadriplegic",
+    "tipo": "desvantagem",
+    "custo": "-50 points",
+    "pagina_pdf": 85,
+    "fonte": "CI",
+    "id": "desvantagem-quadriplegic",
+    "nome_pt": "Quadriplégico"
+  },
+  {
+    "nome": "Reclusive",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 95,
+    "fonte": "CI",
+    "id": "desvantagem-reclusive",
+    "nome_pt": "Recluso"
+  },
+  {
+    "nome": "Reduced Hit Points",
+    "tipo": "desvantagem",
+    "custo": "-5 points/level",
+    "pagina_pdf": 85,
+    "fonte": "CI",
+    "id": "desvantagem-reduced-hit-points",
+    "nome_pt": "Pontos de Vida Reduzidos"
+  },
+  {
+    "nome": "Reduced Move",
+    "tipo": "desvantagem",
+    "custo": "-5 points/point of Move",
+    "pagina_pdf": 105,
+    "fonte": "CI",
+    "id": "desvantagem-reduced-move",
+    "nome_pt": "Movimento Reduzido"
+  },
+  {
+    "nome": "Reprogrammable Duty",
+    "tipo": "desvantagem",
+    "custo": "-25 points",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-reprogrammable-duty",
+    "nome_pt": "Dever Reprogramável"
+  },
+  {
+    "nome": "Responsive",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 95,
+    "fonte": "CI",
+    "id": "desvantagem-responsive",
+    "nome_pt": "Sens?vel aos Outros"
+  },
+  {
+    "nome": "Scalped",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 86,
+    "fonte": "CI",
+    "id": "desvantagem-scalped",
+    "nome_pt": "Escalpelado"
+  },
+  {
+    "nome": "Secret",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 80,
+    "fonte": "CI",
+    "id": "desvantagem-secret",
+    "nome_pt": "Segredo"
+  },
+  {
+    "nome": "Secret Identity",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 81,
+    "fonte": "CI",
+    "id": "desvantagem-secret-identity",
+    "nome_pt": "Identidade Secreta"
+  },
+  {
+    "nome": "Self-Centered",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-self-centered",
+    "nome_pt": "Egocêntrico"
+  },
+  {
+    "nome": "Self-Destruct",
+    "tipo": "desvantagem",
+    "custo": "-20 points",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-self-destruct",
+    "nome_pt": "Autodestruição"
+  },
+  {
+    "nome": "Selfish",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-selfish",
+    "nome_pt": "Egoísta"
+  },
+  {
+    "nome": "Selfless",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-selfless",
+    "nome_pt": "Altruísta"
+  },
+  {
+    "nome": "Semi-Literacy",
+    "tipo": "desvantagem",
+    "custo": "0 or -5 points",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-semi-literacy",
+    "nome_pt": "Semianalfabetismo"
+  },
+  {
+    "nome": "Semi-Upright",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-semi-upright",
+    "nome_pt": "Semiereto"
+  },
+  {
+    "nome": "Sessile",
+    "tipo": "desvantagem",
+    "custo": "-50 points",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-sessile",
+    "nome_pt": "Sésil"
+  },
+  {
+    "nome": "Shadow Form",
+    "tipo": "desvantagem",
+    "custo": "-20 points",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-shadow-form",
+    "nome_pt": "Forma de Sombra"
+  },
+  {
+    "nome": "Short Arms",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-short-arms",
+    "nome_pt": "Braços Curtos"
+  },
+  {
+    "nome": "Short Attention Span",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-short-attention-span",
+    "nome_pt": "Pouca Concentração"
+  },
+  {
+    "nome": "Short Lifespan",
+    "tipo": "desvantagem",
+    "custo": "-10 points/level",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-short-lifespan",
+    "nome_pt": "Vida Curta"
+  },
+  {
+    "nome": "Shrinking",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-shrinking",
+    "nome_pt": "Encolhimento"
+  },
+  {
+    "nome": "Slave Mentality",
+    "tipo": "desvantagem",
+    "custo": "-40 points",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-slave-mentality",
+    "nome_pt": "Mentalidade de Escravo"
+  },
+  {
+    "nome": "Sleepwalker",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 86,
+    "fonte": "CI",
+    "id": "desvantagem-sleepwalker",
+    "nome_pt": "Sonambulismo"
+  },
+  {
+    "nome": "Sleepy",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-sleepy",
+    "nome_pt": "Sonolento"
+  },
+  {
+    "nome": "Slow Eater",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-slow-eater",
+    "nome_pt": "Come Devagar"
+  },
+  {
+    "nome": "Slow Healing",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 86,
+    "fonte": "CI",
+    "id": "desvantagem-slow-healing",
+    "nome_pt": "Cura Lenta"
+  },
+  {
+    "nome": "Slow Metabolism",
+    "tipo": "desvantagem",
+    "custo": "-60 points/level",
+    "pagina_pdf": 106,
+    "fonte": "CI",
+    "id": "desvantagem-slow-metabolism",
+    "nome_pt": "Metabolismo Lento"
+  },
+  {
+    "nome": "Social Disease",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 86,
+    "fonte": "CI",
+    "id": "desvantagem-social-disease",
+    "nome_pt": "Doença Venérea"
+  },
+  {
+    "nome": "Solipsist",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-solipsist",
+    "nome_pt": "Solipsista"
+  },
+  {
+    "nome": "Space Sickness",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 86,
+    "fonte": "CI",
+    "id": "desvantagem-space-sickness",
+    "nome_pt": "Doença do Espaço"
+  },
+  {
+    "nome": "Staid",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-staid",
+    "nome_pt": "Indiferente"
+  },
+  {
+    "nome": "Sterile",
+    "tipo": "desvantagem",
+    "custo": "-3 points",
+    "pagina_pdf": 86,
+    "fonte": "CI",
+    "id": "desvantagem-sterile",
+    "nome_pt": "Estéril"
+  },
+  {
+    "nome": "Supersensitive",
+    "tipo": "desvantagem",
+    "custo": "-2 points/level",
+    "pagina_pdf": 101,
+    "fonte": "CI",
+    "id": "desvantagem-supersensitive",
+    "nome_pt": "Supersensível"
+  },
+  {
+    "nome": "Susceptibility to Poison",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 86,
+    "fonte": "CI",
+    "id": "desvantagem-susceptibility-to-poison",
+    "nome_pt": "Susceptibilidade a Veneno"
+  },
+  {
+    "nome": "Telepathic Addiction",
+    "tipo": "desvantagem",
+    "custo": "-10/-20 points",
+    "pagina_pdf": 101,
+    "fonte": "CI",
+    "id": "desvantagem-telepathic-addiction",
+    "nome_pt": "Dependência Telepática"
+  },
+  {
+    "nome": "Terminally Ill",
+    "tipo": "desvantagem",
+    "custo": "-50/-75/-100 points",
+    "pagina_pdf": 86,
+    "fonte": "CI",
+    "id": "desvantagem-terminally-ill",
+    "nome_pt": "Doente Terminal"
+  },
+  {
+    "nome": "The Draining",
+    "tipo": "desvantagem",
+    "custo": "-10 points",
+    "pagina_pdf": 99,
+    "fonte": "CI",
+    "id": "desvantagem-the-draining",
+    "nome_pt": "Drenagem"
+  },
+  {
+    "nome": "Timesickness",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 86,
+    "fonte": "CI",
+    "id": "desvantagem-timesickness",
+    "nome_pt": "Mal do Tempo"
+  },
+  {
+    "nome": "Tourette’s Syndrome",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 87,
+    "fonte": "CI",
+    "id": "desvantagem-tourette-s-syndrome",
+    "nome_pt": "Síndrome de Tourette"
+  },
+  {
+    "nome": "Trademark",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-trademark",
+    "nome_pt": "Marca Registrada"
+  },
+  {
+    "nome": "Trickster",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-trickster",
+    "nome_pt": "Ardiloso"
+  },
+  {
+    "nome": "Uncongenial",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-uncongenial",
+    "nome_pt": "Antipático"
+  },
+  {
+    "nome": "Undiscriminating",
+    "tipo": "desvantagem",
+    "custo": "-1 point",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-undiscriminating",
+    "nome_pt": "Nada Discriminador"
+  },
+  {
+    "nome": "Uneducated",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 81,
+    "fonte": "CI",
+    "id": "desvantagem-uneducated",
+    "nome_pt": "Sem Educação"
+  },
+  {
+    "nome": "Unfit",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 87,
+    "fonte": "CI",
+    "id": "desvantagem-unfit",
+    "nome_pt": "Fora de Forma"
+  },
+  {
+    "nome": "Unique",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 101,
+    "fonte": "CI",
+    "id": "desvantagem-unique",
+    "nome_pt": "Único"
+  },
+  {
+    "nome": "Unliving",
+    "tipo": "desvantagem",
+    "custo": "-50 points",
+    "pagina_pdf": 102,
+    "fonte": "CI",
+    "id": "desvantagem-unliving",
+    "nome_pt": "Sem Vida"
+  },
+  {
+    "nome": "Unnatural Feature",
+    "tipo": "desvantagem",
+    "custo": "-5 points per feature",
+    "pagina_pdf": 87,
+    "fonte": "CI",
+    "id": "desvantagem-unnatural-feature",
+    "nome_pt": "Característica Anormal"
+  },
+  {
+    "nome": "Untrained Shape-Changing",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 102,
+    "fonte": "CI",
+    "id": "desvantagem-untrained-shape-changing",
+    "nome_pt": "Mudança de Forma Sem Treino"
+  },
+  {
+    "nome": "Very Unfit",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 87,
+    "fonte": "CI",
+    "id": "desvantagem-very-unfit",
+    "nome_pt": "Muito Fora de Forma"
+  },
+  {
+    "nome": "Voices",
+    "tipo": "desvantagem",
+    "custo": "-5/-10/-15 points",
+    "pagina_pdf": 96,
+    "fonte": "CI",
+    "id": "desvantagem-voices",
+    "nome_pt": "Vozes"
+  },
+  {
+    "nome": "VR Addiction",
+    "tipo": "desvantagem",
+    "custo": "-25 points",
+    "pagina_pdf": 97,
+    "fonte": "CI",
+    "id": "desvantagem-vr-addiction",
+    "nome_pt": "Dependência de RV"
+  },
+  {
+    "nome": "Weak Immune System",
+    "tipo": "desvantagem",
+    "custo": "-30 points",
+    "pagina_pdf": 87,
+    "fonte": "CI",
+    "id": "desvantagem-weak-immune-system",
+    "nome_pt": "Sistema Imune Fraco"
+  },
+  {
+    "nome": "Weirdness Magnet",
+    "tipo": "desvantagem",
+    "custo": "-15 points",
+    "pagina_pdf": 102,
+    "fonte": "CI",
+    "id": "desvantagem-weirdness-magnet",
+    "nome_pt": "Ímã de Estranhezas"
+  },
+  {
+    "nome": "Workaholic",
+    "tipo": "desvantagem",
+    "custo": "-5 points",
+    "pagina_pdf": 97,
+    "fonte": "CI",
+    "id": "desvantagem-workaholic",
+    "nome_pt": "Viciado em Trabalho"
+  },
+  {
+    "nome": "Wyrd",
+    "tipo": "desvantagem",
+    "custo": "Variable",
+    "pagina_pdf": 102,
+    "fonte": "CI",
+    "id": "desvantagem-wyrd",
+    "nome_pt": "Wyrd"
+  },
+  {
+    "nome": "Xenophilia",
+    "tipo": "desvantagem",
+    "custo": "-5/-15 points",
+    "pagina_pdf": 97,
+    "fonte": "CI",
+    "id": "desvantagem-xenophilia",
+    "nome_pt": "Xenofilia"
+  },
+  {
+    "nome": "Yin-Yang Imbalance",
+    "tipo": "desvantagem",
+    "custo": "-5/-10 points",
+    "pagina_pdf": 102,
+    "fonte": "CI",
+    "id": "desvantagem-yin-yang-imbalance",
+    "nome_pt": "Desequilíbrio Yin-Yang"
+  },
+  {
+    "nome": "Abacus",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 155,
+    "fonte": "CI",
+    "id": "pericia-abacus",
+    "nome_pt": "Ábaco"
+  },
+  {
+    "nome": "Alchemy/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 150,
+    "fonte": "CI",
+    "id": "pericia-alchemy-tl",
+    "nome_pt": "Alquimia/TL"
+  },
+  {
+    "nome": "Animal Guise",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 154,
+    "fonte": "CI",
+    "id": "pericia-animal-guise",
+    "nome_pt": "Disfarce de Animal"
+  },
+  {
+    "nome": "Appreciate Beauty",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-appreciate-beauty",
+    "nome_pt": "Apreciar Beleza"
+  },
+  {
+    "nome": "Area Knowledge (Cyberspace)",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 148,
+    "fonte": "CI",
+    "id": "pericia-area-knowledge-cyberspace",
+    "nome_pt": "Conhecimento de Área (Ciberespaço)"
+  },
+  {
+    "nome": "Area Knowledge (Galaxy)",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 148,
+    "fonte": "CI",
+    "id": "pericia-area-knowledge-galaxy",
+    "nome_pt": "Conhecimento de Área (Galáxia)"
+  },
+  {
+    "nome": "Artificial Intelligence/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 157,
+    "fonte": "CI",
+    "id": "pericia-artificial-intelligence-tl",
+    "nome_pt": "Inteligência Artificial/TL"
+  },
+  {
+    "nome": "Augury",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 139,
+    "fonte": "CI",
+    "id": "pericia-augury",
+    "nome_pt": "Adivinhação"
+  },
+  {
+    "nome": "Autohypnosis",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 139,
+    "fonte": "CI",
+    "id": "pericia-autohypnosis",
+    "nome_pt": "Autohipnose"
+  },
+  {
+    "nome": "Aviation/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 155,
+    "fonte": "CI",
+    "id": "pericia-aviation-tl",
+    "nome_pt": "Aviação/TL"
+  },
+  {
+    "nome": "Bardic Lore",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 148,
+    "fonte": "CI",
+    "id": "pericia-bardic-lore",
+    "nome_pt": "Conhecimento Bardo"
+  },
+  {
+    "nome": "Bartender",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 155,
+    "fonte": "CI",
+    "id": "pericia-bartender",
+    "nome_pt": "Garçom"
+  },
+  {
+    "nome": "Beverage-Making",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-beverage-making",
+    "nome_pt": "Fabricação de Bebidas"
+  },
+  {
+    "nome": "Blind Fighting",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 140,
+    "fonte": "CI",
+    "id": "pericia-blind-fighting",
+    "nome_pt": "Combate às Cegas"
+  },
+  {
+    "nome": "Blinding Touch",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 140,
+    "fonte": "CI",
+    "id": "pericia-blinding-touch",
+    "nome_pt": "Toque Ofuscante"
+  },
+  {
+    "nome": "Blowpipe (Fukiya)",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 134,
+    "fonte": "CI",
+    "id": "pericia-blowpipe-fukiya",
+    "nome_pt": "Zarabatana (Fukiya)"
+  },
+  {
+    "nome": "Body Control",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 140,
+    "fonte": "CI",
+    "id": "pericia-body-control",
+    "nome_pt": "Controle Corporal"
+  },
+  {
+    "nome": "Body Language",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 134,
+    "fonte": "CI",
+    "id": "pericia-body-language",
+    "nome_pt": "Linguagem Corporal"
+  },
+  {
+    "nome": "Body Sense",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 133,
+    "fonte": "CI",
+    "id": "pericia-body-sense",
+    "nome_pt": "Sentido Corporal"
+  },
+  {
+    "nome": "Bow and Palette",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 154,
+    "fonte": "CI",
+    "id": "pericia-bow-and-palette",
+    "nome_pt": "Arco e Paleta"
+  },
+  {
+    "nome": "Boxing",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 134,
+    "fonte": "CI",
+    "id": "pericia-boxing",
+    "nome_pt": "Boxe"
+  },
+  {
+    "nome": "Breaking Blow",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 140,
+    "fonte": "CI",
+    "id": "pericia-breaking-blow",
+    "nome_pt": "Golpe Quebrador"
+  },
+  {
+    "nome": "Bulldancing",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 130,
+    "fonte": "CI",
+    "id": "pericia-bulldancing",
+    "nome_pt": "Dan?a com Touros"
+  },
+  {
+    "nome": "Bullfighting",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 130,
+    "fonte": "CI",
+    "id": "pericia-bullfighting",
+    "nome_pt": "Tourada"
+  },
+  {
+    "nome": "Cartography/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 154,
+    "fonte": "CI",
+    "id": "pericia-cartography-tl",
+    "nome_pt": "Cartografia/TL"
+  },
+  {
+    "nome": "Change Control",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 140,
+    "fonte": "CI",
+    "id": "pericia-change-control",
+    "nome_pt": "Controle de Mudança"
+  },
+  {
+    "nome": "Chess",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 147,
+    "fonte": "CI",
+    "id": "pericia-chess",
+    "nome_pt": "Xadrez"
+  },
+  {
+    "nome": "Chi Treatment",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 140,
+    "fonte": "CI",
+    "id": "pericia-chi-treatment",
+    "nome_pt": "Tratamento com Chi"
+  },
+  {
+    "nome": "Choreography",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-choreography",
+    "nome_pt": "Coreografia"
+  },
+  {
+    "nome": "Cloak",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 134,
+    "fonte": "CI",
+    "id": "pericia-cloak",
+    "nome_pt": "Capa"
+  },
+  {
+    "nome": "Computer Hacking/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 157,
+    "fonte": "CI",
+    "id": "pericia-computer-hacking-tl",
+    "nome_pt": "Hacking de Computador/TL"
+  },
+  {
+    "nome": "Conducting",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-conducting",
+    "nome_pt": "Regência"
+  },
+  {
+    "nome": "Conspiracy Theory",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 157,
+    "fonte": "CI",
+    "id": "pericia-conspiracy-theory",
+    "nome_pt": "Teoria da Conspiração"
+  },
+  {
+    "nome": "Cooperage",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-cooperage",
+    "nome_pt": "Tanoaria"
+  },
+  {
+    "nome": "Courtesan",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 155,
+    "fonte": "CI",
+    "id": "pericia-courtesan",
+    "nome_pt": "Cortesã"
+  },
+  {
+    "nome": "Cryptanalysis/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 152,
+    "fonte": "CI",
+    "id": "pericia-cryptanalysis-tl",
+    "nome_pt": "Criptoanálise/TL"
+  },
+  {
+    "nome": "Cryptography/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 152,
+    "fonte": "CI",
+    "id": "pericia-cryptography-tl",
+    "nome_pt": "Criptografia/TL"
+  },
+  {
+    "nome": "Cryptology/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 152,
+    "fonte": "CI",
+    "id": "pericia-cryptology-tl",
+    "nome_pt": "Criptologia/TL"
+  },
+  {
+    "nome": "Cyberaxe",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-cyberaxe",
+    "nome_pt": "Cibermachado"
+  },
+  {
+    "nome": "Cyberdeck Operation/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 155,
+    "fonte": "CI",
+    "id": "pericia-cyberdeck-operation-tl",
+    "nome_pt": "Operação de Cyberdeck/TL"
+  },
+  {
+    "nome": "Cyphering",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 158,
+    "fonte": "CI",
+    "id": "pericia-cyphering",
+    "nome_pt": "Cifragem"
+  },
+  {
+    "nome": "Darts",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 133,
+    "fonte": "CI",
+    "id": "pericia-darts",
+    "nome_pt": "Dardos"
+  },
+  {
+    "nome": "Directing",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-directing",
+    "nome_pt": "Direção"
+  },
+  {
+    "nome": "Dislocating",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 140,
+    "fonte": "CI",
+    "id": "pericia-dislocating",
+    "nome_pt": "Deslocamento"
+  },
+  {
+    "nome": "Distilling",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-distilling",
+    "nome_pt": "Destilação"
+  },
+  {
+    "nome": "Dreaming",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 141,
+    "fonte": "CI",
+    "id": "pericia-dreaming",
+    "nome_pt": "Sonhar"
+  },
+  {
+    "nome": "Drunken Fighting",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 141,
+    "fonte": "CI",
+    "id": "pericia-drunken-fighting",
+    "nome_pt": "Luta Embriagada"
+  },
+  {
+    "nome": "Dyeing",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-dyeing",
+    "nome_pt": "Tinturaria"
+  },
+  {
+    "nome": "Equestrian Acrobatics",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 130,
+    "fonte": "CI",
+    "id": "pericia-equestrian-acrobatics",
+    "nome_pt": "Acrobacia Equestre"
+  },
+  {
+    "nome": "Erotic Art",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 161,
+    "fonte": "CI",
+    "id": "pericia-erotic-art",
+    "nome_pt": "Arte Erótica"
+  },
+  {
+    "nome": "Exorcism",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 155,
+    "fonte": "CI",
+    "id": "pericia-exorcism",
+    "nome_pt": "Exorcismo"
+  },
+  {
+    "nome": "Explosive Ordnance Disposal/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 152,
+    "fonte": "CI",
+    "id": "pericia-explosive-ordnance-disposal-tl",
+    "nome_pt": "Desativação de Explosivos/TL"
+  },
+  {
+    "nome": "Fanning",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 135,
+    "fonte": "CI",
+    "id": "pericia-fanning",
+    "nome_pt": "Disparo em Leque"
+  },
+  {
+    "nome": "Fast-Draw Knife from Teeth",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 135,
+    "fonte": "CI",
+    "id": "pericia-fast-draw-knife-from-teeth",
+    "nome_pt": "Saque Rápido — Faca dos Dentes"
+  },
+  {
+    "nome": "Featherworking",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-featherworking",
+    "nome_pt": "Trabalho com Penas"
+  },
+  {
+    "nome": "Fencing",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 135,
+    "fonte": "CI",
+    "id": "pericia-fencing",
+    "grupo": "pericia-esgrima",
+    "nome_pt": "Esgrima"
+  },
+  {
+    "nome": "Fight Choreography",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-fight-choreography",
+    "nome_pt": "Coreografia de Combate"
+  },
+  {
+    "nome": "Fire Eating",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-fire-eating",
+    "nome_pt": "Engolir Fogo"
+  },
+  {
+    "nome": "Fire Walking",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 142,
+    "fonte": "CI",
+    "id": "pericia-fire-walking",
+    "nome_pt": "Caminhar sobre Fogo"
+  },
+  {
+    "nome": "Fire-Siphon",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 136,
+    "fonte": "CI",
+    "id": "pericia-fire-siphon",
+    "nome_pt": "Sifão de Fogo"
+  },
+  {
+    "nome": "Fireworks/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-fireworks-tl",
+    "nome_pt": "Fogos de Artifício/TL"
+  },
+  {
+    "nome": "Flight",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 133,
+    "fonte": "CI",
+    "id": "pericia-flight",
+    "nome_pt": "Voo"
+  },
+  {
+    "nome": "Flint Sparking",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 154,
+    "fonte": "CI",
+    "id": "pericia-flint-sparking",
+    "nome_pt": "Produção de Faísca com Sílex"
+  },
+  {
+    "nome": "Flower Arranging",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-flower-arranging",
+    "nome_pt": "Arranjo Floral"
+  },
+  {
+    "nome": "Flying Fists",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 142,
+    "fonte": "CI",
+    "id": "pericia-flying-fists",
+    "nome_pt": "Socos Voadores"
+  },
+  {
+    "nome": "Flying Leap",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 142,
+    "fonte": "CI",
+    "id": "pericia-flying-leap",
+    "nome_pt": "Salto Voador"
+  },
+  {
+    "nome": "Force Whip/TL",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 136,
+    "fonte": "CI",
+    "id": "pericia-force-whip-tl",
+    "nome_pt": "Chicote de Força/TL"
+  },
+  {
+    "nome": "Fortune Telling",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 156,
+    "fonte": "CI",
+    "id": "pericia-fortune-telling",
+    "nome_pt": "Adivinhação"
+  },
+  {
+    "nome": "Forward Observer/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 153,
+    "fonte": "CI",
+    "id": "pericia-forward-observer-tl",
+    "nome_pt": "Observador Avançado/TL"
+  },
+  {
+    "nome": "Games",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 148,
+    "fonte": "CI",
+    "id": "pericia-games",
+    "nome_pt": "Jogos"
+  },
+  {
+    "nome": "Gardening",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-gardening",
+    "nome_pt": "Jardinagem"
+  },
+  {
+    "nome": "Garrote",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 136,
+    "fonte": "CI",
+    "id": "pericia-garrote",
+    "nome_pt": "Garrote"
+  },
+  {
+    "nome": "Glassblowing",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-glassblowing",
+    "nome_pt": "Sopro de Vidro"
+  },
+  {
+    "nome": "Hand of Death",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 142,
+    "fonte": "CI",
+    "id": "pericia-hand-of-death",
+    "nome_pt": "Mão da Morte"
+  },
+  {
+    "nome": "Hard-Hat Diving/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 154,
+    "fonte": "CI",
+    "id": "pericia-hard-hat-diving-tl",
+    "nome_pt": "Mergulho com Capacete/TL"
+  },
+  {
+    "nome": "Harpoon",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 136,
+    "fonte": "CI",
+    "id": "pericia-harpoon",
+    "nome_pt": "Arpão"
+  },
+  {
+    "nome": "Herbalist",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 158,
+    "fonte": "CI",
+    "id": "pericia-herbalist",
+    "nome_pt": "Herbalismo"
+  },
+  {
+    "nome": "Herbary",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 158,
+    "fonte": "CI",
+    "id": "pericia-herbary",
+    "nome_pt": "Herbologia"
+  },
+  {
+    "nome": "Hidden Lore",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 149,
+    "fonte": "CI",
+    "id": "pericia-hidden-lore",
+    "nome_pt": "Conhecimento Oculto"
+  },
+  {
+    "nome": "Hiking",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 133,
+    "fonte": "CI",
+    "id": "pericia-hiking",
+    "nome_pt": "Caminhada"
+  },
+  {
+    "nome": "History: Esoteric",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 159,
+    "fonte": "CI",
+    "id": "pericia-history-esoteric",
+    "nome_pt": "História: Esotérica"
+  },
+  {
+    "nome": "Hydrology/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 159,
+    "fonte": "CI",
+    "id": "pericia-hydrology-tl",
+    "nome_pt": "Hidrologia/TL"
+  },
+  {
+    "nome": "Hyperspace Physics/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 159,
+    "fonte": "CI",
+    "id": "pericia-hyperspace-physics-tl",
+    "nome_pt": "Física do Hiperespaço/TL"
+  },
+  {
+    "nome": "Hypnotic Hands",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 143,
+    "fonte": "CI",
+    "id": "pericia-hypnotic-hands",
+    "nome_pt": "Mãos Hipnóticas"
+  },
+  {
+    "nome": "Illumination",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-illumination",
+    "nome_pt": "Iluminação"
+  },
+  {
+    "nome": "Illusion Art",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-illusion-art",
+    "nome_pt": "Arte da Ilusão"
+  },
+  {
+    "nome": "Immovable Stance",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 143,
+    "fonte": "CI",
+    "id": "pericia-immovable-stance",
+    "nome_pt": "Postura Inamovível"
+  },
+  {
+    "nome": "Inertialess Agility",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 133,
+    "fonte": "CI",
+    "id": "pericia-inertialess-agility",
+    "nome_pt": "Agilidade sem In?rcia"
+  },
+  {
+    "nome": "Intelligence Analysis/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 153,
+    "fonte": "CI",
+    "id": "pericia-intelligence-analysis-tl",
+    "nome_pt": "Análise de Inteligência/TL"
+  },
+  {
+    "nome": "Intimidation",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 161,
+    "fonte": "CI",
+    "id": "pericia-intimidation",
+    "nome_pt": "Intimidação"
+  },
+  {
+    "nome": "Invisibility Art",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 143,
+    "fonte": "CI",
+    "id": "pericia-invisibility-art",
+    "nome_pt": "Arte da Invisibilidade"
+  },
+  {
+    "nome": "Jitte/Sai",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 136,
+    "fonte": "CI",
+    "id": "pericia-jitte-sai",
+    "nome_pt": "Jitte/Sai"
+  },
+  {
+    "nome": "Juggling",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-juggling",
+    "nome_pt": "Malabarismo"
+  },
+  {
+    "nome": "Katana",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 136,
+    "fonte": "CI",
+    "id": "pericia-katana",
+    "nome_pt": "Katana"
+  },
+  {
+    "nome": "Kiai",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 143,
+    "fonte": "CI",
+    "id": "pericia-kiai",
+    "nome_pt": "Kiai"
+  },
+  {
+    "nome": "Kite Flying",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 148,
+    "fonte": "CI",
+    "id": "pericia-kite-flying",
+    "nome_pt": "Soltar Pipas"
+  },
+  {
+    "nome": "Kusari (Weighted Chain)",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 136,
+    "fonte": "CI",
+    "id": "pericia-kusari-weighted-chain",
+    "nome_pt": "Kusari (Corrente Pesada)"
+  },
+  {
+    "nome": "Lifting",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 134,
+    "fonte": "CI",
+    "id": "pericia-lifting",
+    "nome_pt": "Levantar Peso"
+  },
+  {
+    "nome": "Light Walk",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 144,
+    "fonte": "CI",
+    "id": "pericia-light-walk",
+    "nome_pt": "Caminhada Leve"
+  },
+  {
+    "nome": "Low-G Flight/TL",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 134,
+    "fonte": "CI",
+    "id": "pericia-low-g-flight-tl",
+    "nome_pt": "Voo em Baixa Gravidade/TL"
+  },
+  {
+    "nome": "Lucid Dreaming",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-lucid-dreaming",
+    "nome_pt": "Sonho Lúcido"
+  },
+  {
+    "nome": "Magic Breath",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 150,
+    "fonte": "CI",
+    "id": "pericia-magic-breath",
+    "nome_pt": "Sopro Mágico"
+  },
+  {
+    "nome": "Magic Jet",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 150,
+    "fonte": "CI",
+    "id": "pericia-magic-jet",
+    "nome_pt": "Jato Mágico"
+  },
+  {
+    "nome": "Main-Gauche",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 136,
+    "fonte": "CI",
+    "id": "pericia-main-gauche",
+    "nome_pt": "Main-Gauche"
+  },
+  {
+    "nome": "Make-Up/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-make-up-tl",
+    "nome_pt": "Maquiagem/TL"
+  },
+  {
+    "nome": "Masonry",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-masonry",
+    "nome_pt": "Alvenaria"
+  },
+  {
+    "nome": "Meditation",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 144,
+    "fonte": "CI",
+    "id": "pericia-meditation",
+    "nome_pt": "Meditação"
+  },
+  {
+    "nome": "Mental Strength",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 144,
+    "fonte": "CI",
+    "id": "pericia-mental-strength",
+    "nome_pt": "Força Mental"
+  },
+  {
+    "nome": "Mimicry",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 154,
+    "fonte": "CI",
+    "id": "pericia-mimicry",
+    "nome_pt": "Imitação"
+  },
+  {
+    "nome": "Mind Block",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 157,
+    "fonte": "CI",
+    "id": "pericia-mind-block",
+    "nome_pt": "Bloqueio Mental"
+  },
+  {
+    "nome": "Monowire Whip",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 137,
+    "fonte": "CI",
+    "id": "pericia-monowire-whip",
+    "nome_pt": "Chicote Monofio"
+  },
+  {
+    "nome": "Mountain Heart",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 144,
+    "fonte": "CI",
+    "id": "pericia-mountain-heart",
+    "nome_pt": "Coração da Montanha"
+  },
+  {
+    "nome": "Muscle Reading",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 145,
+    "fonte": "CI",
+    "id": "pericia-muscle-reading",
+    "nome_pt": "Leitura Muscular"
+  },
+  {
+    "nome": "Musical Composition",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 131,
+    "fonte": "CI",
+    "id": "pericia-musical-composition",
+    "nome_pt": "Composição Musical"
+  },
+  {
+    "nome": "Musical Notation",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 156,
+    "fonte": "CI",
+    "id": "pericia-musical-notation",
+    "nome_pt": "Notação Musical"
+  },
+  {
+    "nome": "Needlecraft",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 139,
+    "fonte": "CI",
+    "id": "pericia-needlecraft",
+    "nome_pt": "Trabalhos com Agulha"
+  },
+  {
+    "nome": "Nei Tan",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 145,
+    "fonte": "CI",
+    "id": "pericia-nei-tan",
+    "nome_pt": "Nei Tan"
+  },
+  {
+    "nome": "Netmaking",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 139,
+    "fonte": "CI",
+    "id": "pericia-netmaking",
+    "nome_pt": "Fabricação de Redes"
+  },
+  {
+    "nome": "Neurophon",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 132,
+    "fonte": "CI",
+    "id": "pericia-neurophon",
+    "nome_pt": "Neurofone"
+  },
+  {
+    "nome": "No-Landing Extraction",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 153,
+    "fonte": "CI",
+    "id": "pericia-no-landing-extraction",
+    "nome_pt": "Extra??o sem Pouso"
+  },
+  {
+    "nome": "Occultism: Demonology",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 151,
+    "fonte": "CI",
+    "id": "pericia-occultism-demonology",
+    "nome_pt": "Ocultismo: Demonologia"
+  },
+  {
+    "nome": "Occultism: Vampire",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 159,
+    "fonte": "CI",
+    "id": "pericia-occultism-vampire",
+    "nome_pt": "Ocultismo: Vampiro"
+  },
+  {
+    "nome": "Open-Dress Diving/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 154,
+    "fonte": "CI",
+    "id": "pericia-open-dress-diving-tl",
+    "nome_pt": "Mergulho com Traje Aberto/TL"
+  },
+  {
+    "nome": "Oral Literature",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 159,
+    "fonte": "CI",
+    "id": "pericia-oral-literature",
+    "nome_pt": "Literatura Oral"
+  },
+  {
+    "nome": "Orienteering/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 155,
+    "fonte": "CI",
+    "id": "pericia-orienteering-tl",
+    "nome_pt": "Orientação/TL"
+  },
+  {
+    "nome": "Origami",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 132,
+    "fonte": "CI",
+    "id": "pericia-origami",
+    "nome_pt": "Origami"
+  },
+  {
+    "nome": "Paleontology",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 159,
+    "fonte": "CI",
+    "id": "pericia-paleontology",
+    "nome_pt": "Paleontologia"
+  },
+  {
+    "nome": "Panhandling",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 156,
+    "fonte": "CI",
+    "id": "pericia-panhandling",
+    "nome_pt": "Mendicância"
+  },
+  {
+    "nome": "Paraphysics/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 157,
+    "fonte": "CI",
+    "id": "pericia-paraphysics-tl",
+    "nome_pt": "Parafísica/TL"
+  },
+  {
+    "nome": "Parry Missile Weapons",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 137,
+    "fonte": "CI",
+    "id": "pericia-parry-missile-weapons",
+    "nome_pt": "Aparar Armas de Projétil"
+  },
+  {
+    "nome": "Performance/Ritual",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 149,
+    "fonte": "CI",
+    "id": "pericia-performance-ritual",
+    "nome_pt": "Atua??o/Ritual"
+  },
+  {
+    "nome": "Pharmacy/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 152,
+    "fonte": "CI",
+    "id": "pericia-pharmacy-tl",
+    "nome_pt": "Farmácia/TL"
+  },
+  {
+    "nome": "Philosophy",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 159,
+    "fonte": "CI",
+    "id": "pericia-philosophy",
+    "nome_pt": "Filosofia"
+  },
+  {
+    "nome": "Photonics/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 159,
+    "fonte": "CI",
+    "id": "pericia-photonics-tl",
+    "nome_pt": "Fotônica/TL"
+  },
+  {
+    "nome": "Picture-Writing",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 132,
+    "fonte": "CI",
+    "id": "pericia-picture-writing",
+    "nome_pt": "Escrita Pictográfica"
+  },
+  {
+    "nome": "Planetology/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 159,
+    "fonte": "CI",
+    "id": "pericia-planetology-tl",
+    "nome_pt": "Planetologia/TL"
+  },
+  {
+    "nome": "Power Blow",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 145,
+    "fonte": "CI",
+    "id": "pericia-power-blow",
+    "nome_pt": "Golpe Poderoso"
+  },
+  {
+    "nome": "Precognitive Parry",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 145,
+    "fonte": "CI",
+    "id": "pericia-precognitive-parry",
+    "nome_pt": "Aparar Precognitivo"
+  },
+  {
+    "nome": "Pressure Points",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 146,
+    "fonte": "CI",
+    "id": "pericia-pressure-points",
+    "nome_pt": "Pontos de Pressão"
+  },
+  {
+    "nome": "Pressure Secrets",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 146,
+    "fonte": "CI",
+    "id": "pericia-pressure-secrets",
+    "nome_pt": "Segredos de Pressão"
+  },
+  {
+    "nome": "Probability Physics/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 160,
+    "fonte": "CI",
+    "id": "pericia-probability-physics-tl",
+    "nome_pt": "Física de Probabilidades/TL"
+  },
+  {
+    "nome": "Psionics/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 157,
+    "fonte": "CI",
+    "id": "pericia-psionics-tl",
+    "nome_pt": "Psiônica/TL"
+  },
+  {
+    "nome": "Punning",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 132,
+    "fonte": "CI",
+    "id": "pericia-punning",
+    "nome_pt": "Trocadilhos"
+  },
+  {
+    "nome": "Push",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 146,
+    "fonte": "CI",
+    "id": "pericia-push",
+    "nome_pt": "Empurrão"
+  },
+  {
+    "nome": "Riding (Being Ridden)",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 130,
+    "fonte": "CI",
+    "id": "pericia-riding-being-ridden",
+    "nome_pt": "Montaria (Sendo Montado)"
+  },
+  {
+    "nome": "Riding (Flying Person)",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 134,
+    "fonte": "CI",
+    "id": "pericia-riding-flying-person",
+    "nome_pt": "Montaria (Pessoa Voadora)"
+  },
+  {
+    "nome": "Ritual Magic",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 146,
+    "fonte": "CI",
+    "id": "pericia-ritual-magic",
+    "nome_pt": "Magia Ritual"
+  },
+  {
+    "nome": "Rituals and Ceremonies",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 149,
+    "fonte": "CI",
+    "id": "pericia-rituals-and-ceremonies",
+    "nome_pt": "Rituais e Cerimônias"
+  },
+  {
+    "nome": "Rune-Lore",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 151,
+    "fonte": "CI",
+    "id": "pericia-rune-lore",
+    "nome_pt": "Conhecimento de Runas"
+  },
+  {
+    "nome": "Sacrifice",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 149,
+    "fonte": "CI",
+    "id": "pericia-sacrifice",
+    "nome_pt": "Sacrifício"
+  },
+  {
+    "nome": "Sailor/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 156,
+    "fonte": "CI",
+    "id": "pericia-sailor-tl",
+    "nome_pt": "Marinheiro/TL"
+  },
+  {
+    "nome": "Savoir-Faire (Military)",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 153,
+    "fonte": "CI",
+    "id": "pericia-savoir-faire-military",
+    "nome_pt": "Savoir-Faire (Militar)"
+  },
+  {
+    "nome": "Scene Design",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 132,
+    "fonte": "CI",
+    "id": "pericia-scene-design",
+    "nome_pt": "Cenografia"
+  },
+  {
+    "nome": "Science!",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 160,
+    "fonte": "CI",
+    "id": "pericia-science",
+    "nome_pt": "Ciência!"
+  },
+  {
+    "nome": "Sensie Interface/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 132,
+    "fonte": "CI",
+    "id": "pericia-sensie-interface-tl",
+    "nome_pt": "Interface Sensie/TL"
+  },
+  {
+    "nome": "Sensitivity",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 137,
+    "fonte": "CI",
+    "id": "pericia-sensitivity",
+    "nome_pt": "Sensibilidade"
+  },
+  {
+    "nome": "Shapeshifting",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 146,
+    "fonte": "CI",
+    "id": "pericia-shapeshifting",
+    "nome_pt": "Metamorfose"
+  },
+  {
+    "nome": "Shipbuilding/TL (Starship)",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 139,
+    "fonte": "CI",
+    "id": "pericia-shipbuilding-tl-starship",
+    "nome_pt": "Construção Naval/TL (Nave Estelar)"
+  },
+  {
+    "nome": "Short Staff",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 137,
+    "fonte": "CI",
+    "id": "pericia-short-staff",
+    "nome_pt": "Bastão Curto"
+  },
+  {
+    "nome": "Shuriken",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 137,
+    "fonte": "CI",
+    "id": "pericia-shuriken",
+    "nome_pt": "Shuriken"
+  },
+  {
+    "nome": "SIGINT Collection/Jamming/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 153,
+    "fonte": "CI",
+    "id": "pericia-sigint-collection-jamming-tl",
+    "nome_pt": "SIGINT: Coleta/Interferência/TL"
+  },
+  {
+    "nome": "Skaldic Lore",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 149,
+    "fonte": "CI",
+    "id": "pericia-skaldic-lore",
+    "nome_pt": "Conhecimento Esc?ldico"
+  },
+  {
+    "nome": "Skating",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 134,
+    "fonte": "CI",
+    "id": "pericia-skating",
+    "nome_pt": "Patinação"
+  },
+  {
+    "nome": "Slipping the Hammer",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 137,
+    "fonte": "CI",
+    "id": "pericia-slipping-the-hammer",
+    "nome_pt": "Disparo R?pido com o C?o"
+  },
+  {
+    "nome": "Snake Charming",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 130,
+    "fonte": "CI",
+    "id": "pericia-snake-charming",
+    "nome_pt": "Encantamento de Cobras"
+  },
+  {
+    "nome": "Sonar Imaging",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 147,
+    "fonte": "CI",
+    "id": "pericia-sonar-imaging",
+    "nome_pt": "Imagem Sonar"
+  },
+  {
+    "nome": "Speed-Reading",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 160,
+    "fonte": "CI",
+    "id": "pericia-speed-reading",
+    "nome_pt": "Leitura Dinâmica"
+  },
+  {
+    "nome": "Spell Throwing",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 137,
+    "fonte": "CI",
+    "id": "pericia-spell-throwing",
+    "nome_pt": "Arremesso de Feitiço"
+  },
+  {
+    "nome": "Stage Combat",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 132,
+    "fonte": "CI",
+    "id": "pericia-stage-combat",
+    "nome_pt": "Combate Cênico"
+  },
+  {
+    "nome": "Stone Knapping",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 139,
+    "fonte": "CI",
+    "id": "pericia-stone-knapping",
+    "nome_pt": "Lascar Pedra"
+  },
+  {
+    "nome": "Style Analysis",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 137,
+    "fonte": "CI",
+    "id": "pericia-style-analysis",
+    "nome_pt": "Análise de Estilo"
+  },
+  {
+    "nome": "Sumo Wrestling",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-sumo-wrestling",
+    "nome_pt": "Luta de Sum?"
+  },
+  {
+    "nome": "Surveying/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 155,
+    "fonte": "CI",
+    "id": "pericia-surveying-tl",
+    "nome_pt": "Topografia/TL"
+  },
+  {
+    "nome": "Survival (Urban)",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 155,
+    "fonte": "CI",
+    "id": "pericia-survival-urban",
+    "nome_pt": "Sobrevivência (Urbana)"
+  },
+  {
+    "nome": "Symbol Drawing",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 132,
+    "fonte": "CI",
+    "id": "pericia-symbol-drawing",
+    "nome_pt": "Desenho de Símbolos"
+  },
+  {
+    "nome": "Tactics (Naval)",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 153,
+    "fonte": "CI",
+    "id": "pericia-tactics-naval",
+    "nome_pt": "Táticas (Navais)"
+  },
+  {
+    "nome": "Tanning",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 139,
+    "fonte": "CI",
+    "id": "pericia-tanning",
+    "nome_pt": "Curtimento"
+  },
+  {
+    "nome": "Tattooing",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 139,
+    "fonte": "CI",
+    "id": "pericia-tattooing",
+    "nome_pt": "Tatuagem"
+  },
+  {
+    "nome": "Tea Ceremony",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 149,
+    "fonte": "CI",
+    "id": "pericia-tea-ceremony",
+    "nome_pt": "Cerimônia do Chá"
+  },
+  {
+    "nome": "Temporal Electronics/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 160,
+    "fonte": "CI",
+    "id": "pericia-temporal-electronics-tl",
+    "nome_pt": "Eletrônica Temporal/TL"
+  },
+  {
+    "nome": "Temporal Operation/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 156,
+    "fonte": "CI",
+    "id": "pericia-temporal-operation-tl",
+    "nome_pt": "Operação Temporal/TL"
+  },
+  {
+    "nome": "Temporal Physics/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 160,
+    "fonte": "CI",
+    "id": "pericia-temporal-physics-tl",
+    "nome_pt": "Física Temporal/TL"
+  },
+  {
+    "nome": "Thanatology",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 160,
+    "fonte": "CI",
+    "id": "pericia-thanatology",
+    "nome_pt": "Tanatologia"
+  },
+  {
+    "nome": "Thaumatology",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 151,
+    "fonte": "CI",
+    "id": "pericia-thaumatology",
+    "nome_pt": "Taumatologia"
+  },
+  {
+    "nome": "Throwing (Rock-Dropping)",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-throwing-rock-dropping",
+    "nome_pt": "Arremesso (Soltar Pedra)"
+  },
+  {
+    "nome": "Throwing Art",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 147,
+    "fonte": "CI",
+    "id": "pericia-throwing-art",
+    "nome_pt": "Arte do Arremesso"
+  },
+  {
+    "nome": "Throwing Stick",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-throwing-stick",
+    "nome_pt": "Arremesso com Bastão"
+  },
+  {
+    "nome": "Tonfa",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Hard",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-tonfa",
+    "nome_pt": "Tonfa"
+  },
+  {
+    "nome": "Tournament Law",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 134,
+    "fonte": "CI",
+    "id": "pericia-tournament-law",
+    "nome_pt": "Direito de Torneio"
+  },
+  {
+    "nome": "Traffic Analysis/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 153,
+    "fonte": "CI",
+    "id": "pericia-traffic-analysis-tl",
+    "nome_pt": "Análise de Tráfego/TL"
+  },
+  {
+    "nome": "Typing",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Easy",
+    "pagina_pdf": 156,
+    "fonte": "CI",
+    "id": "pericia-typing",
+    "nome_pt": "Digitação"
+  },
+  {
+    "nome": "Video Production/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 132,
+    "fonte": "CI",
+    "id": "pericia-video-production-tl",
+    "nome_pt": "Produção de Vídeo/TL"
+  },
+  {
+    "nome": "Weaving",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Easy",
+    "pagina_pdf": 132,
+    "fonte": "CI",
+    "id": "pericia-weaving",
+    "nome_pt": "Tecelagem"
+  },
+  {
+    "nome": "Weird Magic",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 151,
+    "fonte": "CI",
+    "id": "pericia-weird-magic",
+    "nome_pt": "Magia Estranha"
+  },
+  {
+    "nome": "Weird Science",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 161,
+    "fonte": "CI",
+    "id": "pericia-weird-science",
+    "nome_pt": "Ciência Estranha"
+  },
+  {
+    "nome": "Wrestling",
+    "tipo": "pericia",
+    "atributo": "Physical",
+    "dificuldade": "Average",
+    "pagina_pdf": 138,
+    "fonte": "CI",
+    "id": "pericia-wrestling",
+    "nome_pt": "Luta Livre"
+  },
+  {
+    "nome": "Xenobiology/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Average",
+    "pagina_pdf": 161,
+    "fonte": "CI",
+    "id": "pericia-xenobiology-tl",
+    "nome_pt": "Xenobiologia/TL"
+  },
+  {
+    "nome": "Xenology/TL",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 161,
+    "fonte": "CI",
+    "id": "pericia-xenology-tl",
+    "nome_pt": "Xenologia/TL"
+  },
+  {
+    "nome": "Yin/Yang Healing",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Hard",
+    "pagina_pdf": 147,
+    "fonte": "CI",
+    "id": "pericia-yin-yang-healing",
+    "nome_pt": "Cura Yin/Yang"
+  },
+  {
+    "nome": "Zen Archery",
+    "tipo": "pericia",
+    "atributo": "Mental",
+    "dificuldade": "Very Hard",
+    "pagina_pdf": 147,
+    "fonte": "CI",
+    "id": "pericia-zen-archery",
+    "nome_pt": "Tiro com Arco Zen"
+  }
+]

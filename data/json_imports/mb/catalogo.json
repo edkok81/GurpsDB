@@ -1,0 +1,2511 @@
+[
+  {
+    "nome": "Albinismo",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 27,
+    "fonte": "MB",
+    "id": "desvantagem-albinismo"
+  },
+  {
+    "nome": "Alcoolismo",
+    "tipo": "desvantagem",
+    "custo": "-15 ou -20 pontos",
+    "pagina_pdf": 30,
+    "fonte": "MB",
+    "id": "desvantagem-alcoolismo"
+  },
+  {
+    "nome": "Analfabetismo",
+    "tipo": "desvantagem",
+    "custo": "0 ou -10 pontos",
+    "pagina_pdf": 33,
+    "fonte": "MB",
+    "id": "desvantagem-analfabetismo"
+  },
+  {
+    "nome": "Avareza",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 34,
+    "fonte": "MB",
+    "id": "desvantagem-avareza"
+  },
+  {
+    "nome": "Azar",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 37,
+    "fonte": "MB",
+    "id": "desvantagem-azar"
+  },
+  {
+    "nome": "Cegueira",
+    "tipo": "desvantagem",
+    "custo": "-50 pontos",
+    "pagina_pdf": 27,
+    "fonte": "MB",
+    "id": "desvantagem-cegueira"
+  },
+  {
+    "nome": "Cleptomania",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 34,
+    "fonte": "MB",
+    "id": "desvantagem-cleptomania"
+  },
+  {
+    "nome": "Cobiça",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 33,
+    "fonte": "MB",
+    "id": "desvantagem-cobica"
+  },
+  {
+    "nome": "Código de Honra",
+    "tipo": "desvantagem",
+    "custo": "-5 a -15 pontos",
+    "pagina_pdf": 31,
+    "fonte": "MB",
+    "id": "desvantagem-codigo-de-honra"
+  },
+  {
+    "nome": "Compulsão",
+    "tipo": "desvantagem",
+    "custo": "-5 a -15 pontos",
+    "pagina_pdf": 32,
+    "fonte": "MB",
+    "id": "desvantagem-compulsao"
+  },
+  {
+    "nome": "Covardia",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 32,
+    "fonte": "MB",
+    "id": "desvantagem-covardia"
+  },
+  {
+    "nome": "Credulidade",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 33,
+    "fonte": "MB",
+    "id": "desvantagem-credulidade"
+  },
+  {
+    "nome": "Daltonismo",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 28,
+    "fonte": "MB",
+    "id": "desvantagem-daltonismo"
+  },
+  {
+    "nome": "Deficiente Físico",
+    "tipo": "desvantagem",
+    "custo": "-15,-25 ou -35 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-deficiente-fisico"
+  },
+  {
+    "nome": "Dependentes",
+    "tipo": "desvantagem",
+    "custo": "Variável",
+    "pagina_pdf": 38,
+    "fonte": "MB",
+    "id": "desvantagem-dependentes"
+  },
+  {
+    "nome": "Desdobramento de Personalidade",
+    "tipo": "desvantagem",
+    "custo": "-10 ou -15 pontos",
+    "pagina_pdf": 37,
+    "fonte": "MB",
+    "id": "desvantagem-desdobramento-de-personalidade"
+  },
+  {
+    "nome": "Deveres",
+    "tipo": "desvantagem",
+    "custo": "Variável",
+    "pagina_pdf": 39,
+    "fonte": "MB",
+    "id": "desvantagem-deveres"
+  },
+  {
+    "nome": "Dislexia",
+    "tipo": "desvantagem",
+    "custo": "-5 ou -15 pontos",
+    "pagina_pdf": 33,
+    "fonte": "MB",
+    "id": "desvantagem-dislexia"
+  },
+  {
+    "nome": "Disopia",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 27,
+    "fonte": "MB",
+    "id": "desvantagem-disopia"
+  },
+  {
+    "nome": "Disosmia/Ageusia",
+    "tipo": "desvantagem",
+    "custo": "-5 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-disosmia-ageusia"
+  },
+  {
+    "nome": "Distração",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 30,
+    "fonte": "MB",
+    "id": "desvantagem-distracao"
+  },
+  {
+    "nome": "Duro de Ouvido",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 28,
+    "fonte": "MB",
+    "id": "desvantagem-duro-de-ouvido"
+  },
+  {
+    "nome": "Epilepsia",
+    "tipo": "desvantagem",
+    "custo": "-30 pontos",
+    "pagina_pdf": 28,
+    "fonte": "MB",
+    "id": "desvantagem-epilepsia"
+  },
+  {
+    "nome": "Estigma Social",
+    "tipo": "desvantagem",
+    "custo": "-5, -10, -15 pontos",
+    "pagina_pdf": 27,
+    "fonte": "MB",
+    "id": "desvantagem-estigma-social"
+  },
+  {
+    "nome": "Eunuco",
+    "tipo": "desvantagem",
+    "custo": "-5 pontos",
+    "pagina_pdf": 28,
+    "fonte": "MB",
+    "id": "desvantagem-eunuco"
+  },
+  {
+    "nome": "Excesso de Confiança",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 34,
+    "fonte": "MB",
+    "id": "desvantagem-excesso-de-confianca"
+  },
+  {
+    "nome": "Excesso de Peso",
+    "tipo": "desvantagem",
+    "custo": "-5 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-excesso-de-peso"
+  },
+  {
+    "nome": "Fanatismo",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 33,
+    "fonte": "MB",
+    "id": "desvantagem-fanatismo"
+  },
+  {
+    "nome": "Fanfarronice",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 31,
+    "fonte": "MB",
+    "id": "desvantagem-fanfarronice"
+  },
+  {
+    "nome": "Fantasias",
+    "tipo": "desvantagem",
+    "custo": "-1, -5, -10 ou -15 pontos",
+    "pagina_pdf": 32,
+    "fonte": "MB",
+    "id": "desvantagem-fantasias"
+  },
+  {
+    "nome": "Feiúra",
+    "tipo": "desvantagem",
+    "custo": "Variável",
+    "pagina_pdf": 26,
+    "fonte": "MB",
+    "id": "desvantagem-feiura"
+  },
+  {
+    "nome": "Fobias",
+    "tipo": "desvantagem",
+    "custo": "Variável",
+    "pagina_pdf": 35,
+    "fonte": "MB",
+    "id": "desvantagem-fobias"
+  },
+  {
+    "nome": "Fúria",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 31,
+    "fonte": "MB",
+    "id": "desvantagem-furia"
+  },
+  {
+    "nome": "Gagueira",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-gagueira"
+  },
+  {
+    "nome": "Gigantismo",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 28,
+    "fonte": "MB",
+    "id": "desvantagem-gigantismo"
+  },
+  {
+    "nome": "Gula",
+    "tipo": "desvantagem",
+    "custo": "-5 pontos",
+    "pagina_pdf": 33,
+    "fonte": "MB",
+    "id": "desvantagem-gula"
+  },
+  {
+    "nome": "Hábitos Detestáveis",
+    "tipo": "desvantagem",
+    "custo": "-5, -10, -15 pontos",
+    "pagina_pdf": 26,
+    "fonte": "MB",
+    "id": "desvantagem-habitos-detestaveis"
+  },
+  {
+    "nome": "Hemofilia",
+    "tipo": "desvantagem",
+    "custo": "-30 pontos",
+    "pagina_pdf": 28,
+    "fonte": "MB",
+    "id": "desvantagem-hemofilia"
+  },
+  {
+    "nome": "Hiperalgia (Baixo Limiar de Dor)",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-hiperalgia-baixo-limiar-de-dor"
+  },
+  {
+    "nome": "Honestidade",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 33,
+    "fonte": "MB",
+    "id": "desvantagem-honestidade"
+  },
+  {
+    "nome": "Impulsividade",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 33,
+    "fonte": "MB",
+    "id": "desvantagem-impulsividade"
+  },
+  {
+    "nome": "Inimigos",
+    "tipo": "desvantagem",
+    "custo": "Variável",
+    "pagina_pdf": 40,
+    "fonte": "MB",
+    "id": "desvantagem-inimigos"
+  },
+  {
+    "nome": "Intolerância",
+    "tipo": "desvantagem",
+    "custo": "-5/-10 pontos",
+    "pagina_pdf": 34,
+    "fonte": "MB",
+    "id": "desvantagem-intolerancia"
+  },
+  {
+    "nome": "Inveja",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 34,
+    "fonte": "MB",
+    "id": "desvantagem-inveja"
+  },
+  {
+    "nome": "Juventude",
+    "tipo": "desvantagem",
+    "custo": "-2 a -6 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-juventude"
+  },
+  {
+    "nome": "Luxúria",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 34,
+    "fonte": "MB",
+    "id": "desvantagem-luxuria"
+  },
+  {
+    "nome": "Má Reputação",
+    "tipo": "desvantagem",
+    "custo": "Variável",
+    "pagina_pdf": 17,
+    "fonte": "MB",
+    "id": "desvantagem-ma-reputacao"
+  },
+  {
+    "nome": "Magreza",
+    "tipo": "desvantagem",
+    "custo": "-5 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-magreza"
+  },
+  {
+    "nome": "Maneta (Um braço)",
+    "tipo": "desvantagem",
+    "custo": "-20 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-maneta-um-braco"
+  },
+  {
+    "nome": "Maneta (Uma mão)",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-maneta-uma-mao"
+  },
+  {
+    "nome": "Mau Humor",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 31,
+    "fonte": "MB",
+    "id": "desvantagem-mau-humor"
+  },
+  {
+    "nome": "Megalomania",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 34,
+    "fonte": "MB",
+    "id": "desvantagem-megalomania"
+  },
+  {
+    "nome": "Mentir Compulsivamente",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 32,
+    "fonte": "MB",
+    "id": "desvantagem-mentir-compulsivamente"
+  },
+  {
+    "nome": "Mudez",
+    "tipo": "desvantagem",
+    "custo": "-25 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-mudez"
+  },
+  {
+    "nome": "Nanismo",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 28,
+    "fonte": "MB",
+    "id": "desvantagem-nanismo"
+  },
+  {
+    "nome": "Noção do Dever",
+    "tipo": "desvantagem",
+    "custo": "-5, -10, -15, -20 pontos",
+    "pagina_pdf": 36,
+    "fonte": "MB",
+    "id": "desvantagem-nocao-do-dever"
+  },
+  {
+    "nome": "Obesidade",
+    "tipo": "desvantagem",
+    "custo": "-10/-20 pontos",
+    "pagina_pdf": 28,
+    "fonte": "MB",
+    "id": "desvantagem-obesidade"
+  },
+  {
+    "nome": "Pacifismo",
+    "tipo": "desvantagem",
+    "custo": "-15 ou -30 pontos",
+    "pagina_pdf": 35,
+    "fonte": "MB",
+    "id": "desvantagem-pacifismo"
+  },
+  {
+    "nome": "Paralisia Frente ao Combate",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 32,
+    "fonte": "MB",
+    "id": "desvantagem-paralisia-frente-ao-combate"
+  },
+  {
+    "nome": "Paranóia",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 35,
+    "fonte": "MB",
+    "id": "desvantagem-paranoia"
+  },
+  {
+    "nome": "Piromania",
+    "tipo": "desvantagem",
+    "custo": "-5 pontos",
+    "pagina_pdf": 36,
+    "fonte": "MB",
+    "id": "desvantagem-piromania"
+  },
+  {
+    "nome": "Pobreza",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 26,
+    "fonte": "MB",
+    "id": "desvantagem-pobreza"
+  },
+  {
+    "nome": "Preguiça",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 34,
+    "fonte": "MB",
+    "id": "desvantagem-preguica"
+  },
+  {
+    "nome": "Primitivismo",
+    "tipo": "desvantagem",
+    "custo": "-5 pontos por nível Tecnológico",
+    "pagina_pdf": 26,
+    "fonte": "MB",
+    "id": "desvantagem-primitivismo"
+  },
+  {
+    "nome": "Reputação",
+    "tipo": "desvantagem",
+    "custo": "Variável",
+    "pagina_pdf": 27,
+    "fonte": "MB",
+    "id": "desvantagem-reputacao"
+  },
+  {
+    "nome": "Sadismo",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 36,
+    "fonte": "MB",
+    "id": "desvantagem-sadismo"
+  },
+  {
+    "nome": "Sanguinolência",
+    "tipo": "desvantagem",
+    "custo": "-10 pontos",
+    "pagina_pdf": 31,
+    "fonte": "MB",
+    "id": "desvantagem-sanguinolencia"
+  },
+  {
+    "nome": "Senso do Dever",
+    "tipo": "desvantagem",
+    "custo": "-5, -10, -15, -20 pontos",
+    "pagina_pdf": 39,
+    "fonte": "MB",
+    "id": "desvantagem-senso-do-dever"
+  },
+  {
+    "nome": "Status Social Baixo",
+    "tipo": "desvantagem",
+    "custo": "-5 pontos por n?vel",
+    "pagina_pdf": 18,
+    "fonte": "MB",
+    "id": "desvantagem-status-social-baixo"
+  },
+  {
+    "nome": "Surdez",
+    "tipo": "desvantagem",
+    "custo": "-20 pontos",
+    "pagina_pdf": 28,
+    "fonte": "MB",
+    "id": "desvantagem-surdez"
+  },
+  {
+    "nome": "Teimosia",
+    "tipo": "desvantagem",
+    "custo": "-5 pontos",
+    "pagina_pdf": 37,
+    "fonte": "MB",
+    "id": "desvantagem-teimosia"
+  },
+  {
+    "nome": "Timidez",
+    "tipo": "desvantagem",
+    "custo": "-5, -10, -15 pontos",
+    "pagina_pdf": 37,
+    "fonte": "MB",
+    "id": "desvantagem-timidez"
+  },
+  {
+    "nome": "Veracidade",
+    "tipo": "desvantagem",
+    "custo": "-5 pontos",
+    "pagina_pdf": 37,
+    "fonte": "MB",
+    "id": "desvantagem-veracidade"
+  },
+  {
+    "nome": "Vício",
+    "tipo": "desvantagem",
+    "custo": "Variável",
+    "pagina_pdf": 30,
+    "fonte": "MB",
+    "id": "desvantagem-vicio"
+  },
+  {
+    "nome": "Vontade Fraca",
+    "tipo": "desvantagem",
+    "custo": "-8 pontos/nível",
+    "pagina_pdf": 37,
+    "fonte": "MB",
+    "id": "desvantagem-vontade-fraca"
+  },
+  {
+    "nome": "Voto",
+    "tipo": "desvantagem",
+    "custo": "-1 a -15 pontos",
+    "pagina_pdf": 37,
+    "fonte": "MB",
+    "id": "desvantagem-voto"
+  },
+  {
+    "nome": "Zarolho",
+    "tipo": "desvantagem",
+    "custo": "-15 pontos",
+    "pagina_pdf": 29,
+    "fonte": "MB",
+    "id": "desvantagem-zarolho"
+  },
+  {
+    "nome": "Acrobacia",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 48,
+    "fonte": "MB",
+    "id": "pericia-acrobacia"
+  },
+  {
+    "nome": "Adestramento de Animais",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 46,
+    "fonte": "MB",
+    "id": "pericia-adestramento-de-animais"
+  },
+  {
+    "nome": "Administração",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 62,
+    "fonte": "MB",
+    "id": "pericia-administracao"
+  },
+  {
+    "nome": "Agronomia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 59,
+    "fonte": "MB",
+    "id": "pericia-agronomia-nt"
+  },
+  {
+    "nome": "Alquimia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Muito Difícil",
+    "pagina_pdf": 59,
+    "fonte": "MB",
+    "id": "pericia-alquimia-nt"
+  },
+  {
+    "nome": "Antropologia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 59,
+    "fonte": "MB",
+    "id": "pericia-antropologia"
+  },
+  {
+    "nome": "Arco",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-arco"
+  },
+  {
+    "nome": "Armadilhas/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 68,
+    "fonte": "MB",
+    "id": "pericia-armadilhas-nt"
+  },
+  {
+    "nome": "Armas Arremessadas",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-armas-arremessadas"
+  },
+  {
+    "nome": "Armas de Feixe/NT",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-armas-de-feixe-nt"
+  },
+  {
+    "nome": "Armas de Fogo/NT",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 51,
+    "fonte": "MB",
+    "id": "pericia-armas-de-fogo-nt"
+  },
+  {
+    "nome": "Armas de Haste",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 51,
+    "fonte": "MB",
+    "id": "pericia-armas-de-haste"
+  },
+  {
+    "nome": "Armas de Pólvora",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-armas-de-polvora"
+  },
+  {
+    "nome": "Armeiro/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 53,
+    "fonte": "MB",
+    "id": "pericia-armeiro-nt"
+  },
+  {
+    "nome": "Arqueologia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 59,
+    "fonte": "MB",
+    "id": "pericia-arqueologia"
+  },
+  {
+    "nome": "Arquitetura/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 59,
+    "fonte": "MB",
+    "id": "pericia-arquitetura-nt"
+  },
+  {
+    "nome": "Arremessador de Lança",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-arremessador-de-lanca"
+  },
+  {
+    "nome": "Arremesso",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-arremesso"
+  },
+  {
+    "nome": "Arremesso de Faca",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 51,
+    "fonte": "MB",
+    "id": "pericia-arremesso-de-faca"
+  },
+  {
+    "nome": "Arremesso de Lança",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-arremesso-de-lanca"
+  },
+  {
+    "nome": "Arremesso de Machado",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-arremesso-de-machado"
+  },
+  {
+    "nome": "Arrombamento/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 67,
+    "fonte": "MB",
+    "id": "pericia-arrombamento-nt"
+  },
+  {
+    "nome": "Artilharia/NT",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-artilharia-nt"
+  },
+  {
+    "nome": "Artista",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 47,
+    "fonte": "MB",
+    "id": "pericia-artista"
+  },
+  {
+    "nome": "Astronavegação",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 59,
+    "fonte": "MB",
+    "id": "pericia-astronavegacao"
+  },
+  {
+    "nome": "Astronomia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 60,
+    "fonte": "MB",
+    "id": "pericia-astronomia-nt"
+  },
+  {
+    "nome": "Atuação",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 64,
+    "fonte": "MB",
+    "id": "pericia-atuacao"
+  },
+  {
+    "nome": "Bastão",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-bastao"
+  },
+  {
+    "nome": "Besta",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-besta"
+  },
+  {
+    "nome": "Bioquímica/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Muito Difícil",
+    "pagina_pdf": 60,
+    "fonte": "MB",
+    "id": "pericia-bioquimica-nt"
+  },
+  {
+    "nome": "Boemia",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 63,
+    "fonte": "MB",
+    "id": "pericia-boemia"
+  },
+  {
+    "nome": "Boleadeiras",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-boleadeiras"
+  },
+  {
+    "nome": "Botânica/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 60,
+    "fonte": "MB",
+    "id": "pericia-botanica-nt"
+  },
+  {
+    "nome": "Briga",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-briga"
+  },
+  {
+    "nome": "Broquel",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-broquel"
+  },
+  {
+    "nome": "Caligrafia",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 47,
+    "fonte": "MB",
+    "id": "pericia-caligrafia"
+  },
+  {
+    "nome": "Camuflagem",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 65,
+    "fonte": "MB",
+    "id": "pericia-camuflagem"
+  },
+  {
+    "nome": "Canto",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 48,
+    "fonte": "MB",
+    "id": "pericia-canto"
+  },
+  {
+    "nome": "Captação",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 67,
+    "fonte": "MB",
+    "id": "pericia-captacao"
+  },
+  {
+    "nome": "Caratê",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 51,
+    "fonte": "MB",
+    "id": "pericia-carate"
+  },
+  {
+    "nome": "Carpintaria",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 53,
+    "fonte": "MB",
+    "id": "pericia-carpintaria"
+  },
+  {
+    "nome": "Carregamento",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 46,
+    "fonte": "MB",
+    "id": "pericia-carregamento"
+  },
+  {
+    "nome": "Carreiro",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 47,
+    "fonte": "MB",
+    "id": "pericia-carreiro"
+  },
+  {
+    "nome": "Cavalgar (qualquer tipo)",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 46,
+    "fonte": "MB",
+    "id": "pericia-cavalgar-qualquer-tipo"
+  },
+  {
+    "nome": "Cerâmica",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 54,
+    "fonte": "MB",
+    "id": "pericia-ceramica"
+  },
+  {
+    "nome": "Chicote",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-chicote"
+  },
+  {
+    "nome": "Ciclismo",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 68,
+    "fonte": "MB",
+    "id": "pericia-ciclismo"
+  },
+  {
+    "nome": "Cirurgia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Muito Difícil",
+    "pagina_pdf": 56,
+    "fonte": "MB",
+    "id": "pericia-cirurgia-nt"
+  },
+  {
+    "nome": "Comércio",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 64,
+    "fonte": "MB",
+    "id": "pericia-comercio"
+  },
+  {
+    "nome": "Condução (tipo de veículo)",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 68,
+    "fonte": "MB",
+    "id": "pericia-conducao-tipo-de-veiculo"
+  },
+  {
+    "nome": "Conhecimento do Terreno",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 62,
+    "fonte": "MB",
+    "id": "pericia-conhecimento-do-terreno"
+  },
+  {
+    "nome": "Construção de Naves/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 54,
+    "fonte": "MB",
+    "id": "pericia-construcao-de-naves-nt"
+  },
+  {
+    "nome": "Contabilidade",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 58,
+    "fonte": "MB",
+    "id": "pericia-contabilidade"
+  },
+  {
+    "nome": "Controle da Respiração",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Muito Difícil",
+    "pagina_pdf": 48,
+    "fonte": "MB",
+    "id": "pericia-controle-da-respiracao"
+  },
+  {
+    "nome": "Corrida",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 48,
+    "fonte": "MB",
+    "id": "pericia-corrida"
+  },
+  {
+    "nome": "Criminologia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 60,
+    "fonte": "MB",
+    "id": "pericia-criminologia-nt"
+  },
+  {
+    "nome": "Culinária",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 53,
+    "fonte": "MB",
+    "id": "pericia-culinaria"
+  },
+  {
+    "nome": "Dança",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 47,
+    "fonte": "MB",
+    "id": "pericia-danca"
+  },
+  {
+    "nome": "Demolição/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 65,
+    "fonte": "MB",
+    "id": "pericia-demolicao-nt"
+  },
+  {
+    "nome": "Detecção de Mentiras",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 65,
+    "fonte": "MB",
+    "id": "pericia-deteccao-de-mentiras"
+  },
+  {
+    "nome": "Diagnose/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 56,
+    "fonte": "MB",
+    "id": "pericia-diagnose-nt"
+  },
+  {
+    "nome": "Diplomacia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 63,
+    "fonte": "MB",
+    "id": "pericia-diplomacia"
+  },
+  {
+    "nome": "Disfarce",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 65,
+    "fonte": "MB",
+    "id": "pericia-disfarce"
+  },
+  {
+    "nome": "Dissimulação",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 62,
+    "fonte": "MB",
+    "id": "pericia-dissimulacao"
+  },
+  {
+    "nome": "Ecologia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 60,
+    "fonte": "MB",
+    "id": "pericia-ecologia-nt"
+  },
+  {
+    "nome": "Economia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 60,
+    "fonte": "MB",
+    "id": "pericia-economia"
+  },
+  {
+    "nome": "Eletrônica/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 60,
+    "fonte": "MB",
+    "id": "pericia-eletronica-nt"
+  },
+  {
+    "nome": "Engenharia Mecânica/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 60,
+    "fonte": "MB",
+    "id": "pericia-engenharia-mecanica-nt"
+  },
+  {
+    "nome": "Escalada",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 57,
+    "fonte": "MB",
+    "id": "pericia-escalada"
+  },
+  {
+    "nome": "Escrita",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 48,
+    "fonte": "MB",
+    "id": "pericia-escrita"
+  },
+  {
+    "nome": "Escudo",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-escudo"
+  },
+  {
+    "nome": "Escudo de Força",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-escudo-de-forca"
+  },
+  {
+    "nome": "Escultura",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 47,
+    "fonte": "MB",
+    "id": "pericia-escultura"
+  },
+  {
+    "nome": "Esgrima",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-esgrima"
+  },
+  {
+    "nome": "Espada de Luz",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-espada-de-luz"
+  },
+  {
+    "nome": "Espadas Curtas",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-espadas-curtas"
+  },
+  {
+    "nome": "Espadas de Duas Mãos",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-espadas-de-duas-maos"
+  },
+  {
+    "nome": "Espadas de Lâmina Larga",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-espadas-de-lamina-larga"
+  },
+  {
+    "nome": "Esportes (vários tipos)",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-esportes-varios-tipos"
+  },
+  {
+    "nome": "Esqui",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-esqui"
+  },
+  {
+    "nome": "Estratégia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 64,
+    "fonte": "MB",
+    "id": "pericia-estrategia"
+  },
+  {
+    "nome": "Faca",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 51,
+    "fonte": "MB",
+    "id": "pericia-faca"
+  },
+  {
+    "nome": "Falcoaria",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 46,
+    "fonte": "MB",
+    "id": "pericia-falcoaria"
+  },
+  {
+    "nome": "Falsificação/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 65,
+    "fonte": "MB",
+    "id": "pericia-falsificacao-nt"
+  },
+  {
+    "nome": "Ferreiro/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 53,
+    "fonte": "MB",
+    "id": "pericia-ferreiro-nt"
+  },
+  {
+    "nome": "Física Nuclear/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Muito Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-fisica-nuclear-nt"
+  },
+  {
+    "nome": "Física/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-fisica-nt"
+  },
+  {
+    "nome": "Fisiologia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Muito Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-fisiologia-nt"
+  },
+  {
+    "nome": "Fotografia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 47,
+    "fonte": "MB",
+    "id": "pericia-fotografia-nt"
+  },
+  {
+    "nome": "Fretagem",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 46,
+    "fonte": "MB",
+    "id": "pericia-fretagem"
+  },
+  {
+    "nome": "Fuga",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 65,
+    "fonte": "MB",
+    "id": "pericia-fuga"
+  },
+  {
+    "nome": "Funda",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-funda"
+  },
+  {
+    "nome": "Furtividade",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 67,
+    "fonte": "MB",
+    "id": "pericia-furtividade"
+  },
+  {
+    "nome": "Genética/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Muito Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-genetica-nt"
+  },
+  {
+    "nome": "Geologia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-geologia-nt"
+  },
+  {
+    "nome": "Gravidade Zero/NT",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 48,
+    "fonte": "MB",
+    "id": "pericia-gravidade-zero-nt"
+  },
+  {
+    "nome": "Heráldica",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 58,
+    "fonte": "MB",
+    "id": "pericia-heraldica"
+  },
+  {
+    "nome": "Hipnotismo",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 56,
+    "fonte": "MB",
+    "id": "pericia-hipnotismo"
+  },
+  {
+    "nome": "História",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-historia"
+  },
+  {
+    "nome": "Instrumento Musical",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 47,
+    "fonte": "MB",
+    "id": "pericia-instrumento-musical"
+  },
+  {
+    "nome": "Interrogatório",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 66,
+    "fonte": "MB",
+    "id": "pericia-interrogatorio"
+  },
+  {
+    "nome": "Joalheiro/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 53,
+    "fonte": "MB",
+    "id": "pericia-joalheiro-nt"
+  },
+  {
+    "nome": "Jogo",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 63,
+    "fonte": "MB",
+    "id": "pericia-jogo"
+  },
+  {
+    "nome": "Judô",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 51,
+    "fonte": "MB",
+    "id": "pericia-judo"
+  },
+  {
+    "nome": "Jurisprudência",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 58,
+    "fonte": "MB",
+    "id": "pericia-jurisprudencia"
+  },
+  {
+    "nome": "Lábia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 63,
+    "fonte": "MB",
+    "id": "pericia-labia"
+  },
+  {
+    "nome": "Laço (Reata)",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 51,
+    "fonte": "MB",
+    "id": "pericia-laco-reata"
+  },
+  {
+    "nome": "Lança",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-lanca"
+  },
+  {
+    "nome": "Lança de Justa",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 51,
+    "fonte": "MB",
+    "id": "pericia-lanca-de-justa"
+  },
+  {
+    "nome": "Leitura Labial",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 66,
+    "fonte": "MB",
+    "id": "pericia-leitura-labial"
+  },
+  {
+    "nome": "Liderança",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 63,
+    "fonte": "MB",
+    "id": "pericia-lideranca"
+  },
+  {
+    "nome": "Linguagem de Sinais",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 55,
+    "fonte": "MB",
+    "id": "pericia-linguagem-de-sinais"
+  },
+  {
+    "nome": "Lingüística",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Muito Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-linguistica"
+  },
+  {
+    "nome": "Literatura",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-literatura"
+  },
+  {
+    "nome": "Machado de Duas Mãos/Maça",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-machado-de-duas-maos-maca"
+  },
+  {
+    "nome": "Machado/Maça",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-machado-maca"
+  },
+  {
+    "nome": "Mangual",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-mangual"
+  },
+  {
+    "nome": "Manha",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 68,
+    "fonte": "MB",
+    "id": "pericia-manha"
+  },
+  {
+    "nome": "Marcenaria",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 54,
+    "fonte": "MB",
+    "id": "pericia-marcenaria"
+  },
+  {
+    "nome": "Marinhagem/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 57,
+    "fonte": "MB",
+    "id": "pericia-marinhagem-nt"
+  },
+  {
+    "nome": "Matemática",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-matematica"
+  },
+  {
+    "nome": "Mecânica/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 54,
+    "fonte": "MB",
+    "id": "pericia-mecanica-nt"
+  },
+  {
+    "nome": "Medicina/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 56,
+    "fonte": "MB",
+    "id": "pericia-medicina-nt"
+  },
+  {
+    "nome": "Mergulho",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 48,
+    "fonte": "MB",
+    "id": "pericia-mergulho"
+  },
+  {
+    "nome": "Metalografia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-metalografia-nt"
+  },
+  {
+    "nome": "Metereologia/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-metereologia-nt"
+  },
+  {
+    "nome": "Mímica/Pantomima",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 55,
+    "fonte": "MB",
+    "id": "pericia-mimica-pantomima"
+  },
+  {
+    "nome": "Motociclismo",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 69,
+    "fonte": "MB",
+    "id": "pericia-motociclismo"
+  },
+  {
+    "nome": "Natação",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-natacao"
+  },
+  {
+    "nome": "Naturalista",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 57,
+    "fonte": "MB",
+    "id": "pericia-naturalista"
+  },
+  {
+    "nome": "Navegação/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 57,
+    "fonte": "MB",
+    "id": "pericia-navegacao-nt"
+  },
+  {
+    "nome": "Ocultamento",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 66,
+    "fonte": "MB",
+    "id": "pericia-ocultamento"
+  },
+  {
+    "nome": "Ocultismo",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-ocultismo"
+  },
+  {
+    "nome": "Operação de Aparelhos Eletrônicos/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 58,
+    "fonte": "MB",
+    "id": "pericia-operacao-de-aparelhos-eletronicos-nt"
+  },
+  {
+    "nome": "Operação de Computadores/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 58,
+    "fonte": "MB",
+    "id": "pericia-operacao-de-computadores-nt"
+  },
+  {
+    "nome": "Pára-quedismo",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 48,
+    "fonte": "MB",
+    "id": "pericia-para-quedismo"
+  },
+  {
+    "nome": "Pedagogia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 64,
+    "fonte": "MB",
+    "id": "pericia-pedagogia"
+  },
+  {
+    "nome": "Pescaria",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 57,
+    "fonte": "MB",
+    "id": "pericia-pescaria"
+  },
+  {
+    "nome": "Pesquisa",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 62,
+    "fonte": "MB",
+    "id": "pericia-pesquisa"
+  },
+  {
+    "nome": "Pilotagem (tipo de aeronave)",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 69,
+    "fonte": "MB",
+    "id": "pericia-pilotagem-tipo-de-aeronave"
+  },
+  {
+    "nome": "Poesia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 47,
+    "fonte": "MB",
+    "id": "pericia-poesia"
+  },
+  {
+    "nome": "Política",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 64,
+    "fonte": "MB",
+    "id": "pericia-politica"
+  },
+  {
+    "nome": "Prestidigitação",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 67,
+    "fonte": "MB",
+    "id": "pericia-prestidigitacao"
+  },
+  {
+    "nome": "Primeiros Socorros/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 56,
+    "fonte": "MB",
+    "id": "pericia-primeiros-socorros-nt"
+  },
+  {
+    "nome": "Prospecção",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 62,
+    "fonte": "MB",
+    "id": "pericia-prospeccao"
+  },
+  {
+    "nome": "Psicologia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 62,
+    "fonte": "MB",
+    "id": "pericia-psicologia"
+  },
+  {
+    "nome": "Punga",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 67,
+    "fonte": "MB",
+    "id": "pericia-punga"
+  },
+  {
+    "nome": "Química/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 60,
+    "fonte": "MB",
+    "id": "pericia-quimica-nt"
+  },
+  {
+    "nome": "Rapidez de Recarga",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 52,
+    "fonte": "MB",
+    "id": "pericia-rapidez-de-recarga"
+  },
+  {
+    "nome": "Rastreamento",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 57,
+    "fonte": "MB",
+    "id": "pericia-rastreamento"
+  },
+  {
+    "nome": "Rede",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 51,
+    "fonte": "MB",
+    "id": "pericia-rede"
+  },
+  {
+    "nome": "Remo/Vela",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Média",
+    "pagina_pdf": 68,
+    "fonte": "MB",
+    "id": "pericia-remo-vela"
+  },
+  {
+    "nome": "Sacar Rápido",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 50,
+    "fonte": "MB",
+    "id": "pericia-sacar-rapido"
+  },
+  {
+    "nome": "Salto",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 48,
+    "fonte": "MB",
+    "id": "pericia-salto"
+  },
+  {
+    "nome": "Serviço Secreto",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 66,
+    "fonte": "MB",
+    "id": "pericia-servico-secreto"
+  },
+  {
+    "nome": "Sex-Appeal",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 64,
+    "fonte": "MB",
+    "id": "pericia-sex-appeal"
+  },
+  {
+    "nome": "Sobrevivência (tipo de área)",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 57,
+    "fonte": "MB",
+    "id": "pericia-sobrevivencia-tipo-de-area"
+  },
+  {
+    "nome": "Sombra",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 67,
+    "fonte": "MB",
+    "id": "pericia-sombra"
+  },
+  {
+    "nome": "Tática",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 64,
+    "fonte": "MB",
+    "id": "pericia-tatica"
+  },
+  {
+    "nome": "Técnicas Judiciais/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 61,
+    "fonte": "MB",
+    "id": "pericia-tecnicas-judiciais-nt"
+  },
+  {
+    "nome": "Telegrafia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 55,
+    "fonte": "MB",
+    "id": "pericia-telegrafia"
+  },
+  {
+    "nome": "Teologia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 62,
+    "fonte": "MB",
+    "id": "pericia-teologia"
+  },
+  {
+    "nome": "Trabalhos em Couro",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 53,
+    "fonte": "MB",
+    "id": "pericia-trabalhos-em-couro"
+  },
+  {
+    "nome": "Traje de Combate/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-traje-de-combate-nt"
+  },
+  {
+    "nome": "Traje Pressurizado/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 69,
+    "fonte": "MB",
+    "id": "pericia-traje-pressurizado-nt"
+  },
+  {
+    "nome": "Trato Social",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 64,
+    "fonte": "MB",
+    "id": "pericia-trato-social"
+  },
+  {
+    "nome": "Trovador",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Média",
+    "pagina_pdf": 47,
+    "fonte": "MB",
+    "id": "pericia-trovador"
+  },
+  {
+    "nome": "Venefício",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 67,
+    "fonte": "MB",
+    "id": "pericia-veneficio"
+  },
+  {
+    "nome": "Ventriloquismo",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 68,
+    "fonte": "MB",
+    "id": "pericia-ventriloquismo"
+  },
+  {
+    "nome": "Veterinária/NT",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 47,
+    "fonte": "MB",
+    "id": "pericia-veterinaria-nt"
+  },
+  {
+    "nome": "Zarabatana",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-zarabatana"
+  },
+  {
+    "nome": "Zoologia",
+    "tipo": "pericia",
+    "atributo": "IQ",
+    "dificuldade": "Difícil",
+    "pagina_pdf": 62,
+    "fonte": "MB",
+    "id": "pericia-zoologia"
+  },
+  {
+    "nome": "“Blackjack”",
+    "tipo": "pericia",
+    "atributo": "DX",
+    "dificuldade": "Fácil",
+    "pagina_pdf": 49,
+    "fonte": "MB",
+    "id": "pericia-blackjack"
+  },
+  {
+    "nome": "Abascanto (Resistência à Magia)",
+    "tipo": "vantagem",
+    "custo": "2 pontos/nível",
+    "pagina_pdf": 21,
+    "fonte": "MB",
+    "id": "vantagem-abascanto-resistencia-a-magia"
+  },
+  {
+    "nome": "Alfabetização",
+    "tipo": "vantagem",
+    "custo": "0 ou 10 pontos",
+    "pagina_pdf": 21,
+    "fonte": "MB",
+    "id": "vantagem-alfabetizacao"
+  },
+  {
+    "nome": "Aliados",
+    "tipo": "vantagem",
+    "custo": "Variável",
+    "pagina_pdf": 24,
+    "fonte": "MB",
+    "id": "vantagem-aliados"
+  },
+  {
+    "nome": "Ambidestria",
+    "tipo": "vantagem",
+    "custo": "10 pontos",
+    "pagina_pdf": 19,
+    "fonte": "MB",
+    "id": "vantagem-ambidestria"
+  },
+  {
+    "nome": "Antecedentes Incomuns",
+    "tipo": "vantagem",
+    "custo": "10 ou mais pontos",
+    "pagina_pdf": 23,
+    "fonte": "MB",
+    "id": "vantagem-antecedentes-incomuns"
+  },
+  {
+    "nome": "Aptidão Mágica",
+    "tipo": "vantagem",
+    "custo": "15 pontos para o primeiro nível",
+    "pagina_pdf": 21,
+    "fonte": "MB",
+    "id": "vantagem-aptidao-magica"
+  },
+  {
+    "nome": "Bom Senso",
+    "tipo": "vantagem",
+    "custo": "10 pontos",
+    "pagina_pdf": 20,
+    "fonte": "MB",
+    "id": "vantagem-bom-senso"
+  },
+  {
+    "nome": "Cálculos Instantâneos",
+    "tipo": "vantagem",
+    "custo": "5 pontos",
+    "pagina_pdf": 21,
+    "fonte": "MB",
+    "id": "vantagem-calculos-instantaneos"
+  },
+  {
+    "nome": "Carisma",
+    "tipo": "vantagem",
+    "custo": "5 pontos/nível",
+    "pagina_pdf": 19,
+    "fonte": "MB",
+    "id": "vantagem-carisma"
+  },
+  {
+    "nome": "Empatia",
+    "tipo": "vantagem",
+    "custo": "15 pontos",
+    "pagina_pdf": 20,
+    "fonte": "MB",
+    "id": "vantagem-empatia"
+  },
+  {
+    "nome": "Empatia com Animais",
+    "tipo": "vantagem",
+    "custo": "5 pontos",
+    "pagina_pdf": 19,
+    "fonte": "MB",
+    "id": "vantagem-empatia-com-animais"
+  },
+  {
+    "nome": "Facilidade para Línguas",
+    "tipo": "vantagem",
+    "custo": "2 pontos/nível",
+    "pagina_pdf": 20,
+    "fonte": "MB",
+    "id": "vantagem-facilidade-para-linguas"
+  },
+  {
+    "nome": "Força de Vontade",
+    "tipo": "vantagem",
+    "custo": "4 pontos/nível",
+    "pagina_pdf": 23,
+    "fonte": "MB",
+    "id": "vantagem-forca-de-vontade"
+  },
+  {
+    "nome": "Hierarquia Militar",
+    "tipo": "vantagem",
+    "custo": "5 pontos/nível hierárquico",
+    "pagina_pdf": 22,
+    "fonte": "MB",
+    "id": "vantagem-hierarquia-militar"
+  },
+  {
+    "nome": "Hipoalgia (Alto Limiar de Dor)",
+    "tipo": "vantagem",
+    "custo": "10 pontos",
+    "pagina_pdf": 20,
+    "fonte": "MB",
+    "id": "vantagem-hipoalgia-alto-limiar-de-dor"
+  },
+  {
+    "nome": "Imunidade",
+    "tipo": "vantagem",
+    "custo": "10 pontos",
+    "pagina_pdf": 20,
+    "fonte": "MB",
+    "id": "vantagem-imunidade"
+  },
+  {
+    "nome": "Intuição",
+    "tipo": "vantagem",
+    "custo": "15 pontos",
+    "pagina_pdf": 20,
+    "fonte": "MB",
+    "id": "vantagem-intuicao"
+  },
+  {
+    "nome": "Longevidade",
+    "tipo": "vantagem",
+    "custo": "5 pontos",
+    "pagina_pdf": 21,
+    "fonte": "MB",
+    "id": "vantagem-longevidade"
+  },
+  {
+    "nome": "Memória Eidética",
+    "tipo": "vantagem",
+    "custo": "30/60 pontos",
+    "pagina_pdf": 20,
+    "fonte": "MB",
+    "id": "vantagem-memoria-eidetica"
+  },
+  {
+    "nome": "Noção do Perigo",
+    "tipo": "vantagem",
+    "custo": "15 pontos",
+    "pagina_pdf": 20,
+    "fonte": "MB",
+    "id": "vantagem-nocao-do-perigo"
+  },
+  {
+    "nome": "Noção Exata do Tempo",
+    "tipo": "vantagem",
+    "custo": "5 pontos",
+    "pagina_pdf": 19,
+    "fonte": "MB",
+    "id": "vantagem-nocao-exata-do-tempo"
+  },
+  {
+    "nome": "Olfato/Paladar Apurado",
+    "tipo": "vantagem",
+    "custo": "2 pontos/nível",
+    "pagina_pdf": 19,
+    "fonte": "MB",
+    "id": "vantagem-olfato-paladar-apurado"
+  },
+  {
+    "nome": "Ouvido Aguçado",
+    "tipo": "vantagem",
+    "custo": "2 pontos/nível",
+    "pagina_pdf": 19,
+    "fonte": "MB",
+    "id": "vantagem-ouvido-agucado"
+  },
+  {
+    "nome": "Patronos",
+    "tipo": "vantagem",
+    "custo": "Variável",
+    "pagina_pdf": 24,
+    "fonte": "MB",
+    "id": "vantagem-patronos"
+  },
+  {
+    "nome": "Poderes Legais",
+    "tipo": "vantagem",
+    "custo": "5, 10 ou 15 pontos",
+    "pagina_pdf": 21,
+    "fonte": "MB",
+    "id": "vantagem-poderes-legais"
+  },
+  {
+    "nome": "Prontidão",
+    "tipo": "vantagem",
+    "custo": "5 pontos/nível",
+    "pagina_pdf": 19,
+    "fonte": "MB",
+    "id": "vantagem-prontidao"
+  },
+  {
+    "nome": "Recuperação Alígera",
+    "tipo": "vantagem",
+    "custo": "5 pontos",
+    "pagina_pdf": 23,
+    "fonte": "MB",
+    "id": "vantagem-recuperacao-aligera"
+  },
+  {
+    "nome": "Reflexos em Combate",
+    "tipo": "vantagem",
+    "custo": "15 pontos",
+    "pagina_pdf": 20,
+    "fonte": "MB",
+    "id": "vantagem-reflexos-em-combate"
+  },
+  {
+    "nome": "Reputação",
+    "tipo": "vantagem",
+    "custo": "Variável",
+    "pagina_pdf": 17,
+    "fonte": "MB",
+    "id": "vantagem-reputacao"
+  },
+  {
+    "nome": "Resistência Pisíquica",
+    "tipo": "vantagem",
+    "custo": "2 pontos/nível",
+    "pagina_pdf": 22,
+    "fonte": "MB",
+    "id": "vantagem-resistencia-pisiquica"
+  },
+  {
+    "nome": "Rijeza",
+    "tipo": "vantagem",
+    "custo": "10/25 pontos",
+    "pagina_pdf": 23,
+    "fonte": "MB",
+    "id": "vantagem-rijeza"
+  },
+  {
+    "nome": "Riqueza",
+    "tipo": "vantagem",
+    "custo": "Variável",
+    "pagina_pdf": 16,
+    "fonte": "MB",
+    "id": "vantagem-riqueza"
+  },
+  {
+    "nome": "Senso de Direção",
+    "tipo": "vantagem",
+    "custo": "5 pontos",
+    "pagina_pdf": 19,
+    "fonte": "MB",
+    "id": "vantagem-senso-de-direcao"
+  },
+  {
+    "nome": "Sorte",
+    "tipo": "vantagem",
+    "custo": "15 ou 30 pontos",
+    "pagina_pdf": 21,
+    "fonte": "MB",
+    "id": "vantagem-sorte"
+  },
+  {
+    "nome": "Status Elevado",
+    "tipo": "vantagem",
+    "custo": "5 pontos por n?vel",
+    "pagina_pdf": 18,
+    "fonte": "MB",
+    "id": "vantagem-status-elevado"
+  },
+  {
+    "nome": "Talento Musical",
+    "tipo": "vantagem",
+    "custo": "1 ponto/nível",
+    "pagina_pdf": 22,
+    "fonte": "MB",
+    "id": "vantagem-talento-musical"
+  },
+  {
+    "nome": "Talento para Matemática",
+    "tipo": "vantagem",
+    "custo": "10 pontos",
+    "pagina_pdf": 22,
+    "fonte": "MB",
+    "id": "vantagem-talento-para-matematica"
+  },
+  {
+    "nome": "Ultra-flexibilidade das Juntas",
+    "tipo": "vantagem",
+    "custo": "5 pontos",
+    "pagina_pdf": 20,
+    "fonte": "MB",
+    "id": "vantagem-ultra-flexibilidade-das-juntas"
+  },
+  {
+    "nome": "Visão Aguçada",
+    "tipo": "vantagem",
+    "custo": "2 pontos/nível",
+    "pagina_pdf": 19,
+    "fonte": "MB",
+    "id": "vantagem-visao-agucada"
+  },
+  {
+    "nome": "Visão Noturna (Ciópitica)",
+    "tipo": "vantagem",
+    "custo": "10 pontos",
+    "pagina_pdf": 22,
+    "fonte": "MB",
+    "id": "vantagem-visao-noturna-ciopitica"
+  },
+  {
+    "nome": "Visão Periférica",
+    "tipo": "vantagem",
+    "custo": "15 pontos",
+    "pagina_pdf": 22,
+    "fonte": "MB",
+    "id": "vantagem-visao-periferica"
+  },
+  {
+    "nome": "Voz Melodiosa",
+    "tipo": "vantagem",
+    "custo": "10 pontos",
+    "pagina_pdf": 23,
+    "fonte": "MB",
+    "id": "vantagem-voz-melodiosa"
+  }
+]
